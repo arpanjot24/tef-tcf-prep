@@ -110,6 +110,14 @@ class Store(ctx: Context) {
         p.edit().putString("recall_$id", "$next,${today() + days}").apply(); bumpToday("actQuiz"); version.intValue++
     }
 
+    // ---- voices ----
+    var useRecorded: Boolean
+        get() = p.getBoolean("useRecorded", true)
+        set(v) { p.edit().putBoolean("useRecorded", v).apply(); version.intValue++ }
+    var onlineVoices: Boolean
+        get() = p.getBoolean("onlineVoices", false)
+        set(v) { p.edit().putBoolean("onlineVoices", v).apply(); version.intValue++ }
+
     // ---- listening speed ----
     var speechRate: Float
         get() = p.getFloat("rate", 0.9f)

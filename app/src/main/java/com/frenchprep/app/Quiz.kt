@@ -88,8 +88,8 @@ fun QuizScreen(title: String, id: String, passage: Passage, keys: List<String>? 
                         }
                         if (finished) {
                             Spacer(Modifier.height(8.dp))
-                            Text("Transcript", fontWeight = FontWeight.Bold)
-                            script.forEach { Text(it, style = MaterialTheme.typography.bodyMedium) }
+                            Text("Practise with the transcript: tap a line to play it, 🔁 to repeat it.", fontWeight = FontWeight.Bold)
+                            ScriptPlayer(script)
                         }
                     }
                 }
@@ -100,9 +100,12 @@ fun QuizScreen(title: String, id: String, passage: Passage, keys: List<String>? 
                         Row(verticalAlignment = Alignment.CenterVertically) {
                             Text("Text", fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
                             TextButton(onClick = { showText = !showText }) { Text(if (showText) "Hide" else "Show") }
-                            TextButton(onClick = { app.speech.say(text) }) { Text("▶ Read aloud") }
                         }
                         if (showText) Text(text, style = MaterialTheme.typography.bodyLarge)
+                        Spacer(Modifier.height(8.dp))
+                        Text("Listen sentence by sentence:", style = MaterialTheme.typography.labelLarge)
+                        val sentences = remember(passage.id) { shadowLines(passage) }
+                        if (sentences.isNotEmpty()) ScriptPlayer(sentences, transcript = false)
                     }
                 }
             }

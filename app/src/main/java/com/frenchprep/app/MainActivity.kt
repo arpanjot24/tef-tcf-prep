@@ -46,6 +46,7 @@ sealed interface Screen {
     data class Shadow(val passage: Passage) : Screen
     data object PhraseBank : Screen
     data object Verbs : Screen
+    data object Voices : Screen
     data object Numbers : Screen
     data object RecallHub : Screen
     data class Recall(val lesson: Lesson) : Screen
@@ -66,6 +67,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         val store = Store(this)
+        VoicePack.init(this)
         app = App(Content.load(this), store, Speech(this, store))
         setContent {
             val mode = store.theme.intValue
@@ -106,6 +108,7 @@ class MainActivity : ComponentActivity() {
                             is Screen.Shadow -> ShadowScreen(screen.passage)
                             Screen.PhraseBank -> PhraseBankScreen()
                             Screen.Verbs -> VerbsScreen()
+                            Screen.Voices -> VoicesScreen()
                             Screen.Numbers -> NumbersScreen()
                             Screen.RecallHub -> RecallHubScreen()
                             is Screen.Recall -> RecallScreen(screen.lesson)
@@ -205,6 +208,7 @@ fun HomeScreen() {
             item { HomeTile("🔤 Verb conjugation", "94 verbs, 7 tenses; the ones you miss come back", Screen.Verbs) }
             item { HomeTile("🔢 Numbers by ear", "Prices, times, phone numbers, 70–99", Screen.Numbers) }
             item { SectionTitle("Speak better") }
+            item { HomeTile("🔊 Voices & audio", if (VoicePack.installed.value) "Natural voices installed · speed, Canadian voice" else "Get natural-sounding voices · Canadian voice setup", Screen.Voices) }
             item { HomeTile("🗣️ Repeat after me", "Say a sentence; the phone shows which words it understood", Screen.Repeat) }
             item { HomeTile("🎙️ Shadowing", "Repeat dialogues and texts line by line to build fluency", Screen.Shadowing) }
             item { HomeTile("💬 Oral phrase bank", "150 ready-made phrases for the speaking exam", Screen.PhraseBank) }

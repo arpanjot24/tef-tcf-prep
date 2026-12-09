@@ -202,4 +202,15 @@ class ContentTest {
         }
         assertTrue(c.lessons.count { lessonBlanks(it, c.lessons, 1).isNotEmpty() } >= 30)
     }
+
+    @Test fun voicePackKeys() {
+        assertEquals("B" to "Bonjour madame.", VoicePack.parse("B: Bonjour (formel) madame."))
+        assertEquals(null to "un, une collègue", VoicePack.parse("un / une collègue"))
+        // Every line the app speaks from a dialogue has an entry in the recording list.
+        val keys = VoicePack.inventory(c).map { VoicePack.key(it.first, it.second) }.toSet()
+        c.listening.flatMap { it.script.orEmpty() }.forEach { l ->
+            val (s, t) = VoicePack.parse(l); assertTrue(l, VoicePack.key(s, t) in keys)
+        }
+        c.cards.take(200).forEach { val (s, t) = VoicePack.parse(it.fr); assertTrue(it.fr, VoicePack.key(s, t) in keys) }
+    }
 }

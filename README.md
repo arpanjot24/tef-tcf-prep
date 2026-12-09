@@ -28,3 +28,15 @@ This bumps the version, runs the tests, builds a signed APK, pushes, and creates
 
 ## Content
 JSON files in `app/src/main/assets/`: `lessons_*.json`, `cards*.json`, `quizzes_*.json`, `reading*.json`, `listening.json`, `writing.json`, `speaking.json`, `mock*.json`. Add content there and run `./gradlew testDebugUnitTest` to validate it.
+
+## Audio
+
+All French is played by the app's speech engine (`Speech.kt`). When the optional **natural voice pack** is installed
+(Voices & audio screen), lines are played from recordings; anything not recorded uses the phone's text-to-speech.
+
+To rebuild the pack after adding content, see `tools/make_voices.py` (Piper, offline, no account needed), then bump
+`VoicePack.VERSION` and upload `voices-vN.zip` to a pre-release tagged `voices-vN`.
+
+Credits: recordings made with [Piper](https://github.com/rhasspy/piper). Voice "siwis": SIWIS French Speech Synthesis
+Database, University of Edinburgh, CC BY 4.0. Voices "Pierre" and "Jessica": UPMC / MaryTTS, CC BY-SA 4.0.
+The voice pack is shared under CC BY-SA 4.0.

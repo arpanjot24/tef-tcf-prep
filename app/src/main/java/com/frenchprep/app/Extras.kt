@@ -419,6 +419,8 @@ fun SettingsSection() {
         }.onFailure { msg = "Couldn't restore: ${it.message}" }
     }
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        SectionTitle("Audio")
+        OutlinedButton(onClick = { app.go(Screen.Voices) }, Modifier.fillMaxWidth()) { Text("🔊 Voices & audio") }
         SectionTitle("Appearance")
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             listOf("Follow phone", "Light", "Dark").forEachIndexed { i, label ->

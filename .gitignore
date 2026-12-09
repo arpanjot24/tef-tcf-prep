@@ -11,3 +11,4 @@ local.properties
 
 # Release APKs go to GitHub Releases, not into the repo
 *.apk
+.kotlin/
