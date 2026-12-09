@@ -10,7 +10,11 @@ An Android app for preparing for the **TEF Canada** and **TCF Canada** French te
 - **Writing** (TEF sections A/B, TCF tasks 1–3) with a timer, word count, examiner checklist and model answers.
 - **Speaking** with a timer, speech recognition so you can see what the phone understood, and model answers.
 - **Mock exams**: 1 half-length and 5 full-length (40 reading + 40 listening questions each), timed, with an estimated TEF score and NCLC level.
-- **B1–B2 vocabulary**: 20 exam themes (work, health, housing, immigration…), about 1,950 cards.
+- **B1–B2 vocabulary**: 30 decks (exam themes, verbs with à/de, idioms, workplace phrases, faux amis…), about 2,900 cards.
+- **My mistakes**: every wrong answer from quizzes, reading, listening and mocks, with weak topics linked to lessons, to retry until right.
+- **Study plan**: exam date countdown, daily checklist, mock frequency by phase, daily reminder notification.
+- **Dictation**: hear a sentence, type it, see each word marked right / accent / wrong.
+- **Backup** export/restore of all progress, and light/dark theme.
 - **In-app update popup**: the app checks the latest GitHub release when it opens.
 
 ## Install

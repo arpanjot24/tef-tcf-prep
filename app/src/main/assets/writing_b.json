@@ -1,0 +1,167 @@
+[
+ {
+  "id": "w_tef_a2",
+  "exam": "TEF",
+  "task": "Section A",
+  "title": "Finish the news story: wallet returned",
+  "minutes": 25,
+  "min": 80,
+  "max": 150,
+  "prompt": "Terminez cet article de journal (80 mots minimum). Racontez la suite et la fin de l'histoire.\n\n« Mardi matin, Simran, une étudiante de 22 ans, a trouvé un portefeuille sur un banc du parc La Fontaine, à Montréal. À l'intérieur, il y avait 600 $ en argent comptant, une carte d'identité et une photo de famille… »",
+  "tips": [
+   "Section A = a news story (fait divers): write in the 3rd person, like a journalist.",
+   "Use the passé composé for events and the imparfait for background and description.",
+   "Give a clear ending: what happened to the wallet, to the owner, and how people reacted.",
+   "Add details: time, place, a quote from someone (« … », a-t-il déclaré)."
+  ],
+  "model": "Simran a d'abord cherché le propriétaire dans le parc, mais il n'y avait personne. Elle a alors décidé d'apporter le portefeuille au poste de police le plus proche. Grâce à la carte d'identité, les policiers ont rapidement retrouvé le propriétaire : un homme de 78 ans, M. Gérard Lavoie, qui habitait dans le quartier.\n\nLe soir même, M. Lavoie est venu chercher son portefeuille. Il était très ému : l'argent devait servir à payer son loyer, et la photo de famille était la seule qu'il avait de sa femme, décédée l'an dernier. « Je n'ai jamais rencontré une jeune femme aussi honnête », a-t-il déclaré.\n\nIl a voulu lui offrir une récompense de 100 $, mais Simran a refusé. Finalement, il l'a invitée à prendre un café, et ils sont devenus amis."
+ },
+ {
+  "id": "w_tef_a3",
+  "exam": "TEF",
+  "task": "Section A",
+  "title": "Finish the news story: blackout in the storm",
+  "minutes": 25,
+  "min": 80,
+  "max": 150,
+  "prompt": "Terminez cet article de journal (80 mots minimum).\n\n« Dimanche soir, une violente tempête de verglas a privé d'électricité plus de 30 000 foyers dans la région de Québec. Dans la résidence pour aînés Les Érables, les 120 résidents se sont retrouvés dans le noir et le froid… »",
+  "tips": [
+   "Continue in the same style: news, 3rd person, past tenses.",
+   "Explain how the problem was solved and who helped (pompiers, voisins, bénévoles, Hydro-Québec).",
+   "End with the result and a reaction or quote."
+  ],
+  "model": "Rapidement, la température a commencé à baisser dans le bâtiment. Le personnel a distribué des couvertures et des lampes de poche, mais la situation devenait inquiétante pour les résidents les plus fragiles.\n\nVers 22 h, les pompiers sont arrivés avec deux génératrices, qui ont permis de chauffer la salle commune. Les résidents y ont passé la nuit ensemble. Des voisins sont venus apporter du café chaud et de la soupe, et un jeune musicien du quartier a même joué de la guitare pour détendre l'atmosphère.\n\nL'électricité a été rétablie le lundi à midi. Aucun résident n'a été blessé. « Ce fut une nuit difficile, mais aussi une belle leçon de solidarité », a confié la directrice, Mme Paquette."
+ },
+ {
+  "id": "w_tef_a4",
+  "exam": "TEF",
+  "task": "Section A",
+  "title": "Finish the news story: surprise at the airport",
+  "minutes": 25,
+  "min": 80,
+  "max": 150,
+  "prompt": "Terminez cet article de journal (80 mots minimum).\n\n« Vendredi dernier, à l'aéroport Pearson de Toronto, un vol en provenance de Delhi a atterri avec quatre heures de retard. Parmi les passagers se trouvait M. Harjit Gill, 65 ans, qui venait voir pour la première fois sa petite-fille, née trois mois plus tôt… »",
+  "tips": [
+   "Build some suspense: a problem (lost luggage, wrong exit, missing visa document) before the happy ending.",
+   "Use connectors: d'abord, ensuite, soudain, finalement, heureusement.",
+   "Finish with an emotional reaction."
+  ],
+  "model": "À la sortie de l'avion, une mauvaise surprise attendait M. Gill : sa valise, qui contenait tous les cadeaux pour le bébé, avait été perdue pendant l'escale à Londres. Fatigué et inquiet, il a passé plus d'une heure au comptoir des bagages.\n\nPendant ce temps, sa famille l'attendait dans le hall des arrivées sans avoir de nouvelles. Heureusement, une employée de l'aéroport, qui parlait pendjabi, a aidé M. Gill à remplir le formulaire et a prévenu son fils par téléphone.\n\nFinalement, M. Gill a pu prendre sa petite-fille dans ses bras, les larmes aux yeux. Sa valise a été livrée chez son fils deux jours plus tard. « Le plus beau cadeau, c'était elle », a-t-il dit en souriant."
+ },
+ {
+  "id": "w_tef_b3",
+  "exam": "TEF",
+  "task": "Section B",
+  "title": "Opinion: should tipping be replaced by higher wages?",
+  "minutes": 35,
+  "min": 200,
+  "max": 300,
+  "prompt": "Vous lisez cette phrase dans un journal :\n« Au Canada, le pourboire est devenu excessif. Il faudrait le supprimer et augmenter le salaire des employés de restaurant. »\n\nVous écrivez une lettre au journal pour donner votre opinion. Développez au moins trois arguments (200 mots minimum).",
+  "tips": [
+   "Formal letter: Madame, Monsieur, … / Veuillez agréer…",
+   "Introduction: restate the issue and give your position clearly.",
+   "3 arguments, each in its own paragraph, with an example.",
+   "Use connectors: tout d'abord, de plus, en outre, cependant, en conclusion.",
+   "Show nuance: admit one point of the other side (certes… mais…)."
+  ],
+  "model": "Madame, Monsieur,\n\nJ'ai lu avec intérêt l'article selon lequel le pourboire devrait être supprimé au profit de salaires plus élevés. Je partage entièrement cette opinion, et je souhaite expliquer pourquoi.\n\nTout d'abord, le système actuel est devenu confus pour les clients. Aujourd'hui, les terminaux de paiement proposent un pourboire de 18 %, 20 % ou 25 %, même pour un simple café à emporter. Beaucoup de gens se sentent obligés de payer, ce qui transforme un geste de remerciement en obligation.\n\nDe plus, le pourboire rend le revenu des employés imprévisible. Un serveur peut gagner beaucoup un samedi soir et presque rien un mardi pluvieux. Il est difficile, dans ces conditions, de payer un loyer ou d'obtenir un prêt. Un salaire stable offrirait une sécurité bien plus grande.\n\nEnfin, ce système crée des inégalités entre les employés. Les cuisiniers et les plongeurs, qui travaillent aussi dur que les serveurs, reçoivent souvent une part très faible des pourboires.\n\nCertes, les prix des repas augmenteraient. Mais au moins, le prix affiché serait le prix réel, comme c'est déjà le cas dans de nombreux pays.\n\nEn conclusion, je pense qu'il est temps de remplacer le pourboire par un salaire juste.\n\nVeuillez agréer, Madame, Monsieur, mes salutations distinguées.\n\nPriya Sharma"
+ },
+ {
+  "id": "w_tef_b4",
+  "exam": "TEF",
+  "task": "Section B",
+  "title": "Opinion: is social media good for newcomers?",
+  "minutes": 35,
+  "min": 200,
+  "max": 300,
+  "prompt": "Vous lisez ce commentaire sur un forum :\n« Pour les immigrants, les réseaux sociaux font plus de mal que de bien : ils les enferment dans leur communauté d'origine et les empêchent de s'intégrer. »\n\nVous répondez sur le forum pour donner votre opinion. Développez au moins trois arguments (200 mots minimum).",
+  "tips": [
+   "A forum post is less formal than a letter, but stay correct and structured.",
+   "Take a clear position. You can disagree, or agree in part.",
+   "Give concrete examples from your own experience.",
+   "End with a balanced conclusion or a recommendation."
+  ],
+  "model": "Bonjour à tous,\n\nJe ne suis pas d'accord avec ce commentaire. Selon moi, les réseaux sociaux peuvent beaucoup aider les nouveaux arrivants, à condition de bien les utiliser.\n\nD'abord, avant même d'arriver au Canada, ils permettent de s'informer. Quand je préparais mon départ, des groupes Facebook m'ont expliqué comment trouver un logement, ouvrir un compte bancaire ou obtenir mon numéro d'assurance sociale. Sans ces conseils, mes premières semaines auraient été bien plus difficiles.\n\nEnsuite, les réseaux sociaux aident à trouver du travail. LinkedIn, par exemple, m'a permis de contacter des professionnels de mon domaine et d'obtenir deux entrevues. Plusieurs offres d'emploi ne sont d'ailleurs publiées que sur ces plateformes, et les recruteurs consultent souvent les profils en ligne avant de rencontrer un candidat.\n\nEnfin, ils peuvent favoriser l'intégration. Il existe de nombreux groupes de quartier, de bénévolat ou d'échange linguistique où l'on rencontre des Québécois.\n\nCertes, il y a un risque de rester seulement avec des gens de son pays et de ne parler que sa langue maternelle. Mais ce n'est pas la faute des réseaux sociaux : c'est un choix personnel.\n\nEn somme, les réseaux sociaux sont un outil. Ils isolent ceux qui s'y enferment, mais ils ouvrent des portes à ceux qui s'en servent pour aller vers les autres.\n\nRavi"
+ },
+ {
+  "id": "w_tef_b5",
+  "exam": "TEF",
+  "task": "Section B",
+  "title": "Opinion: should the minimum driving age be raised to 18?",
+  "minutes": 35,
+  "min": 200,
+  "max": 300,
+  "prompt": "Vous lisez dans un journal :\n« Pour réduire les accidents, le permis de conduire devrait être accordé seulement à partir de 18 ans. »\n\nVous écrivez une lettre au journal pour exprimer votre opinion. Développez au moins trois arguments (200 mots minimum).",
+  "tips": [
+   "Decide your position before writing, and stick to it.",
+   "Use facts carefully: « selon plusieurs études », « on constate que ».",
+   "Use the conditionnel for consequences: cela permettrait…, les jeunes seraient…",
+   "Formal opening and closing."
+  ],
+  "model": "Madame, Monsieur,\n\nVotre article propose de repousser l'âge du permis de conduire à 18 ans afin de réduire les accidents. Bien que je comprenne cette inquiétude, je ne suis pas favorable à cette mesure.\n\nPremièrement, l'âge n'est pas le seul facteur de risque. Selon plusieurs études, c'est surtout le manque d'expérience qui cause les accidents. Un conducteur de 18 ans sans expérience ne serait pas plus prudent qu'un conducteur de 16 ans. Il vaudrait mieux renforcer la formation et allonger la période du permis probatoire.\n\nDeuxièmement, dans les régions éloignées, il n'existe pas de transport en commun. Pour beaucoup de jeunes, la voiture est indispensable pour aller à l'école ou travailler à temps partiel. Leur retirer ce droit les pénaliserait injustement. Beaucoup de familles comptent aussi sur eux pour conduire un frère ou une sœur, ou pour accompagner un grand-parent à ses rendez-vous médicaux.\n\nTroisièmement, d'autres mesures ont déjà prouvé leur efficacité : la tolérance zéro pour l'alcool, l'interdiction du cellulaire au volant et les limites sur le nombre de passagers la nuit.\n\nEn conclusion, plutôt que de changer l'âge du permis, il faudrait améliorer la formation des jeunes conducteurs et faire respecter les règles existantes.\n\nJe vous prie d'agréer, Madame, Monsieur, l'expression de mes sentiments distingués.\n\nAman Kaur"
+ },
+ {
+  "id": "w_tcf_1b",
+  "exam": "TCF",
+  "task": "Tâche 1",
+  "title": "Message: ask a colleague to swap shifts",
+  "minutes": 10,
+  "min": 60,
+  "max": 120,
+  "prompt": "Vous ne pouvez pas travailler samedi prochain. Vous écrivez un message à un(e) collègue pour lui demander d'échanger votre quart de travail. Vous expliquez pourquoi et vous proposez une solution (60 à 120 mots).",
+  "tips": [
+   "Short and clear: greeting, reason, request, offer, thanks.",
+   "Use the conditionnel to be polite: Est-ce que tu pourrais… ? Ça m'aiderait beaucoup.",
+   "Count your words: under 60 loses points."
+  ],
+  "model": "Salut Marc,\n\nJ'espère que tu vas bien ! Je t'écris parce que j'ai un petit problème : je suis censé travailler samedi prochain de 9 h à 17 h, mais ma sœur arrive d'Inde ce jour-là et je dois aller la chercher à l'aéroport.\n\nEst-ce que tu pourrais prendre mon quart samedi ? En échange, je peux faire ton quart de dimanche ou celui de mardi soir, comme tu préfères.\n\nSi c'est possible pour toi, je préviendrai notre gestionnaire aujourd'hui. Ça m'aiderait vraiment beaucoup !\n\nMerci d'avance,\nRavi"
+ },
+ {
+  "id": "w_tcf_2b",
+  "exam": "TCF",
+  "task": "Tâche 2",
+  "title": "Article: a festival you went to",
+  "minutes": 20,
+  "min": 120,
+  "max": 150,
+  "prompt": "Vous écrivez un article pour le blogue de votre centre communautaire. Vous racontez un festival ou une fête auquel vous avez participé et vous donnez vos impressions (120 à 150 mots).",
+  "tips": [
+   "Narrate in the past (passé composé + imparfait).",
+   "Describe: the place, the atmosphere, the food, the people.",
+   "Give your opinion and a recommendation for readers."
+  ],
+  "model": "Le week-end dernier, je suis allée pour la première fois au Festival international de jazz de Montréal. Je ne connaissais pas bien le jazz, mais une amie m'avait dit que c'était un événement à ne pas manquer.\n\nLes rues du centre-ville étaient fermées aux voitures et remplies de monde. Il y avait des scènes partout, et la plupart des spectacles extérieurs étaient gratuits. L'ambiance était incroyable : des familles, des touristes, des personnes âgées qui dansaient ensemble.\n\nLe soir, j'ai assisté au concert d'un groupe québécois qui mélangeait le jazz et la musique traditionnelle. J'ai adoré ! J'ai aussi goûté une poutine au homard, un peu chère, mais délicieuse.\n\nJe recommande ce festival à tous les nouveaux arrivants : c'est une excellente façon de découvrir la culture d'ici et de rencontrer des gens."
+ },
+ {
+  "id": "w_tcf_3b",
+  "exam": "TCF",
+  "task": "Tâche 3",
+  "title": "Compare two opinions: working from home",
+  "minutes": 30,
+  "min": 120,
+  "max": 180,
+  "prompt": "Vous lisez ces deux opinions sur un forum. Vous écrivez un texte dans lequel vous présentez les deux points de vue, puis vous donnez votre opinion (120 à 180 mots).\n\nDocument 1 – Julie : « Le télétravail, c'est la liberté ! Je gagne deux heures par jour et je suis plus productive à la maison. »\nDocument 2 – Martin : « Depuis que je travaille de la maison, je me sens seul. On perd le contact avec les collègues et l'esprit d'équipe. »",
+  "tips": [
+   "Part 1 (about 40–60 words): summarize both opinions in your own words, without copying.",
+   "Part 2 (about 80–120 words): your own position, with arguments.",
+   "Useful: D'un côté… de l'autre… / Selon Julie… alors que Martin… / Pour ma part…"
+  ],
+  "model": "Le télétravail divise les opinions. D'un côté, Julie apprécie la liberté qu'il offre : elle économise le temps des trajets et se sent plus efficace chez elle. De l'autre, Martin souffre de solitude et regrette le contact avec ses collègues.\n\nPour ma part, je pense que les deux ont raison, et que la meilleure solution est un modèle hybride. Travailler à la maison deux ou trois jours par semaine permet de mieux concilier travail et vie familiale, surtout quand on a des enfants ou un long trajet. Mais le bureau reste important : c'est là que l'on apprend des autres, que l'on règle rapidement les problèmes et que l'on crée des liens.\n\nPour les nouveaux arrivants, le bureau a un avantage de plus : il permet de pratiquer le français tous les jours et de mieux comprendre la culture de travail québécoise. Le télétravail à 100 % me semble donc une erreur, surtout au début d'une carrière."
+ },
+ {
+  "id": "w_tcf_3c",
+  "exam": "TCF",
+  "task": "Tâche 3",
+  "title": "Compare two opinions: zoos",
+  "minutes": 30,
+  "min": 120,
+  "max": 180,
+  "prompt": "Vous lisez ces deux opinions. Vous écrivez un texte qui présente les deux points de vue, puis vous donnez votre opinion (120 à 180 mots).\n\nDocument 1 – Sophie : « Les zoos sont des prisons. Les animaux sauvages devraient vivre dans la nature, pas derrière des vitres. »\nDocument 2 – Karim : « Les zoos modernes protègent les espèces menacées et éduquent les enfants. Sans eux, plusieurs espèces auraient déjà disparu. »",
+  "tips": [
+   "Rephrase, don't copy: prisons → enfermer, priver de liberté.",
+   "Connectors of contrast: alors que, tandis que, en revanche, cependant.",
+   "Finish with a clear personal conclusion."
+  ],
+  "model": "Les deux documents présentent des visions opposées des zoos. Pour Sophie, ils privent les animaux de leur liberté et ne devraient pas exister. Karim, en revanche, souligne leur rôle dans la protection des espèces en danger et dans l'éducation du public.\n\nÀ mon avis, la question n'est pas de savoir s'il faut des zoos, mais quels zoos. Je comprends le point de vue de Sophie : voir un ours polaire tourner en rond dans un petit enclos est triste. Ces zoos-là devraient fermer.\n\nCependant, je suis d'accord avec Karim sur l'importance des zoos modernes. Certains parcs, comme le Zoo de Granby ou le Biodôme de Montréal, participent à des programmes de reproduction et réintroduisent des animaux dans la nature. Ils sensibilisent aussi les enfants à l'environnement.\n\nEn conclusion, je suis favorable aux zoos, à condition qu'ils offrent de grands espaces aux animaux et qu'ils aient une vraie mission de conservation."
+ }
+]

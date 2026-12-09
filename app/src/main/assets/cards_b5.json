@@ -1,0 +1,2394 @@
+[
+ {
+  "deck": "B1–B2: Weather, seasons & time",
+  "level": "B1",
+  "cards": [
+   [
+    "la météo",
+    "the weather forecast"
+   ],
+   [
+    "le temps",
+    "the weather / time"
+   ],
+   [
+    "Quel temps fait-il ?",
+    "What's the weather like?"
+   ],
+   [
+    "il fait beau",
+    "the weather is nice"
+   ],
+   [
+    "il fait mauvais",
+    "the weather is bad"
+   ],
+   [
+    "il fait chaud",
+    "it's hot"
+   ],
+   [
+    "il fait froid",
+    "it's cold"
+   ],
+   [
+    "il fait doux",
+    "it's mild"
+   ],
+   [
+    "il fait frais",
+    "it's cool"
+   ],
+   [
+    "il fait humide",
+    "it's humid"
+   ],
+   [
+    "il pleut",
+    "it's raining"
+   ],
+   [
+    "il neige",
+    "it's snowing"
+   ],
+   [
+    "il grêle",
+    "it's hailing"
+   ],
+   [
+    "il vente / il fait du vent",
+    "it's windy"
+   ],
+   [
+    "il y a du brouillard",
+    "it's foggy"
+   ],
+   [
+    "il y a des nuages",
+    "it's cloudy"
+   ],
+   [
+    "le ciel est dégagé",
+    "the sky is clear"
+   ],
+   [
+    "nuageux / nuageuse",
+    "cloudy"
+   ],
+   [
+    "ensoleillé(e)",
+    "sunny"
+   ],
+   [
+    "pluvieux / pluvieuse",
+    "rainy"
+   ],
+   [
+    "orageux / orageuse",
+    "stormy"
+   ],
+   [
+    "un orage",
+    "a thunderstorm"
+   ],
+   [
+    "un éclair",
+    "a flash of lightning"
+   ],
+   [
+    "le tonnerre",
+    "thunder"
+   ],
+   [
+    "une averse",
+    "a shower"
+   ],
+   [
+    "la bruine",
+    "drizzle"
+   ],
+   [
+    "la pluie verglaçante",
+    "freezing rain"
+   ],
+   [
+    "une tempête de neige",
+    "a snowstorm"
+   ],
+   [
+    "un banc de neige",
+    "a snowbank (Québec)"
+   ],
+   [
+    "le facteur éolien",
+    "wind chill"
+   ],
+   [
+    "le refroidissement éolien",
+    "wind chill (Québec)"
+   ],
+   [
+    "un degré",
+    "a degree"
+   ],
+   [
+    "moins vingt degrés",
+    "minus twenty degrees"
+   ],
+   [
+    "la température",
+    "the temperature"
+   ],
+   [
+    "le maximum / le minimum",
+    "the high / the low"
+   ],
+   [
+    "les prévisions",
+    "the forecast"
+   ],
+   [
+    "un avertissement météo",
+    "a weather warning"
+   ],
+   [
+    "se réchauffer",
+    "to warm up"
+   ],
+   [
+    "se refroidir",
+    "to cool down"
+   ],
+   [
+    "geler",
+    "to freeze"
+   ],
+   [
+    "fondre",
+    "to melt"
+   ],
+   [
+    "dégeler",
+    "to thaw"
+   ],
+   [
+    "le printemps",
+    "spring"
+   ],
+   [
+    "l'été",
+    "summer"
+   ],
+   [
+    "l'automne",
+    "autumn / fall"
+   ],
+   [
+    "l'hiver",
+    "winter"
+   ],
+   [
+    "au printemps",
+    "in spring"
+   ],
+   [
+    "en été / en automne / en hiver",
+    "in summer / fall / winter"
+   ],
+   [
+    "les feuilles mortes",
+    "fallen leaves"
+   ],
+   [
+    "les couleurs d'automne",
+    "fall colours"
+   ],
+   [
+    "la saison des pluies",
+    "the rainy season"
+   ],
+   [
+    "la mousson",
+    "the monsoon"
+   ],
+   [
+    "une journée",
+    "a day (duration)"
+   ],
+   [
+    "une soirée",
+    "an evening (duration)"
+   ],
+   [
+    "une matinée",
+    "a morning (duration)"
+   ],
+   [
+    "un siècle",
+    "a century"
+   ],
+   [
+    "une décennie",
+    "a decade"
+   ],
+   [
+    "un trimestre",
+    "a quarter / term"
+   ],
+   [
+    "un semestre",
+    "a semester"
+   ],
+   [
+    "la veille",
+    "the day before"
+   ],
+   [
+    "le lendemain",
+    "the next day"
+   ],
+   [
+    "avant-hier",
+    "the day before yesterday"
+   ],
+   [
+    "après-demain",
+    "the day after tomorrow"
+   ],
+   [
+    "il y a deux ans",
+    "two years ago"
+   ],
+   [
+    "dans deux semaines",
+    "in two weeks"
+   ],
+   [
+    "depuis trois mois",
+    "for (since) three months"
+   ],
+   [
+    "pendant une heure",
+    "for an hour"
+   ],
+   [
+    "en ce moment",
+    "at the moment"
+   ],
+   [
+    "à l'heure",
+    "on time"
+   ],
+   [
+    "en avance",
+    "early"
+   ],
+   [
+    "en retard",
+    "late"
+   ],
+   [
+    "tôt / tard",
+    "early / late"
+   ],
+   [
+    "tout à l'heure",
+    "in a moment / a moment ago"
+   ],
+   [
+    "bientôt",
+    "soon"
+   ],
+   [
+    "désormais",
+    "from now on"
+   ],
+   [
+    "autrefois",
+    "in the past"
+   ],
+   [
+    "jadis",
+    "long ago (literary)"
+   ],
+   [
+    "à l'époque",
+    "back then"
+   ],
+   [
+    "de nos jours",
+    "nowadays"
+   ],
+   [
+    "actuellement",
+    "currently"
+   ],
+   [
+    "récemment",
+    "recently"
+   ],
+   [
+    "dorénavant",
+    "from now on"
+   ],
+   [
+    "à l'avenir",
+    "in the future"
+   ],
+   [
+    "auparavant",
+    "previously"
+   ],
+   [
+    "quotidien / quotidienne",
+    "daily"
+   ],
+   [
+    "hebdomadaire",
+    "weekly"
+   ],
+   [
+    "mensuel / mensuelle",
+    "monthly"
+   ],
+   [
+    "annuel / annuelle",
+    "yearly"
+   ],
+   [
+    "un jour férié",
+    "a public holiday"
+   ],
+   [
+    "la fin de semaine",
+    "the weekend (Québec)"
+   ],
+   [
+    "un horaire chargé",
+    "a busy schedule"
+   ],
+   [
+    "prendre son temps",
+    "to take one's time"
+   ],
+   [
+    "perdre son temps",
+    "to waste one's time"
+   ],
+   [
+    "avoir le temps de",
+    "to have time to"
+   ],
+   [
+    "de temps en temps",
+    "from time to time"
+   ],
+   [
+    "à temps",
+    "in time"
+   ]
+  ]
+ },
+ {
+  "deck": "B1–B2: Clothing & appearance",
+  "level": "B1",
+  "cards": [
+   [
+    "les vêtements",
+    "clothes"
+   ],
+   [
+    "s'habiller",
+    "to get dressed"
+   ],
+   [
+    "porter",
+    "to wear"
+   ],
+   [
+    "mettre",
+    "to put on"
+   ],
+   [
+    "enlever",
+    "to take off"
+   ],
+   [
+    "essayer",
+    "to try on"
+   ],
+   [
+    "une cabine d'essayage",
+    "a fitting room"
+   ],
+   [
+    "la taille",
+    "the size (clothes) / height"
+   ],
+   [
+    "la pointure",
+    "the shoe size"
+   ],
+   [
+    "ça me va bien",
+    "it suits me / fits me"
+   ],
+   [
+    "trop grand / trop petit",
+    "too big / too small"
+   ],
+   [
+    "serré(e)",
+    "tight"
+   ],
+   [
+    "large",
+    "loose / wide"
+   ],
+   [
+    "un manteau",
+    "a coat"
+   ],
+   [
+    "un anorak / un parka",
+    "a parka"
+   ],
+   [
+    "une veste",
+    "a jacket"
+   ],
+   [
+    "un blouson",
+    "a short jacket"
+   ],
+   [
+    "un imperméable",
+    "a raincoat"
+   ],
+   [
+    "un pull / un chandail",
+    "a sweater (chandail: Québec)"
+   ],
+   [
+    "un gilet",
+    "a cardigan / vest"
+   ],
+   [
+    "une chemise",
+    "a shirt"
+   ],
+   [
+    "un chemisier",
+    "a blouse"
+   ],
+   [
+    "un t-shirt",
+    "a T-shirt"
+   ],
+   [
+    "un pantalon",
+    "pants / trousers"
+   ],
+   [
+    "un jean",
+    "jeans"
+   ],
+   [
+    "un short",
+    "shorts"
+   ],
+   [
+    "une jupe",
+    "a skirt"
+   ],
+   [
+    "une robe",
+    "a dress"
+   ],
+   [
+    "un costume",
+    "a suit (men)"
+   ],
+   [
+    "un tailleur",
+    "a suit (women)"
+   ],
+   [
+    "une cravate",
+    "a tie"
+   ],
+   [
+    "un pyjama",
+    "pyjamas"
+   ],
+   [
+    "un maillot de bain",
+    "a swimsuit"
+   ],
+   [
+    "les sous-vêtements",
+    "underwear"
+   ],
+   [
+    "les chaussettes / les bas",
+    "socks (bas: Québec)"
+   ],
+   [
+    "les chaussures",
+    "shoes"
+   ],
+   [
+    "les bottes",
+    "boots"
+   ],
+   [
+    "les sandales",
+    "sandals"
+   ],
+   [
+    "les espadrilles",
+    "sneakers (Québec)"
+   ],
+   [
+    "les pantoufles",
+    "slippers"
+   ],
+   [
+    "un chapeau",
+    "a hat"
+   ],
+   [
+    "une casquette",
+    "a cap"
+   ],
+   [
+    "une tuque",
+    "a winter hat (Québec)"
+   ],
+   [
+    "une écharpe / un foulard",
+    "a scarf"
+   ],
+   [
+    "les gants",
+    "gloves"
+   ],
+   [
+    "les mitaines",
+    "mittens"
+   ],
+   [
+    "une ceinture",
+    "a belt"
+   ],
+   [
+    "un sac à main",
+    "a handbag"
+   ],
+   [
+    "un portefeuille",
+    "a wallet"
+   ],
+   [
+    "une montre",
+    "a watch"
+   ],
+   [
+    "des lunettes",
+    "glasses"
+   ],
+   [
+    "des lunettes de soleil",
+    "sunglasses"
+   ],
+   [
+    "un bijou",
+    "a piece of jewellery"
+   ],
+   [
+    "une bague",
+    "a ring"
+   ],
+   [
+    "un collier",
+    "a necklace"
+   ],
+   [
+    "des boucles d'oreilles",
+    "earrings"
+   ],
+   [
+    "un turban",
+    "a turban"
+   ],
+   [
+    "un sari",
+    "a sari"
+   ],
+   [
+    "en coton",
+    "made of cotton"
+   ],
+   [
+    "en laine",
+    "made of wool"
+   ],
+   [
+    "en cuir",
+    "made of leather"
+   ],
+   [
+    "en soie",
+    "made of silk"
+   ],
+   [
+    "imperméable",
+    "waterproof"
+   ],
+   [
+    "à manches longues",
+    "long-sleeved"
+   ],
+   [
+    "à rayures / rayé(e)",
+    "striped"
+   ],
+   [
+    "à carreaux",
+    "checked / plaid"
+   ],
+   [
+    "uni(e)",
+    "plain (one colour)"
+   ],
+   [
+    "à la mode",
+    "fashionable"
+   ],
+   [
+    "démodé(e)",
+    "old-fashioned"
+   ],
+   [
+    "élégant(e)",
+    "elegant"
+   ],
+   [
+    "décontracté(e)",
+    "casual"
+   ],
+   [
+    "une tenue",
+    "an outfit"
+   ],
+   [
+    "une tenue de travail",
+    "work clothes"
+   ],
+   [
+    "l'apparence",
+    "appearance"
+   ],
+   [
+    "grand(e) / de taille moyenne",
+    "tall / of medium height"
+   ],
+   [
+    "mince",
+    "slim"
+   ],
+   [
+    "costaud(e)",
+    "stocky / sturdy"
+   ],
+   [
+    "les cheveux courts / longs",
+    "short / long hair"
+   ],
+   [
+    "les cheveux bouclés",
+    "curly hair"
+   ],
+   [
+    "les cheveux raides",
+    "straight hair"
+   ],
+   [
+    "chauve",
+    "bald"
+   ],
+   [
+    "une barbe",
+    "a beard"
+   ],
+   [
+    "une moustache",
+    "a moustache"
+   ],
+   [
+    "les yeux marron",
+    "brown eyes"
+   ],
+   [
+    "ressembler à",
+    "to look like"
+   ],
+   [
+    "avoir l'air",
+    "to look / seem"
+   ],
+   [
+    "avoir l'air fatigué",
+    "to look tired"
+   ],
+   [
+    "se maquiller",
+    "to put on make-up"
+   ],
+   [
+    "se raser",
+    "to shave"
+   ],
+   [
+    "se coiffer",
+    "to do one's hair"
+   ],
+   [
+    "un coiffeur / une coiffeuse",
+    "a hairdresser"
+   ],
+   [
+    "se faire couper les cheveux",
+    "to get a haircut"
+   ],
+   [
+    "laver à la main",
+    "to hand-wash"
+   ],
+   [
+    "repasser",
+    "to iron"
+   ],
+   [
+    "une tache",
+    "a stain"
+   ],
+   [
+    "déchiré(e)",
+    "torn"
+   ],
+   [
+    "recoudre",
+    "to sew back on"
+   ],
+   [
+    "la mode",
+    "fashion"
+   ]
+  ]
+ },
+ {
+  "deck": "B1–B2: City, places & services",
+  "level": "B1",
+  "cards": [
+   [
+    "la ville",
+    "the city / town"
+   ],
+   [
+    "un village",
+    "a village"
+   ],
+   [
+    "la campagne",
+    "the countryside"
+   ],
+   [
+    "un arrondissement",
+    "a borough / district"
+   ],
+   [
+    "la mairie / l'hôtel de ville",
+    "city hall"
+   ],
+   [
+    "le bureau de poste",
+    "the post office"
+   ],
+   [
+    "la caserne de pompiers",
+    "the fire station"
+   ],
+   [
+    "le poste de police",
+    "the police station"
+   ],
+   [
+    "le palais de justice",
+    "the courthouse"
+   ],
+   [
+    "une bibliothèque",
+    "a library"
+   ],
+   [
+    "une librairie",
+    "a bookshop"
+   ],
+   [
+    "une boulangerie",
+    "a bakery"
+   ],
+   [
+    "une boucherie",
+    "a butcher's"
+   ],
+   [
+    "une poissonnerie",
+    "a fish shop"
+   ],
+   [
+    "une pâtisserie",
+    "a pastry shop"
+   ],
+   [
+    "un marché",
+    "a market"
+   ],
+   [
+    "une quincaillerie",
+    "a hardware store"
+   ],
+   [
+    "une pharmacie",
+    "a pharmacy"
+   ],
+   [
+    "une clinique",
+    "a clinic"
+   ],
+   [
+    "une banque",
+    "a bank"
+   ],
+   [
+    "un guichet",
+    "a counter / ticket window"
+   ],
+   [
+    "un nettoyeur",
+    "a dry cleaner (Québec)"
+   ],
+   [
+    "une laverie / une buanderie",
+    "a laundromat"
+   ],
+   [
+    "un salon de coiffure",
+    "a hair salon"
+   ],
+   [
+    "un garage",
+    "a car repair shop"
+   ],
+   [
+    "une station-service",
+    "a gas station"
+   ],
+   [
+    "un centre sportif",
+    "a sports centre"
+   ],
+   [
+    "un aréna",
+    "an arena"
+   ],
+   [
+    "un parc",
+    "a park"
+   ],
+   [
+    "une aire de jeux",
+    "a playground"
+   ],
+   [
+    "une place",
+    "a square"
+   ],
+   [
+    "une rue piétonne",
+    "a pedestrian street"
+   ],
+   [
+    "une avenue",
+    "an avenue"
+   ],
+   [
+    "un boulevard",
+    "a boulevard"
+   ],
+   [
+    "une ruelle",
+    "an alley / lane"
+   ],
+   [
+    "un coin de rue",
+    "a street corner"
+   ],
+   [
+    "un feu de circulation",
+    "a traffic light"
+   ],
+   [
+    "un lampadaire",
+    "a street lamp"
+   ],
+   [
+    "une borne-fontaine",
+    "a fire hydrant (Québec)"
+   ],
+   [
+    "une poubelle",
+    "a garbage can"
+   ],
+   [
+    "un banc",
+    "a bench"
+   ],
+   [
+    "un abribus",
+    "a bus shelter"
+   ],
+   [
+    "un édifice / un immeuble",
+    "a building"
+   ],
+   [
+    "un gratte-ciel",
+    "a skyscraper"
+   ],
+   [
+    "un lieu de culte",
+    "a place of worship"
+   ],
+   [
+    "une église",
+    "a church"
+   ],
+   [
+    "une mosquée",
+    "a mosque"
+   ],
+   [
+    "un temple",
+    "a temple"
+   ],
+   [
+    "un gurdwara",
+    "a gurdwara"
+   ],
+   [
+    "une synagogue",
+    "a synagogue"
+   ],
+   [
+    "un cimetière",
+    "a cemetery"
+   ],
+   [
+    "un hôpital",
+    "a hospital"
+   ],
+   [
+    "une école",
+    "a school"
+   ],
+   [
+    "une garderie",
+    "a daycare"
+   ],
+   [
+    "un centre communautaire",
+    "a community centre"
+   ],
+   [
+    "un CLSC",
+    "a local community health centre (Québec)"
+   ],
+   [
+    "les services municipaux",
+    "municipal services"
+   ],
+   [
+    "la collecte des ordures",
+    "garbage collection"
+   ],
+   [
+    "le déneigement",
+    "snow removal"
+   ],
+   [
+    "les travaux routiers",
+    "road works"
+   ],
+   [
+    "un nid-de-poule",
+    "a pothole"
+   ],
+   [
+    "un trottoir glissant",
+    "a slippery sidewalk"
+   ],
+   [
+    "signaler un problème",
+    "to report a problem"
+   ],
+   [
+    "le 311",
+    "city information line"
+   ],
+   [
+    "les taxes municipales",
+    "municipal taxes"
+   ],
+   [
+    "un règlement municipal",
+    "a city bylaw"
+   ],
+   [
+    "un permis de stationnement",
+    "a parking permit"
+   ],
+   [
+    "une vignette",
+    "a permit sticker"
+   ],
+   [
+    "l'urbanisme",
+    "urban planning"
+   ],
+   [
+    "un quartier résidentiel",
+    "a residential area"
+   ],
+   [
+    "un quartier commercial",
+    "a shopping district"
+   ],
+   [
+    "une zone industrielle",
+    "an industrial zone"
+   ],
+   [
+    "la périphérie",
+    "the outskirts"
+   ],
+   [
+    "le centre-ville",
+    "downtown"
+   ],
+   [
+    "animé(e)",
+    "lively"
+   ],
+   [
+    "calme / tranquille",
+    "quiet"
+   ],
+   [
+    "bruyant(e)",
+    "noisy"
+   ],
+   [
+    "sale",
+    "dirty"
+   ],
+   [
+    "propre",
+    "clean"
+   ],
+   [
+    "sécuritaire",
+    "safe (Québec)"
+   ],
+   [
+    "dangereux / dangereuse",
+    "dangerous"
+   ],
+   [
+    "bien desservi(e)",
+    "well served (by transit)"
+   ],
+   [
+    "s'orienter",
+    "to find one's way"
+   ],
+   [
+    "se perdre",
+    "to get lost"
+   ],
+   [
+    "un plan de la ville",
+    "a city map"
+   ],
+   [
+    "indiquer le chemin",
+    "to give directions"
+   ],
+   [
+    "traverser",
+    "to cross"
+   ],
+   [
+    "longer",
+    "to go along"
+   ],
+   [
+    "au bout de la rue",
+    "at the end of the street"
+   ],
+   [
+    "en face de",
+    "opposite"
+   ],
+   [
+    "à côté de",
+    "next to"
+   ],
+   [
+    "au coin de",
+    "at the corner of"
+   ],
+   [
+    "entre",
+    "between"
+   ],
+   [
+    "derrière / devant",
+    "behind / in front of"
+   ],
+   [
+    "loin de / près de",
+    "far from / near"
+   ],
+   [
+    "tout près",
+    "very close"
+   ],
+   [
+    "à deux pas",
+    "a stone's throw away"
+   ]
+  ]
+ },
+ {
+  "deck": "B2: Abstract nouns",
+  "level": "B2",
+  "cards": [
+   [
+    "l'avenir",
+    "the future"
+   ],
+   [
+    "le passé",
+    "the past"
+   ],
+   [
+    "le présent",
+    "the present"
+   ],
+   [
+    "la liberté",
+    "freedom"
+   ],
+   [
+    "la responsabilité",
+    "responsibility"
+   ],
+   [
+    "la confiance",
+    "trust"
+   ],
+   [
+    "la méfiance",
+    "distrust"
+   ],
+   [
+    "la croyance",
+    "belief"
+   ],
+   [
+    "la connaissance",
+    "knowledge"
+   ],
+   [
+    "la sagesse",
+    "wisdom"
+   ],
+   [
+    "la volonté",
+    "will / willpower"
+   ],
+   [
+    "le courage",
+    "courage"
+   ],
+   [
+    "la peur",
+    "fear"
+   ],
+   [
+    "l'espoir",
+    "hope"
+   ],
+   [
+    "le désespoir",
+    "despair"
+   ],
+   [
+    "la réussite",
+    "success"
+   ],
+   [
+    "l'échec",
+    "failure"
+   ],
+   [
+    "le progrès",
+    "progress"
+   ],
+   [
+    "le recul",
+    "decline / step back"
+   ],
+   [
+    "l'évolution",
+    "evolution / change"
+   ],
+   [
+    "le changement",
+    "change"
+   ],
+   [
+    "la tendance",
+    "trend"
+   ],
+   [
+    "le phénomène",
+    "phenomenon"
+   ],
+   [
+    "l'enjeu",
+    "the stake / issue"
+   ],
+   [
+    "le défi",
+    "challenge"
+   ],
+   [
+    "l'obstacle",
+    "obstacle"
+   ],
+   [
+    "la contrainte",
+    "constraint"
+   ],
+   [
+    "la possibilité",
+    "possibility"
+   ],
+   [
+    "l'opportunité / l'occasion",
+    "opportunity"
+   ],
+   [
+    "le risque",
+    "risk"
+   ],
+   [
+    "la menace",
+    "threat"
+   ],
+   [
+    "la conséquence",
+    "consequence"
+   ],
+   [
+    "la cause",
+    "cause"
+   ],
+   [
+    "l'effet",
+    "effect"
+   ],
+   [
+    "l'impact",
+    "impact"
+   ],
+   [
+    "l'influence",
+    "influence"
+   ],
+   [
+    "le lien",
+    "link"
+   ],
+   [
+    "le rapport",
+    "relationship / report"
+   ],
+   [
+    "la relation",
+    "relationship"
+   ],
+   [
+    "le besoin",
+    "need"
+   ],
+   [
+    "l'exigence",
+    "requirement"
+   ],
+   [
+    "l'objectif",
+    "objective"
+   ],
+   [
+    "le but",
+    "goal"
+   ],
+   [
+    "le moyen",
+    "means"
+   ],
+   [
+    "la méthode",
+    "method"
+   ],
+   [
+    "la démarche",
+    "approach / process"
+   ],
+   [
+    "la stratégie",
+    "strategy"
+   ],
+   [
+    "la mesure",
+    "measure"
+   ],
+   [
+    "la solution",
+    "solution"
+   ],
+   [
+    "le compromis",
+    "compromise"
+   ],
+   [
+    "le consensus",
+    "consensus"
+   ],
+   [
+    "le conflit",
+    "conflict"
+   ],
+   [
+    "la tension",
+    "tension"
+   ],
+   [
+    "le malaise",
+    "unease"
+   ],
+   [
+    "la crise",
+    "crisis"
+   ],
+   [
+    "la prise de conscience",
+    "awareness"
+   ],
+   [
+    "la reconnaissance",
+    "recognition / gratitude"
+   ],
+   [
+    "le respect",
+    "respect"
+   ],
+   [
+    "la dignité",
+    "dignity"
+   ],
+   [
+    "la justice",
+    "justice"
+   ],
+   [
+    "l'injustice",
+    "injustice"
+   ],
+   [
+    "l'équité",
+    "fairness / equity"
+   ],
+   [
+    "l'égalité",
+    "equality"
+   ],
+   [
+    "la diversité",
+    "diversity"
+   ],
+   [
+    "l'identité",
+    "identity"
+   ],
+   [
+    "l'appartenance",
+    "belonging"
+   ],
+   [
+    "la solitude",
+    "loneliness"
+   ],
+   [
+    "la solidarité",
+    "solidarity"
+   ],
+   [
+    "la bienveillance",
+    "kindness / goodwill"
+   ],
+   [
+    "l'empathie",
+    "empathy"
+   ],
+   [
+    "l'indifférence",
+    "indifference"
+   ],
+   [
+    "la curiosité",
+    "curiosity"
+   ],
+   [
+    "la créativité",
+    "creativity"
+   ],
+   [
+    "l'imagination",
+    "imagination"
+   ],
+   [
+    "la rigueur",
+    "rigour"
+   ],
+   [
+    "la souplesse",
+    "flexibility"
+   ],
+   [
+    "l'efficacité",
+    "effectiveness / efficiency"
+   ],
+   [
+    "la productivité",
+    "productivity"
+   ],
+   [
+    "la qualité de vie",
+    "quality of life"
+   ],
+   [
+    "le bien-être",
+    "well-being"
+   ],
+   [
+    "le mode de vie",
+    "lifestyle"
+   ],
+   [
+    "le niveau de vie",
+    "standard of living"
+   ],
+   [
+    "la pauvreté",
+    "poverty"
+   ],
+   [
+    "la richesse",
+    "wealth"
+   ],
+   [
+    "la précarité",
+    "insecurity (job, housing)"
+   ],
+   [
+    "la stabilité",
+    "stability"
+   ],
+   [
+    "la sécurité",
+    "security / safety"
+   ],
+   [
+    "la vie privée",
+    "privacy"
+   ],
+   [
+    "l'environnement",
+    "environment"
+   ],
+   [
+    "la durabilité",
+    "sustainability"
+   ],
+   [
+    "le gaspillage",
+    "waste"
+   ],
+   [
+    "la consommation",
+    "consumption"
+   ],
+   [
+    "la mondialisation",
+    "globalization"
+   ],
+   [
+    "l'innovation",
+    "innovation"
+   ],
+   [
+    "la recherche",
+    "research"
+   ],
+   [
+    "la découverte",
+    "discovery"
+   ],
+   [
+    "le savoir-faire",
+    "know-how"
+   ],
+   [
+    "le savoir-vivre",
+    "good manners"
+   ],
+   [
+    "le quotidien",
+    "daily life"
+   ],
+   [
+    "l'essentiel",
+    "the essential"
+   ]
+  ]
+ },
+ {
+  "deck": "B2: Descriptive adjectives",
+  "level": "B2",
+  "cards": [
+   [
+    "essentiel / essentielle",
+    "essential"
+   ],
+   [
+    "indispensable",
+    "indispensable"
+   ],
+   [
+    "nécessaire",
+    "necessary"
+   ],
+   [
+    "inutile",
+    "useless"
+   ],
+   [
+    "efficace",
+    "effective"
+   ],
+   [
+    "inefficace",
+    "ineffective"
+   ],
+   [
+    "pertinent(e)",
+    "relevant"
+   ],
+   [
+    "pratique",
+    "practical / handy"
+   ],
+   [
+    "fiable",
+    "reliable"
+   ],
+   [
+    "précis(e)",
+    "precise"
+   ],
+   [
+    "flou(e)",
+    "vague / blurry"
+   ],
+   [
+    "clair(e)",
+    "clear"
+   ],
+   [
+    "évident(e)",
+    "obvious"
+   ],
+   [
+    "complexe",
+    "complex"
+   ],
+   [
+    "compliqué(e)",
+    "complicated"
+   ],
+   [
+    "simple",
+    "simple"
+   ],
+   [
+    "facile / difficile",
+    "easy / difficult"
+   ],
+   [
+    "exigeant(e)",
+    "demanding"
+   ],
+   [
+    "épuisant(e)",
+    "exhausting"
+   ],
+   [
+    "enrichissant(e)",
+    "enriching"
+   ],
+   [
+    "gratifiant(e)",
+    "rewarding"
+   ],
+   [
+    "passionnant(e)",
+    "fascinating"
+   ],
+   [
+    "captivant(e)",
+    "captivating"
+   ],
+   [
+    "décevant(e)",
+    "disappointing"
+   ],
+   [
+    "inquiétant(e)",
+    "worrying"
+   ],
+   [
+    "rassurant(e)",
+    "reassuring"
+   ],
+   [
+    "choquant(e)",
+    "shocking"
+   ],
+   [
+    "surprenant(e)",
+    "surprising"
+   ],
+   [
+    "étonnant(e)",
+    "astonishing"
+   ],
+   [
+    "remarquable",
+    "remarkable"
+   ],
+   [
+    "exceptionnel / exceptionnelle",
+    "exceptional"
+   ],
+   [
+    "ordinaire",
+    "ordinary"
+   ],
+   [
+    "banal(e)",
+    "commonplace"
+   ],
+   [
+    "rare",
+    "rare / scarce"
+   ],
+   [
+    "fréquent(e)",
+    "frequent"
+   ],
+   [
+    "courant(e)",
+    "common"
+   ],
+   [
+    "habituel / habituelle",
+    "usual"
+   ],
+   [
+    "inhabituel / inhabituelle",
+    "unusual"
+   ],
+   [
+    "récent(e)",
+    "recent"
+   ],
+   [
+    "ancien / ancienne",
+    "old / former"
+   ],
+   [
+    "actuel / actuelle",
+    "current"
+   ],
+   [
+    "moderne",
+    "modern"
+   ],
+   [
+    "traditionnel / traditionnelle",
+    "traditional"
+   ],
+   [
+    "démodé(e)",
+    "outdated"
+   ],
+   [
+    "innovant(e)",
+    "innovative"
+   ],
+   [
+    "coûteux / coûteuse",
+    "costly"
+   ],
+   [
+    "rentable",
+    "profitable"
+   ],
+   [
+    "gratuit(e)",
+    "free of charge"
+   ],
+   [
+    "abordable",
+    "affordable"
+   ],
+   [
+    "accessible",
+    "accessible"
+   ],
+   [
+    "disponible",
+    "available"
+   ],
+   [
+    "occupé(e)",
+    "busy"
+   ],
+   [
+    "libre",
+    "free / available"
+   ],
+   [
+    "complet / complète",
+    "full / complete"
+   ],
+   [
+    "vide",
+    "empty"
+   ],
+   [
+    "plein(e)",
+    "full"
+   ],
+   [
+    "nombreux / nombreuse",
+    "numerous"
+   ],
+   [
+    "important(e)",
+    "important / large"
+   ],
+   [
+    "considérable",
+    "considerable"
+   ],
+   [
+    "énorme",
+    "huge"
+   ],
+   [
+    "léger / légère",
+    "light / slight"
+   ],
+   [
+    "lourd(e)",
+    "heavy"
+   ],
+   [
+    "grave",
+    "serious"
+   ],
+   [
+    "sérieux / sérieuse",
+    "serious"
+   ],
+   [
+    "urgent(e)",
+    "urgent"
+   ],
+   [
+    "prioritaire",
+    "priority"
+   ],
+   [
+    "secondaire",
+    "secondary"
+   ],
+   [
+    "principal(e)",
+    "main"
+   ],
+   [
+    "majeur(e)",
+    "major"
+   ],
+   [
+    "mineur(e)",
+    "minor"
+   ],
+   [
+    "global(e)",
+    "overall"
+   ],
+   [
+    "local(e)",
+    "local"
+   ],
+   [
+    "public / publique",
+    "public"
+   ],
+   [
+    "privé(e)",
+    "private"
+   ],
+   [
+    "social(e)",
+    "social"
+   ],
+   [
+    "économique",
+    "economic / economical"
+   ],
+   [
+    "politique",
+    "political"
+   ],
+   [
+    "culturel / culturelle",
+    "cultural"
+   ],
+   [
+    "linguistique",
+    "linguistic"
+   ],
+   [
+    "professionnel / professionnelle",
+    "professional"
+   ],
+   [
+    "personnel / personnelle",
+    "personal"
+   ],
+   [
+    "juste",
+    "fair / right"
+   ],
+   [
+    "injuste",
+    "unfair"
+   ],
+   [
+    "légitime",
+    "legitimate"
+   ],
+   [
+    "acceptable",
+    "acceptable"
+   ],
+   [
+    "inacceptable",
+    "unacceptable"
+   ],
+   [
+    "raisonnable",
+    "reasonable"
+   ],
+   [
+    "excessif / excessive",
+    "excessive"
+   ],
+   [
+    "modéré(e)",
+    "moderate"
+   ],
+   [
+    "prudent(e)",
+    "cautious"
+   ],
+   [
+    "imprudent(e)",
+    "reckless"
+   ],
+   [
+    "optimiste",
+    "optimistic"
+   ],
+   [
+    "pessimiste",
+    "pessimistic"
+   ],
+   [
+    "réaliste",
+    "realistic"
+   ],
+   [
+    "irréaliste",
+    "unrealistic"
+   ],
+   [
+    "fier / fière",
+    "proud"
+   ],
+   [
+    "reconnaissant(e)",
+    "grateful"
+   ],
+   [
+    "accueillant(e)",
+    "welcoming"
+   ]
+  ]
+ },
+ {
+  "deck": "B1–B2: Adverbs & nuance words",
+  "level": "B2",
+  "cards": [
+   [
+    "vraiment",
+    "really"
+   ],
+   [
+    "tout à fait",
+    "completely / absolutely"
+   ],
+   [
+    "absolument",
+    "absolutely"
+   ],
+   [
+    "complètement",
+    "completely"
+   ],
+   [
+    "entièrement",
+    "entirely"
+   ],
+   [
+    "totalement",
+    "totally"
+   ],
+   [
+    "à peine",
+    "barely / hardly"
+   ],
+   [
+    "presque",
+    "almost"
+   ],
+   [
+    "environ",
+    "about / approximately"
+   ],
+   [
+    "à peu près",
+    "roughly"
+   ],
+   [
+    "plutôt",
+    "rather / fairly"
+   ],
+   [
+    "assez",
+    "quite / enough"
+   ],
+   [
+    "trop",
+    "too / too much"
+   ],
+   [
+    "tellement",
+    "so (much)"
+   ],
+   [
+    "si",
+    "so"
+   ],
+   [
+    "tant",
+    "so much"
+   ],
+   [
+    "autant",
+    "as much"
+   ],
+   [
+    "davantage",
+    "more"
+   ],
+   [
+    "de plus en plus",
+    "more and more"
+   ],
+   [
+    "de moins en moins",
+    "less and less"
+   ],
+   [
+    "surtout",
+    "especially"
+   ],
+   [
+    "notamment",
+    "notably / in particular"
+   ],
+   [
+    "particulièrement",
+    "particularly"
+   ],
+   [
+    "également",
+    "also / equally"
+   ],
+   [
+    "aussi",
+    "also"
+   ],
+   [
+    "même",
+    "even"
+   ],
+   [
+    "seulement / uniquement",
+    "only"
+   ],
+   [
+    "ne… que",
+    "only"
+   ],
+   [
+    "pourtant",
+    "yet / however"
+   ],
+   [
+    "cependant",
+    "however"
+   ],
+   [
+    "néanmoins",
+    "nevertheless"
+   ],
+   [
+    "toutefois",
+    "however"
+   ],
+   [
+    "d'ailleurs",
+    "besides / by the way"
+   ],
+   [
+    "en effet",
+    "indeed"
+   ],
+   [
+    "en fait",
+    "actually"
+   ],
+   [
+    "en réalité",
+    "in reality"
+   ],
+   [
+    "effectivement",
+    "indeed / that's right"
+   ],
+   [
+    "évidemment",
+    "obviously"
+   ],
+   [
+    "bien sûr",
+    "of course"
+   ],
+   [
+    "sans doute",
+    "probably"
+   ],
+   [
+    "sans aucun doute",
+    "without a doubt"
+   ],
+   [
+    "probablement",
+    "probably"
+   ],
+   [
+    "peut-être",
+    "maybe"
+   ],
+   [
+    "certainement",
+    "certainly"
+   ],
+   [
+    "forcément",
+    "necessarily"
+   ],
+   [
+    "pas forcément",
+    "not necessarily"
+   ],
+   [
+    "apparemment",
+    "apparently"
+   ],
+   [
+    "visiblement",
+    "clearly / visibly"
+   ],
+   [
+    "heureusement",
+    "fortunately"
+   ],
+   [
+    "malheureusement",
+    "unfortunately"
+   ],
+   [
+    "finalement",
+    "in the end"
+   ],
+   [
+    "enfin",
+    "finally / well"
+   ],
+   [
+    "d'abord",
+    "first"
+   ],
+   [
+    "ensuite",
+    "then"
+   ],
+   [
+    "puis",
+    "then"
+   ],
+   [
+    "alors",
+    "so / then"
+   ],
+   [
+    "donc",
+    "so / therefore"
+   ],
+   [
+    "ainsi",
+    "thus / like this"
+   ],
+   [
+    "soudain / tout à coup",
+    "suddenly"
+   ],
+   [
+    "rapidement",
+    "quickly"
+   ],
+   [
+    "lentement",
+    "slowly"
+   ],
+   [
+    "progressivement",
+    "gradually"
+   ],
+   [
+    "peu à peu",
+    "little by little"
+   ],
+   [
+    "immédiatement",
+    "immediately"
+   ],
+   [
+    "aussitôt",
+    "right away"
+   ],
+   [
+    "déjà",
+    "already"
+   ],
+   [
+    "encore",
+    "still / again"
+   ],
+   [
+    "toujours",
+    "always / still"
+   ],
+   [
+    "jamais",
+    "never / ever"
+   ],
+   [
+    "parfois / quelquefois",
+    "sometimes"
+   ],
+   [
+    "souvent",
+    "often"
+   ],
+   [
+    "rarement",
+    "rarely"
+   ],
+   [
+    "régulièrement",
+    "regularly"
+   ],
+   [
+    "constamment",
+    "constantly"
+   ],
+   [
+    "généralement",
+    "generally"
+   ],
+   [
+    "habituellement",
+    "usually"
+   ],
+   [
+    "normalement",
+    "normally"
+   ],
+   [
+    "exactement",
+    "exactly"
+   ],
+   [
+    "précisément",
+    "precisely"
+   ],
+   [
+    "simplement",
+    "simply"
+   ],
+   [
+    "facilement",
+    "easily"
+   ],
+   [
+    "difficilement",
+    "with difficulty"
+   ],
+   [
+    "volontiers",
+    "gladly"
+   ],
+   [
+    "exprès",
+    "on purpose"
+   ],
+   [
+    "par hasard",
+    "by chance"
+   ],
+   [
+    "ensemble",
+    "together"
+   ],
+   [
+    "ailleurs",
+    "elsewhere"
+   ],
+   [
+    "partout",
+    "everywhere"
+   ],
+   [
+    "nulle part",
+    "nowhere"
+   ],
+   [
+    "quelque part",
+    "somewhere"
+   ],
+   [
+    "dedans / dehors",
+    "inside / outside"
+   ],
+   [
+    "dessus / dessous",
+    "on top / underneath"
+   ],
+   [
+    "au moins",
+    "at least"
+   ],
+   [
+    "du moins",
+    "at least (restriction)"
+   ],
+   [
+    "plus ou moins",
+    "more or less"
+   ],
+   [
+    "de toute façon",
+    "anyway"
+   ],
+   [
+    "quand même",
+    "still / all the same"
+   ],
+   [
+    "tout de même",
+    "nevertheless"
+   ],
+   [
+    "autrement",
+    "otherwise"
+   ],
+   [
+    "sinon",
+    "otherwise / if not"
+   ]
+  ]
+ }
+]

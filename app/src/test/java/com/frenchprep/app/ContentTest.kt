@@ -12,7 +12,9 @@ class ContentTest {
         println("lessons=${c.lessons.size} cards=${c.cards.size} decks=${c.cards.map { it.deck }.distinct().size} quizzes=${c.quizzes.size} " +
             "reading=${c.reading.size} listening=${c.listening.size} writing=${c.writing.size} speaking=${c.speaking.size} mocks=${c.mocks.size}")
         assertEquals(38, c.lessons.size)
-        assertTrue(c.cards.size > 2500)
+        assertTrue(c.cards.size > 3700)
+        assertEquals(18, c.writing.size)
+        assertEquals(18, c.speaking.size)
         assertEquals(8, c.reading.size)
         assertEquals(6, c.listening.size)
         assertEquals(6, c.mocks.size)
@@ -77,5 +79,43 @@ class ContentTest {
     @Test fun examplesSplit() {
         assertEquals("Bonjour" to "Hello", Content.splitExample("=Bonjour|Hello"))
         assertEquals("a | b".substringBefore("|").trim() to "b", Content.splitExample("=a | b"))
+    }
+
+    @Test fun dictationScoring() {
+        val (w, score) = dictationCheck("Je suis allé à l'école.", "je suis alle a l'école")
+        assertEquals(listOf(0, 0, 1, 1, 0), w.map { it.kind })
+        assertEquals(80, score)
+        val (w2, s2) = dictationCheck("Il fait très beau aujourd'hui.", "il fait beau aujourdhui")
+        assertEquals(listOf(0, 0, 2, 0, 2), w2.map { it.kind })
+        assertEquals(60, s2)
+        assertEquals(100, dictationCheck("Bonjour, Marc !", "bonjour marc").second)
+    }
+
+    @Test fun dictationSentencesAreClean() {
+        assertTrue(c.dictation.size > 200)
+        c.dictation.forEach { (lvl, t) ->
+            assertTrue(t, lvl.isNotEmpty() && !t.contains("___") && !t.contains("/") && !t.contains("("))
+        }
+    }
+
+    @Test fun answerKeysResolve() {
+        val q = c.quizzes.first()
+        val f = c.find("${q.id}#0")!!
+        assertEquals(q.questions[0].prompt, f.q.prompt)
+        assertNull(f.passage)
+        val m = c.mocks.first { it.id == "mock2" }
+        val mf = c.find("mock2/L/1#0")!!
+        assertEquals(m.listening[1].questions[0].prompt, mf.q.prompt)
+        assertNotNull(mf.passage!!.script)
+        assertEquals("mock:L:${mf.q.level}", c.topicOf(mf.key, mf.q))
+        assertTrue(c.topicTitle(c.topicOf(mf.key, mf.q)).startsWith("Mock listening"))
+        val r = c.reading.first()
+        assertEquals(r.id, c.topicOf("${r.id}#0", r.questions[0]))
+        assertNull(c.find("nope#0")); assertNull(c.find("mock2/R/99#0")); assertNull(c.find("garbage"))
+    }
+
+    @Test fun planHelpers() {
+        assertEquals(14, mockEvery(100)); assertEquals(7, mockEvery(30)); assertEquals(3, mockEvery(10))
+        assertTrue(phaseAdvice(-1).contains("passed"))
     }
 }

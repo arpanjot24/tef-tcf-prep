@@ -85,6 +85,12 @@ fun MockScreen(m: MockExam) {
                         saved = true
                         app.store.saveMock(JSONObject().put("id", m.id).put("title", m.title).put("date", LocalDate.now().toString())
                             .put("ce", r.second).put("ceN", r.third).put("co", l.second).put("coN", l.third))
+                        listOf(Triple("R", m.reading, readAns), Triple("L", m.listening, listenAns)).forEach { (sec, items, ans) ->
+                            items.forEachIndexed { i, p -> p.questions.forEachIndexed { j, q ->
+                                val k = "${m.id}/$sec/$i#$j"
+                                app.store.recordAnswer(k, app.content.topicOf(k, q), ans[i to j] == q.answer)
+                            } }
+                        }
                     }
                     MockResults(m, readAns, listenAns, r, l)
                 }
@@ -213,6 +219,7 @@ fun ProgressScreen() {
                 }
                 if (msg.isNotEmpty()) Text(msg, style = MaterialTheme.typography.bodySmall)
             }
+            item { SettingsSection() }
             item { SectionTitle("Mock exams") }
             val hist = store.mockHistory()
             if (hist.isEmpty()) item { Text("No mock exam yet.") }

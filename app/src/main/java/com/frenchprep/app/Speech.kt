@@ -4,6 +4,7 @@ import android.content.Context
 import android.os.Bundle
 import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
+import android.speech.tts.Voice
 import androidx.compose.runtime.mutableStateOf
 import java.util.Locale
 
@@ -14,6 +15,9 @@ class Speech(ctx: Context, private val store: Store) {
     val missingVoice = mutableStateOf(false)
 
     private var tts: TextToSpeech? = null
+
+    /** Installed French voices (Canadian first). Different speakers get different voices when there are several. */
+    private var voices: List<Voice> = emptyList()
 
     init {
         tts = TextToSpeech(ctx.applicationContext) { status ->
@@ -30,27 +34,40 @@ class Speech(ctx: Context, private val store: Store) {
                     @Deprecated("Deprecated in Java")
                     override fun onError(id: String?) { speaking.value = false }
                 })
+                voices = runCatching {
+                    val fr = t.voices.orEmpty().filter {
+                        it.locale.language == "fr" && !it.isNetworkConnectionRequired &&
+                            TextToSpeech.Engine.KEY_FEATURE_NOT_INSTALLED !in it.features.orEmpty()
+                    }
+                    val ca = fr.filter { it.locale.country == "CA" }.sortedBy { it.name }
+                    ca.ifEmpty { fr.filter { it.locale.country == "FR" }.sortedBy { it.name } }
+                }.getOrDefault(emptyList())
                 ready.value = true
             } else missingVoice.value = true
         }
     }
 
     /** Speak one text. Strips the hints in brackets/parentheses that are for reading only. */
-    fun say(text: String) = sayLines(listOf(text))
+    fun say(text: String, rate: Float? = null) = sayLines(listOf(text), rate)
 
     /**
      * Speak a dialogue. Lines may start with "A:", "B:", "C:"; each speaker gets a different pitch
      * so the listener can tell voices apart.
      */
-    fun sayLines(lines: List<String>) {
+    fun sayLines(lines: List<String>, rate: Float? = null) {
         val t = tts ?: return
         t.stop()
-        t.setSpeechRate(store.speechRate)
+        t.setSpeechRate(rate ?: store.speechRate)
         lines.forEachIndexed { i, raw ->
             val m = Regex("^([A-Z]):\\s*").find(raw)
             val speaker = m?.groupValues?.get(1)
             val text = clean(raw.removePrefix(m?.value ?: ""))
-            t.setPitch(when (speaker) { "B" -> 1.25f; "C" -> 0.8f; else -> 1.0f })
+            val n = when (speaker) { "B" -> 1; "C" -> 2; else -> 0 }
+            if (voices.size >= 2) {
+                runCatching { t.voice = voices[n % voices.size] }
+                // Only two voices: the third speaker still needs to sound different.
+                t.setPitch(if (n >= voices.size) 0.85f else 1.0f)
+            } else t.setPitch(when (speaker) { "B" -> 1.25f; "C" -> 0.8f; else -> 1.0f })
             val id = if (i == lines.lastIndex) "last" else "u$i"
             t.speak(text, TextToSpeech.QUEUE_ADD, Bundle(), id)
             if (i != lines.lastIndex) t.playSilentUtterance(350, TextToSpeech.QUEUE_ADD, "s$i")

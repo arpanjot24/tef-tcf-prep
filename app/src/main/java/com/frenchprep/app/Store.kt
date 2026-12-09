@@ -56,7 +56,7 @@ class Store(ctx: Context) {
             else -> max(1, (s.interval * ease * (if (grade == 1) 0.8 else if (grade == 3) 1.3 else 1.0)).roundToInt())
         }
         srs[id] = SrsState(ease, interval, reps, today() + interval)
-        saveSrs(); markActive()
+        bumpToday("actCards"); saveSrs(); markActive()
     }
 
     private fun saveSrs() {
@@ -70,7 +70,7 @@ class Store(ctx: Context) {
     fun best(id: String): Int = p.getInt("best_$id", -1)
     fun saveScore(id: String, percent: Int) {
         if (percent > best(id)) p.edit().putInt("best_$id", percent).apply()
-        markActive()
+        bumpToday("actQuiz"); markActive()
     }
 
     // ---- mock exam history ----
@@ -100,5 +100,92 @@ class Store(ctx: Context) {
     fun streak(): Int {
         val last = p.getLong("lastDay", -1)
         return if (last >= today() - 1) p.getInt("streak", 0) else 0
+    }
+
+    fun activeToday() = p.getLong("lastDay", -1) == today()
+
+    // ---- answers, mistakes and weak topics ----
+    /** Keys of questions answered wrong and not yet answered right since. Key = "setId#index". */
+    private val mistakes: MutableSet<String> = JSONArray(p.getString("mistakes", "[]")).let { a ->
+        (0 until a.length()).map { a.getString(it) }.toMutableSet()
+    }
+    /** topic -> [right, wrong] */
+    private val stats: MutableMap<String, IntArray> = JSONObject(p.getString("stats", "{}")!!).let { o ->
+        o.keys().asSequence().associateWith { k -> o.getJSONArray(k).let { intArrayOf(it.getInt(0), it.getInt(1)) } }.toMutableMap()
+    }
+
+    fun recordAnswer(key: String, topic: String, ok: Boolean) {
+        val st = stats.getOrPut(topic) { intArrayOf(0, 0) }
+        if (ok) st[0]++ else st[1]++
+        if (ok) mistakes.remove(key) else mistakes.add(key)
+        saveAnswers()
+    }
+    fun mistakes(): Set<String> = mistakes
+    fun dismissMistake(key: String) { mistakes.remove(key); saveAnswers() }
+    fun stats(): Map<String, IntArray> = stats
+
+    private fun saveAnswers() {
+        val o = JSONObject(); stats.forEach { (k, v) -> o.put(k, JSONArray(listOf(v[0], v[1]))) }
+        p.edit().putString("mistakes", JSONArray(mistakes.toList()).toString()).putString("stats", o.toString()).apply()
+        version.intValue++
+    }
+
+    // ---- today's activity, for the study plan ----
+    fun bumpToday(field: String) {
+        val e = p.edit()
+        if (p.getLong("actDay", -1) != today()) {
+            e.putLong("actDay", today()); ACT.forEach { e.putInt(it, 0) }
+        }
+        e.putInt(field, todayCount(field) + 1).apply()
+        version.intValue++
+    }
+    fun todayCount(field: String) = if (p.getLong("actDay", -1) == today()) p.getInt(field, 0) else 0
+
+    // ---- study plan ----
+    /** Exam date as epoch day, or -1 if not set. */
+    var examDay: Long
+        get() = p.getLong("examDay", -1)
+        set(v) { p.edit().putLong("examDay", v).apply(); version.intValue++ }
+    /** Hour of the daily reminder, or -1 for off. */
+    var reminderHour: Int
+        get() = p.getInt("remindHour", -1)
+        set(v) { p.edit().putInt("remindHour", v).apply(); version.intValue++ }
+    fun lastMockDay(): Long? = mockHistory().lastOrNull()?.optString("date")?.let {
+        runCatching { LocalDate.parse(it).toEpochDay() }.getOrNull()
+    }
+    fun dueCount() = srs.values.count { it.due <= today() }
+
+    // ---- appearance: 0 = follow phone, 1 = light, 2 = dark ----
+    val theme = mutableIntStateOf(p.getInt("theme", 0))
+    fun setTheme(v: Int) { p.edit().putInt("theme", v).apply(); theme.intValue = v }
+
+    // ---- backup ----
+    fun exportJson(): String {
+        val o = JSONObject()
+        p.all.forEach { (k, v) ->
+            val tag = when (v) { is String -> "s"; is Int -> "i"; is Long -> "l"; is Float -> "f"; is Boolean -> "b"; else -> null }
+            if (tag != null) o.put(k, JSONArray().put(tag).put(v))
+        }
+        return JSONObject().put("app", "frenchprep").put("format", 1).put("prefs", o).toString(1)
+    }
+
+    /** Replaces all progress with the backup. Throws if the file isn't a backup of this app. */
+    fun importJson(text: String) {
+        val root = JSONObject(text)
+        require(root.optString("app") == "frenchprep") { "This isn't a Prép TEF/TCF backup file." }
+        val o = root.getJSONObject("prefs")
+        val e = p.edit().clear()
+        o.keys().forEach { k ->
+            val a = o.getJSONArray(k)
+            when (a.getString(0)) {
+                "s" -> e.putString(k, a.getString(1)); "i" -> e.putInt(k, a.getInt(1)); "l" -> e.putLong(k, a.getLong(1))
+                "f" -> e.putFloat(k, a.getDouble(1).toFloat()); "b" -> e.putBoolean(k, a.getBoolean(1))
+            }
+        }
+        e.commit()
+    }
+
+    companion object {
+        val ACT = listOf("actCards", "actQuiz", "actDict")
     }
 }

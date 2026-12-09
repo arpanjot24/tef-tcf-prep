@@ -54,7 +54,7 @@ fun PassageListScreen(listening: Boolean) {
 
 /** Runs any question list; shows the reading text or plays the listening script above it. */
 @Composable
-fun QuizScreen(title: String, id: String, passage: Passage) {
+fun QuizScreen(title: String, id: String, passage: Passage, keys: List<String>? = null) {
     val app = LocalApp.current
     val qs = passage.questions
     var index by remember { mutableIntStateOf(0) }
@@ -101,7 +101,11 @@ fun QuizScreen(title: String, id: String, passage: Passage) {
                 LinearProgressIndicator(progress = { index / qs.size.toFloat() }, modifier = Modifier.fillMaxWidth())
                 Text("Question ${index + 1} of ${qs.size}", style = MaterialTheme.typography.labelLarge)
                 key(index) {
-                    QuestionCard(qs[index]) { ok -> results[index] = ok }
+                    QuestionCard(qs[index]) { ok ->
+                        results[index] = ok
+                        val k = keys?.getOrNull(index) ?: "$id#$index"
+                        app.store.recordAnswer(k, app.content.topicOf(k, qs[index]), ok)
+                    }
                 }
                 if (results[index] != null) {
                     Button(onClick = {

@@ -53,6 +53,51 @@ class Content(
 ) {
     val decks: List<String> = cards.map { it.deck }.distinct()
     fun quiz(id: String?) = quizzes.firstOrNull { it.id == id }
+    fun lessonForQuiz(id: String) = lessons.firstOrNull { it.quiz == id }
+
+    /** A question found from its answer key ("setId#index", or "mockId/R|L/doc#index" for mocks). */
+    data class Found(val key: String, val q: Question, val set: String, val setTitle: String, val passage: Passage?, val level: String)
+
+    fun find(key: String): Found? {
+        val set = key.substringBeforeLast('#')
+        val j = key.substringAfterLast('#').toIntOrNull() ?: return null
+        if ('/' in set) {
+            val parts = set.split('/')
+            if (parts.size != 3) return null
+            val m = mocks.firstOrNull { it.id == parts[0] } ?: return null
+            val p = (if (parts[1] == "R") m.reading else m.listening).getOrNull(parts[2].toIntOrNull() ?: return null) ?: return null
+            val q = p.questions.getOrNull(j) ?: return null
+            val part = if (parts[1] == "R") "Reading" else "Listening"
+            return Found(key, q, set, "${m.title} · $part document ${parts[2].toInt() + 1}", p, q.level ?: "")
+        }
+        quiz(set)?.let { qs -> return qs.questions.getOrNull(j)?.let { Found(key, it, set, qs.title, null, qs.level) } }
+        (reading + listening).firstOrNull { it.id == set }?.let { p ->
+            return p.questions.getOrNull(j)?.let { Found(key, it, set, p.title, p, p.level) }
+        }
+        return null
+    }
+
+    /** Statistics topic: the quiz/passage, or for mocks the section and level ("mock:R:B2"). */
+    fun topicOf(key: String, q: Question): String {
+        val set = key.substringBeforeLast('#')
+        return if ('/' in set) "mock:${set.split('/')[1]}:${q.level ?: "?"}" else set
+    }
+
+    fun topicTitle(topic: String): String = if (topic.startsWith("mock:")) {
+        val (_, sec, lvl) = topic.split(':')
+        "Mock ${if (sec == "R") "reading" else "listening"} · $lvl questions"
+    } else quiz(topic)?.title ?: (reading + listening).firstOrNull { it.id == topic }?.title ?: topic
+
+    /** Sentences for dictation: lesson examples and practice listening lines, with their level. */
+    val dictation: List<Pair<String, String>> by lazy {
+        val bad = Regex("""[/→()\[\]|…·]|___""")
+        fun ok(t: String) = t.length in 12..110 && ' ' in t && !bad.containsMatchIn(t)
+        val fromLessons = lessons.filter { it.level != "EXAM" }.flatMap { l ->
+            l.body.filter { it.startsWith("=") }.map { l.level to splitExample(it).first }
+        }
+        val fromListening = listening.flatMap { p -> p.script.orEmpty().map { p.level to it.replace(Regex("""^[A-Z]:\s*"""), "").trim() } }
+        (fromLessons + fromListening).filter { ok(it.second) }.distinctBy { it.second }
+    }
 
     companion object {
         private val levelOrder = listOf("A1", "A2", "B1", "B2", "C1", "C2", "EXAM")

@@ -2,6 +2,7 @@ package com.frenchprep.app
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
+import androidx.activity.SystemBarStyle
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -27,7 +28,7 @@ sealed interface Screen {
     data object Decks : Screen
     data class Review(val deck: String?) : Screen
     data object Quizzes : Screen
-    data class QuizRun(val title: String, val id: String, val passage: Passage) : Screen
+    data class QuizRun(val title: String, val id: String, val passage: Passage, val keys: List<String>? = null) : Screen
     data object Reading : Screen
     data object Listening : Screen
     data object Writing : Screen
@@ -37,6 +38,9 @@ sealed interface Screen {
     data object Mocks : Screen
     data class MockRun(val mock: MockExam) : Screen
     data object Progress : Screen
+    data object Mistakes : Screen
+    data object Plan : Screen
+    data object Dictation : Screen
 }
 
 class App(val content: Content, val store: Store, val speech: Speech) {
@@ -56,7 +60,15 @@ class MainActivity : ComponentActivity() {
         val store = Store(this)
         app = App(Content.load(this), store, Speech(this, store))
         setContent {
-            AppTheme {
+            val mode = store.theme.intValue
+            val dark = if (mode == 0) isSystemInDarkTheme() else mode == 2
+            LaunchedEffect(dark) {
+                val t = android.graphics.Color.TRANSPARENT
+                enableEdgeToEdge(
+                    statusBarStyle = if (dark) SystemBarStyle.dark(t) else SystemBarStyle.light(t, t),
+                    navigationBarStyle = if (dark) SystemBarStyle.dark(t) else SystemBarStyle.light(t, t))
+            }
+            AppTheme(dark) {
                 CompositionLocalProvider(LocalApp provides app) {
                     val screen = app.stack.last()
                     BackHandler(enabled = app.stack.size > 1) { app.back() }
@@ -68,7 +80,7 @@ class MainActivity : ComponentActivity() {
                             Screen.Decks -> DecksScreen()
                             is Screen.Review -> ReviewScreen(screen.deck)
                             Screen.Quizzes -> QuizzesScreen()
-                            is Screen.QuizRun -> QuizScreen(screen.title, screen.id, screen.passage)
+                            is Screen.QuizRun -> QuizScreen(screen.title, screen.id, screen.passage, screen.keys)
                             Screen.Reading -> PassageListScreen(listening = false)
                             Screen.Listening -> PassageListScreen(listening = true)
                             Screen.Writing -> TaskListScreen(speaking = false)
@@ -78,6 +90,9 @@ class MainActivity : ComponentActivity() {
                             Screen.Mocks -> MocksScreen()
                             is Screen.MockRun -> MockScreen(screen.mock)
                             Screen.Progress -> ProgressScreen()
+                            Screen.Mistakes -> MistakesScreen()
+                            Screen.Plan -> PlanScreen()
+                            Screen.Dictation -> DictationScreen()
                         }
                         UpdatePopup()
                     }
@@ -93,9 +108,12 @@ private val Navy = Color(0xFF1E3A8A)
 private val Red = Color(0xFFDC2626)
 
 @Composable
-fun AppTheme(content: @Composable () -> Unit) {
-    val scheme = if (isSystemInDarkTheme())
-        darkColorScheme(primary = Color(0xFF93B4FF), secondary = Color(0xFFFF8A8A), tertiary = Color(0xFF7DD3A8))
+fun AppTheme(dark: Boolean, content: @Composable () -> Unit) {
+    val scheme = if (dark)
+        darkColorScheme(primary = Color(0xFF93B4FF), onPrimary = Color(0xFF0B1E4F),
+            primaryContainer = Color(0xFF1E3A8A), onPrimaryContainer = Color(0xFFDCE6FF),
+            secondary = Color(0xFFFF8A8A), secondaryContainer = Color(0xFF7F1D1D), onSecondaryContainer = Color(0xFFFFE1E1),
+            tertiary = Color(0xFF7DD3A8))
     else
         lightColorScheme(primary = Navy, secondary = Red, tertiary = Color(0xFF047857),
             primaryContainer = Color(0xFFDCE6FF), secondaryContainer = Color(0xFFFFE1E1))
@@ -143,6 +161,9 @@ fun HomeScreen() {
                         Button(onClick = { app.go(Screen.Review(null)) }, modifier = Modifier.fillMaxWidth()) {
                             Text("Start today's review")
                         }
+                        Spacer(Modifier.height(8.dp))
+                        PlanChecklist(due, newLeft)
+                        if (store.examDay < 0) TextButton(onClick = { app.go(Screen.Plan) }) { Text("📅 Set your exam date for a day-by-day plan") }
                     }
                 }
             }
@@ -152,12 +173,15 @@ fun HomeScreen() {
             item { SectionTitle("1 · Learn") }
             item { HomeTile("📘 Lessons", "Grammar & vocab from your books and notes, corrected", Screen.Lessons) }
             item { HomeTile("🗂️ Flashcards", "${app.content.cards.size} cards with spaced repetition", Screen.Decks) }
+            item { HomeTile("🎯 Study plan & reminders", "Exam countdown, daily checklist, reminder notification", Screen.Plan) }
             item { SectionTitle("2 · Practise") }
             item { HomeTile("✏️ Quizzes & worksheets", "${app.content.quizzes.size} sets, including your worksheets with answer keys", Screen.Quizzes) }
             item { HomeTile("📖 Reading (compréhension écrite)", "Exam-style texts + stories from your book", Screen.Reading) }
             item { HomeTile("🎧 Listening (compréhension orale)", "Dialogues and announcements read aloud", Screen.Listening) }
             item { HomeTile("📝 Writing (expression écrite)", "TEF sections A/B, TCF tasks 1–3, with models", Screen.Writing) }
             item { HomeTile("🎤 Speaking (expression orale)", "Record yourself and compare with model answers", Screen.Speaking) }
+            item { HomeTile("✍️ Dictation", "Hear a sentence, type it, see every mistake", Screen.Dictation) }
+            item { HomeTile("🔁 My mistakes (${store.mistakes().size})", "Weak topics and every question you got wrong, to retry", Screen.Mistakes) }
             item { SectionTitle("3 · Test yourself") }
             item { HomeTile("⏱️ Mock exams", "Timed, with estimated NCLC level", Screen.Mocks) }
             item { HomeTile("📊 Progress", "Scores, cards, mock history", Screen.Progress) }
