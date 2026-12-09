@@ -12,7 +12,7 @@ class ContentTest {
         println("lessons=${c.lessons.size} cards=${c.cards.size} decks=${c.cards.map { it.deck }.distinct().size} quizzes=${c.quizzes.size} " +
             "reading=${c.reading.size} listening=${c.listening.size} writing=${c.writing.size} speaking=${c.speaking.size} mocks=${c.mocks.size}")
         assertEquals(38, c.lessons.size)
-        assertTrue(c.cards.size > 3700)
+        assertTrue(c.cards.size > 3900)
         assertEquals(18, c.writing.size)
         assertEquals(18, c.speaking.size)
         assertEquals(8, c.reading.size)
@@ -134,5 +134,31 @@ class ContentTest {
         val deck = c.cards.filter { it.deck == "B1–B2: Health & body" }
         val ch = cardChoices(deck.first(), c.cards, false, rnd)
         assertTrue(ch.all { o -> deck.any { it.en == o } })
+    }
+
+    @Test fun speakingTargetsAndScores() {
+        assertTrue("un collègue" in spokenTargets("un / une collègue"))
+        assertTrue("une collègue" in spokenTargets("un / une collègue"))
+        assertEquals(listOf("le dîner"), spokenTargets("le dîner (Québec)"))
+        assertEquals(listOf("fatigué"), spokenTargets("fatigué(e)"))
+        assertEquals(listOf("demander à quelqu'un de"), spokenTargets("demander à qqn de"))
+        // Accents can't be heard, so they don't count; the best of the recognizer's guesses wins.
+        assertEquals(100, speechCheck("Je suis allé à l'école.", listOf("je suis alle a l'ecole")).second)
+        assertEquals(100, speechCheck("un / une collègue", listOf("un collègue")).second)
+        assertEquals(100, speechCheck("Bonjour", listOf("bonne jour", "bonjour")).second)
+        // Extra or missing words lower the score.
+        assertEquals(50, speechCheck("bonjour", listOf("bonjour madame")).second)
+        assertEquals(50, speechCheck("bonjour madame", listOf("bonjour")).second)
+    }
+
+    @Test fun shadowingLines() {
+        c.listening.forEach { assertEquals(it.script, shadowLines(it)) }
+        c.reading.forEach { p ->
+            val lines = shadowLines(p)
+            assertTrue(p.id, lines.isNotEmpty())
+            assertTrue(p.id, lines.all { it.split(' ').size >= 3 })
+        }
+        val oral = c.cards.filter { it.deck.startsWith("Oral: ") }
+        assertTrue(oral.size >= 150)
     }
 }

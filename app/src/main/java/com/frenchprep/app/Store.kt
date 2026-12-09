@@ -85,9 +85,10 @@ class Store(ctx: Context) {
     fun saveDraft(id: String, text: String) = p.edit().putString("draft_$id", text).apply()
 
     // ---- flashcards as multiple choice ----
-    var cardMcq: Boolean
-        get() = p.getBoolean("cardMcq", false)
-        set(v) { p.edit().putBoolean("cardMcq", v).apply(); version.intValue++ }
+    /** How flashcards are shown: 0 = flip card, 1 = multiple choice, 2 = say it aloud. */
+    var cardMode: Int
+        get() = p.getInt("cardMode", if (p.getBoolean("cardMcq", false)) 1 else 0)
+        set(v) { p.edit().putInt("cardMode", v).apply(); version.intValue++ }
 
     // ---- listening speed ----
     var speechRate: Float
@@ -191,6 +192,6 @@ class Store(ctx: Context) {
     }
 
     companion object {
-        val ACT = listOf("actCards", "actQuiz", "actDict")
+        val ACT = listOf("actCards", "actQuiz", "actDict", "actSpeak")
     }
 }

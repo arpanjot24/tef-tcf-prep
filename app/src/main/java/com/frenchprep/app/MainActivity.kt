@@ -26,7 +26,7 @@ sealed interface Screen {
     data object Lessons : Screen
     data class LessonView(val lesson: Lesson) : Screen
     data object Decks : Screen
-    data class Review(val deck: String?) : Screen
+    data class Review(val deck: String?, val mode: Int? = null, val all: Boolean = false) : Screen
     data object Quizzes : Screen
     data class QuizRun(val title: String, val id: String, val passage: Passage, val keys: List<String>? = null) : Screen
     data object Reading : Screen
@@ -41,6 +41,10 @@ sealed interface Screen {
     data object Mistakes : Screen
     data object Plan : Screen
     data object Dictation : Screen
+    data object Repeat : Screen
+    data object Shadowing : Screen
+    data class Shadow(val passage: Passage) : Screen
+    data object PhraseBank : Screen
 }
 
 class App(val content: Content, val store: Store, val speech: Speech) {
@@ -78,7 +82,7 @@ class MainActivity : ComponentActivity() {
                             Screen.Lessons -> LessonsScreen()
                             is Screen.LessonView -> LessonScreen(screen.lesson)
                             Screen.Decks -> DecksScreen()
-                            is Screen.Review -> ReviewScreen(screen.deck)
+                            is Screen.Review -> ReviewScreen(screen.deck, screen.mode, screen.all)
                             Screen.Quizzes -> QuizzesScreen()
                             is Screen.QuizRun -> QuizScreen(screen.title, screen.id, screen.passage, screen.keys)
                             Screen.Reading -> PassageListScreen(listening = false)
@@ -93,6 +97,10 @@ class MainActivity : ComponentActivity() {
                             Screen.Mistakes -> MistakesScreen()
                             Screen.Plan -> PlanScreen()
                             Screen.Dictation -> DictationScreen()
+                            Screen.Repeat -> RepeatScreen()
+                            Screen.Shadowing -> ShadowListScreen()
+                            is Screen.Shadow -> ShadowScreen(screen.passage)
+                            Screen.PhraseBank -> PhraseBankScreen()
                         }
                         UpdatePopup()
                     }
@@ -181,6 +189,10 @@ fun HomeScreen() {
             item { HomeTile("📝 Writing (expression écrite)", "TEF sections A/B, TCF tasks 1–3, with models", Screen.Writing) }
             item { HomeTile("🎤 Speaking (expression orale)", "Record yourself and compare with model answers", Screen.Speaking) }
             item { HomeTile("✍️ Dictation", "Hear a sentence, type it, see every mistake", Screen.Dictation) }
+            item { SectionTitle("Speak better") }
+            item { HomeTile("🗣️ Repeat after me", "Say a sentence; the phone shows which words it understood", Screen.Repeat) }
+            item { HomeTile("🎙️ Shadowing", "Repeat dialogues and texts line by line to build fluency", Screen.Shadowing) }
+            item { HomeTile("💬 Oral phrase bank", "150 ready-made phrases for the speaking exam", Screen.PhraseBank) }
             item { HomeTile("🔁 My mistakes (${store.mistakes().size})", "Weak topics and every question you got wrong, to retry", Screen.Mistakes) }
             item { SectionTitle("3 · Test yourself") }
             item { HomeTile("⏱️ Mock exams", "Timed, with estimated NCLC level", Screen.Mocks) }
