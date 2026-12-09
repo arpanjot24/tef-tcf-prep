@@ -3,13 +3,14 @@
 An Android app for preparing for the **TEF Canada** and **TCF Canada** French tests (Express Entry, PR, citizenship).
 
 ## What's inside
-- **Lessons** (A1 → B1 + exam guides): grammar and vocabulary from class notes, worksheets and a beginner book, with mistakes corrected and marked ⚠️.
+- **Lessons** (A1 → B2 + exam guides): grammar and vocabulary from class notes, worksheets and a beginner book, with mistakes corrected and marked ⚠️.
 - **Flashcards** with spaced repetition (SM-2). Every lesson example becomes a card, and you can tap to hear it.
 - **Quizzes & worksheets** with full answer keys: multiple choice, typed answers with accent checking, and self-checked translations.
 - **Reading & listening** in exam style. Listening is read aloud by the phone's French (Canada) voice.
 - **Writing** (TEF sections A/B, TCF tasks 1–3) with a timer, word count, examiner checklist and model answers.
 - **Speaking** with a timer, speech recognition so you can see what the phone understood, and model answers.
-- **Mock exam**: timed, with an estimated TEF score and NCLC level.
+- **Mock exams**: 1 half-length and 5 full-length (40 reading + 40 listening questions each), timed, with an estimated TEF score and NCLC level.
+- **B1–B2 vocabulary**: 20 exam themes (work, health, housing, immigration…), about 1,950 cards.
 - **In-app update popup**: the app checks the latest GitHub release when it opens.
 
 ## Install
@@ -22,4 +23,4 @@ Download the latest `.apk` from [Releases](../../releases/latest) and open it on
 This bumps the version, runs the tests, builds a signed APK, pushes, and creates the GitHub release. The release must be signed with the same key (`C:/Users/hp/android-build-tools/frenchprep.keystore`, never committed). **Back up that file and `frenchprep-signing.properties`.** Without them, updates can't install over the existing app.
 
 ## Content
-JSON files in `app/src/main/assets/`: `lessons_*.json`, `cards.json`, `quizzes_*.json`, `reading*.json`, `listening.json`, `writing.json`, `speaking.json`, `mock.json`. Add content there and run `./gradlew testDebugUnitTest` to validate it.
+JSON files in `app/src/main/assets/`: `lessons_*.json`, `cards*.json`, `quizzes_*.json`, `reading*.json`, `listening.json`, `writing.json`, `speaking.json`, `mock*.json`. Add content there and run `./gradlew testDebugUnitTest` to validate it.

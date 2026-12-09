@@ -1,0 +1,1080 @@
+[
+ {
+  "id": "mock5",
+  "title": "Mock exam 5 (full-length)",
+  "note": "Full TEF Canada format: 40 reading questions in 60 minutes, then 40 listening questions in 40 minutes. Themes: immigration, culture, family and safety.",
+  "reading": {
+   "minutes": 60,
+   "items": [
+    {
+     "text": "PARC DU MONT-ROYAL\nLes chiens doivent être tenus en laisse.\nInterdit de faire des feux.\nLe parc ferme à minuit.",
+     "q": [
+      {
+       "p": "Que doivent faire les propriétaires de chiens ?",
+       "o": [
+        "Payer un billet pour le chien",
+        "Laisser les chiens courir librement",
+        "Garder leur chien en laisse",
+        "Laisser leur chien à l'entrée"
+       ],
+       "a": 2,
+       "l": "A1"
+      },
+      {
+       "p": "À quelle heure le parc ferme-t-il ?",
+       "o": [
+        "À 20 h",
+        "Il ne ferme jamais.",
+        "À minuit",
+        "À 22 h"
+       ],
+       "a": 2,
+       "l": "A1"
+      }
+     ]
+    },
+    {
+     "text": "Coucou Inès ! Le film commence à 19 h 40 au cinéma Beaubien. On se retrouve devant l'entrée à 19 h 15 ? J'ai déjà acheté les billets en ligne. Sam",
+     "q": [
+      {
+       "p": "À quelle heure commence le film ?",
+       "o": [
+        "À 19 h",
+        "À 19 h 40",
+        "À 19 h 15",
+        "À 20 h"
+       ],
+       "a": 1,
+       "l": "A1"
+      },
+      {
+       "p": "Pourquoi Inès n'a-t-elle pas besoin d'acheter de billet ?",
+       "o": [
+        "Le film est gratuit.",
+        "Elle paiera à l'entrée.",
+        "Elle a une carte de membre.",
+        "Sam a déjà acheté les billets."
+       ],
+       "a": 3,
+       "l": "A2"
+      }
+     ]
+    },
+    {
+     "text": "FESTIVAL DES CULTURES DU MONDE – 21 et 22 juin\nParc Jarry, de 11 h à 22 h. Entrée libre.\nAu programme : musique, danse, cuisine de plus de 30 pays et ateliers pour enfants.\nEn cas de pluie, les spectacles auront lieu sous le grand chapiteau.",
+     "q": [
+      {
+       "p": "Combien coûte l'entrée au festival ?",
+       "o": [
+        "C'est gratuit.",
+        "Le prix varie selon l'âge.",
+        "10 $",
+        "5 $"
+       ],
+       "a": 0,
+       "l": "A2"
+      },
+      {
+       "p": "Qu'est-ce qu'il y a pour les enfants ?",
+       "o": [
+        "Un spectacle de magie",
+        "Une piscine",
+        "Un manège",
+        "Des ateliers"
+       ],
+       "a": 3,
+       "l": "A2"
+      },
+      {
+       "p": "Que se passera-t-il s'il pleut ?",
+       "o": [
+        "Le festival sera annulé.",
+        "Le festival sera reporté.",
+        "Les spectacles auront lieu sous un chapiteau.",
+        "Les spectacles auront lieu dans une école."
+       ],
+       "a": 2,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "text": "CITOYENNETÉ CANADIENNE – CONVOCATION\nVous êtes convoqué(e) à l'examen de citoyenneté le 12 octobre à 9 h. Présentez-vous 30 minutes à l'avance avec : cette lettre, votre carte de résident permanent et deux pièces d'identité originales. Les personnes de 55 ans et plus n'ont pas à passer l'examen.",
+     "q": [
+      {
+       "p": "À quelle heure faut-il arriver ?",
+       "o": [
+        "À 8 h",
+        "À 9 h",
+        "À 9 h 30",
+        "À 8 h 30"
+       ],
+       "a": 3,
+       "l": "A2"
+      },
+      {
+       "p": "Que faut-il apporter ?",
+       "o": [
+        "Un formulaire rempli",
+        "Des photocopies de ses documents",
+        "Une photo et un passeport seulement",
+        "La lettre, la carte de RP et deux pièces d'identité originales"
+       ],
+       "a": 3,
+       "l": "A2"
+      },
+      {
+       "p": "Qui est dispensé de l'examen ?",
+       "o": [
+        "Les réfugiés",
+        "Les personnes de 55 ans et plus",
+        "Les personnes qui parlent français",
+        "Les enfants"
+       ],
+       "a": 1,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "text": "CHERCHE GARDIENNE\nFamille de Brossard cherche gardienne pour deux enfants (3 et 6 ans), du lundi au vendredi, de 15 h 30 à 18 h. Aller chercher le plus grand à l'école à pied, préparer la collation et jouer avec les enfants. 18 $ / heure. Non-fumeuse. Références exigées.",
+     "q": [
+      {
+       "p": "Quel est l'horaire de travail ?",
+       "o": [
+        "En semaine, de 15 h 30 à 18 h",
+        "La nuit",
+        "Le week-end",
+        "Le matin"
+       ],
+       "a": 0,
+       "l": "A2"
+      },
+      {
+       "p": "Laquelle de ces tâches fait partie du travail ?",
+       "o": [
+        "Faire le ménage de la maison",
+        "Préparer le souper de la famille",
+        "Aller chercher l'enfant de 6 ans à l'école",
+        "Conduire les enfants en voiture"
+       ],
+       "a": 2,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "text": "Nouveau : la carte Accès Montréal\nLes résidents de Montréal peuvent désormais obtenir gratuitement la carte Accès Montréal. Elle donne droit à des rabais dans plus de 200 lieux culturels et sportifs : musées, piscines, cinémas et spectacles. Pour l'obtenir, il suffit de présenter une preuve d'adresse récente (facture ou bail) et une pièce d'identité avec photo dans un bureau Accès Montréal. La carte est valide deux ans.",
+     "q": [
+      {
+       "p": "Que permet la carte ?",
+       "o": [
+        "D'utiliser gratuitement l'autobus",
+        "D'emprunter des livres",
+        "D'obtenir des rabais dans des lieux culturels et sportifs",
+        "De voter aux élections"
+       ],
+       "a": 2,
+       "l": "B1"
+      },
+      {
+       "p": "Que faut-il présenter pour l'obtenir ?",
+       "o": [
+        "Un passeport et un permis de conduire",
+        "Une lettre de l'employeur",
+        "Une carte de crédit",
+        "Une preuve d'adresse récente et une pièce d'identité avec photo"
+       ],
+       "a": 3,
+       "l": "B1"
+      },
+      {
+       "p": "Combien de temps la carte est-elle valide ?",
+       "o": [
+        "Un an",
+        "Deux ans",
+        "Cinq ans",
+        "À vie"
+       ],
+       "a": 1,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "text": "Bonjour Monsieur Gagné,\nJe vous écris au nom des parents du comité d'école. Comme vous le savez, l'intersection devant l'école est très dangereuse : les voitures roulent vite et il n'y a pas de brigadier scolaire le matin. Deux enfants ont failli être frappés le mois dernier. Nous vous demandons donc d'installer un panneau d'arrêt et d'affecter un brigadier entre 7 h 45 et 8 h 15. Nous serions heureux de vous rencontrer pour en discuter.\nRespectueusement,\nMélanie Côté, présidente du comité de parents",
+     "q": [
+      {
+       "p": "Qui est probablement M. Gagné ?",
+       "o": [
+        "Un parent d'élève",
+        "Un responsable municipal",
+        "Un policier",
+        "Un enseignant"
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Quel problème la lettre signale-t-elle ?",
+       "o": [
+        "Le manque de places à l'école",
+        "Le bruit des voitures",
+        "Une intersection dangereuse devant l'école",
+        "Le prix des autobus scolaires"
+       ],
+       "a": 2,
+       "l": "B1"
+      },
+      {
+       "p": "Que demandent les parents ?",
+       "o": [
+        "Une piste cyclable",
+        "La fermeture de la rue",
+        "Un panneau d'arrêt et un brigadier le matin",
+        "Un nouvel autobus scolaire"
+       ],
+       "a": 2,
+       "l": "B1"
+      },
+      {
+       "p": "Que signifie « deux enfants ont failli être frappés » ?",
+       "o": [
+        "Deux enfants ont presque été frappés.",
+        "Deux enfants ont été punis.",
+        "Deux enfants ont été blessés.",
+        "Deux enfants se sont battus."
+       ],
+       "a": 0,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "text": "Les grands-parents, piliers des familles immigrantes\nDans de nombreuses familles immigrantes, les grands-parents jouent un rôle essentiel : ils gardent les enfants, préparent les repas et transmettent la langue et les traditions du pays d'origine. Le programme de parrainage des parents et grands-parents permet de les faire venir au Canada, mais les places sont limitées et attribuées par tirage au sort. Beaucoup de familles se tournent donc vers le « super visa », qui permet des séjours prolongés sans donner le statut de résident permanent.",
+     "q": [
+      {
+       "p": "Quel rôle jouent souvent les grands-parents selon le texte ?",
+       "o": [
+        "Ils travaillent pour soutenir la famille.",
+        "Ils gardent les enfants et transmettent la langue et les traditions.",
+        "Ils s'occupent des démarches administratives.",
+        "Ils financent les études."
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Comment les places du programme de parrainage sont-elles attribuées ?",
+       "o": [
+        "Par tirage au sort",
+        "Selon le revenu",
+        "Selon la date de demande",
+        "Selon l'âge"
+       ],
+       "a": 0,
+       "l": "B1"
+      },
+      {
+       "p": "Qu'est-ce que le « super visa » permet ?",
+       "o": [
+        "De travailler au Canada",
+        "Des séjours prolongés sans statut de résident permanent",
+        "D'obtenir la citoyenneté",
+        "D'obtenir la résidence permanente"
+       ],
+       "a": 1,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "text": "Le bénévolat, un tremplin vers l'emploi\nPour de nombreux nouveaux arrivants, le bénévolat est bien plus qu'un geste de générosité. C'est aussi une manière d'acquérir une première expérience canadienne, de pratiquer le français et de se constituer un réseau. Certains employeurs le considèrent d'ailleurs comme une véritable expérience de travail. Les centres d'action bénévole de chaque région proposent des postes variés : accueil dans des banques alimentaires, aide aux devoirs, accompagnement de personnes âgées. Il est toutefois conseillé de choisir une activité liée à son domaine professionnel, afin d'en tirer le maximum.",
+     "q": [
+      {
+       "p": "Selon le texte, quels avantages le bénévolat offre-t-il aux nouveaux arrivants ?",
+       "o": [
+        "Un salaire et des avantages sociaux",
+        "De l'expérience, la pratique du français et un réseau",
+        "Un logement gratuit",
+        "Un permis de travail"
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Comment certains employeurs considèrent-ils le bénévolat ?",
+       "o": [
+        "Comme un loisir",
+        "Comme une véritable expérience de travail",
+        "Comme une perte de temps",
+        "Comme une obligation légale"
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "Quel conseil le texte donne-t-il ?",
+       "o": [
+        "Choisir une activité liée à son domaine",
+        "Faire du bénévolat seulement le week-end",
+        "Éviter les banques alimentaires",
+        "Faire plusieurs activités à la fois"
+       ],
+       "a": 0,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "text": "La fraude des grands-parents\nLa police met en garde contre une arnaque qui vise les personnes âgées. Un fraudeur téléphone en se faisant passer pour un petit-enfant en difficulté : il aurait eu un accident ou serait en prison et aurait besoin d'argent immédiatement. Il supplie la victime de ne rien dire à ses parents. Parfois, un faux avocat ou un faux policier prend ensuite le relais. Un complice vient même chercher l'argent à domicile. Les policiers rappellent qu'il faut toujours raccrocher et rappeler soi-même un membre de la famille pour vérifier l'histoire.",
+     "q": [
+      {
+       "p": "Qui sont les victimes visées par cette arnaque ?",
+       "o": [
+        "Les jeunes",
+        "Les personnes âgées",
+        "Les touristes",
+        "Les commerçants"
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Pourquoi le fraudeur demande-t-il à la victime de ne rien dire aux parents ?",
+       "o": [
+        "Pour protéger la famille",
+        "Parce que c'est la loi",
+        "Parce que les parents sont en voyage",
+        "Pour éviter que l'histoire soit vérifiée"
+       ],
+       "a": 3,
+       "l": "B2"
+      },
+      {
+       "p": "Que recommande la police ?",
+       "o": [
+        "Raccrocher et rappeler soi-même un membre de la famille",
+        "Appeler la banque de la victime",
+        "Demander le nom de l'avocat",
+        "Envoyer l'argent rapidement"
+       ],
+       "a": 0,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "text": "Patrimoine : faut-il sauver les vieilles églises ?\nAu Québec, des centaines d'églises ont été fermées au cours des vingt dernières années, faute de fidèles et d'argent pour les entretenir. Que faire de ces bâtiments imposants, souvent situés au cœur des villages ? Certains ont été transformés en bibliothèques, en salles de spectacle ou en logements. D'autres ont été démolis, au grand regret de citoyens attachés à ce patrimoine.\nLe débat oppose deux visions : pour les uns, ces églises font partie de l'identité collective et méritent d'être protégées, même si l'on n'y pratique plus la religion ; pour les autres, l'argent public serait mieux investi dans des besoins plus urgents. Entre les deux, une solution semble s'imposer : la reconversion, qui permet de conserver le bâtiment tout en lui donnant une nouvelle vie utile à la communauté.",
+     "q": [
+      {
+       "p": "Pourquoi de nombreuses églises ont-elles fermé ?",
+       "o": [
+        "À cause d'incendies",
+        "Parce que la loi l'a imposé",
+        "Faute de fidèles et d'argent",
+        "Pour construire des logements"
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Quelles sont les deux visions opposées ?",
+       "o": [
+        "Religieux contre non-religieux",
+        "Démolir ou vendre",
+        "Protéger le patrimoine ou investir l'argent ailleurs",
+        "Ville contre campagne"
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Quelle solution semble s'imposer selon le texte ?",
+       "o": [
+        "La vente à des entreprises privées",
+        "La démolition",
+        "La réouverture des églises",
+        "La reconversion des bâtiments"
+       ],
+       "a": 3,
+       "l": "C1"
+      },
+      {
+       "p": "Le mot « reconversion » signifie ici…",
+       "o": [
+        "la conversion religieuse",
+        "la rénovation à l'identique",
+        "la vente d'un bâtiment",
+        "le fait de transformer un bâtiment pour un nouvel usage"
+       ],
+       "a": 3,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "text": "Langue et identité : le défi des familles bilingues\nDans les familles immigrantes, la transmission de la langue d'origine se heurte souvent à une réalité simple : les enfants, scolarisés en français et entourés d'amis francophones, finissent par préférer la langue de l'école. Vers l'adolescence, beaucoup comprennent encore la langue de leurs parents, mais ne la parlent plus. Les linguistes parlent alors de « bilinguisme passif ».\nOr, cette perte n'est pas inévitable. Les familles qui réussissent à transmettre leur langue ont souvent adopté des règles claires, comme parler uniquement la langue d'origine à la maison, et multiplié les occasions de l'utiliser : séjours dans le pays d'origine, cours du samedi, appels réguliers avec les grands-parents. Contrairement à une crainte répandue, ce maintien ne nuit pas à l'apprentissage du français ; il le favoriserait même.",
+     "q": [
+      {
+       "p": "Pourquoi les enfants préfèrent-ils souvent le français ?",
+       "o": [
+        "Ils ont honte de leurs origines.",
+        "Ils vont à l'école et ont des amis en français.",
+        "La langue d'origine est trop difficile.",
+        "Leurs parents l'exigent."
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "Qu'est-ce que le « bilinguisme passif » ?",
+       "o": [
+        "Comprendre une langue sans la parler",
+        "Parler deux langues parfaitement",
+        "Refuser de parler une langue",
+        "Apprendre deux langues en même temps"
+       ],
+       "a": 0,
+       "l": "C1"
+      },
+      {
+       "p": "Quelles stratégies utilisent les familles qui réussissent ?",
+       "o": [
+        "Des cours privés intensifs seulement",
+        "Des règles claires et de nombreuses occasions de pratiquer la langue",
+        "Elles évitent le français à la maison et à l'école.",
+        "Elles retournent vivre dans leur pays."
+       ],
+       "a": 1,
+       "l": "C1"
+      },
+      {
+       "p": "Que dit le texte au sujet de l'apprentissage du français ?",
+       "o": [
+        "Maintenir la langue d'origine ne lui nuit pas et pourrait l'aider.",
+        "Il faut choisir une seule langue.",
+        "La langue d'origine lui nuit.",
+        "Les enfants bilingues apprennent plus lentement."
+       ],
+       "a": 0,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "text": "Chronique – La nostalgie des nouveaux arrivants\nOn parle souvent de choc culturel, plus rarement de ce qui vient après. Les premiers mois, tout est nouveauté : l'hiver, la langue, les codes sociaux. Puis vient une période plus sournoise, où l'enthousiasme du départ s'est dissipé sans que le sentiment d'être chez soi soit encore né. C'est souvent à ce moment que la nostalgie frappe le plus fort : l'odeur d'un plat, une chanson, une fête manquée au pays.\nCette étape n'a rien d'un échec. Elle témoigne, au contraire, d'un attachement à deux mondes, qu'il serait vain de vouloir trancher. On ne remplace pas une appartenance par une autre ; on en accumule. Le jour où l'on se surprend à s'ennuyer de Montréal pendant des vacances à Delhi, on comprend que l'on a, sans s'en rendre compte, construit un second chez-soi.",
+     "q": [
+      {
+       "p": "Selon l'auteur, quand la nostalgie est-elle la plus forte ?",
+       "o": [
+        "Dès l'arrivée",
+        "Quand l'enthousiasme du départ est passé, mais qu'on ne se sent pas encore chez soi",
+        "Pendant les vacances",
+        "Après dix ans"
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "Comment l'auteur considère-t-il cette période ?",
+       "o": [
+        "Comme le signe d'un attachement à deux mondes",
+        "Comme une étape à éviter",
+        "Comme une maladie",
+        "Comme un échec de l'intégration"
+       ],
+       "a": 0,
+       "l": "C1"
+      },
+      {
+       "p": "Que signifie « on ne remplace pas une appartenance par une autre ; on en accumule » ?",
+       "o": [
+        "Il faut oublier son pays d'origine.",
+        "L'appartenance est impossible.",
+        "Il faut choisir un seul pays.",
+        "On peut appartenir à plusieurs lieux à la fois."
+       ],
+       "a": 3,
+       "l": "C1"
+      },
+      {
+       "p": "Le mot « sournoise » qualifie une période…",
+       "o": [
+        "très courte",
+        "difficile de façon discrète, inattendue",
+        "administrative",
+        "joyeuse et facile"
+       ],
+       "a": 1,
+       "l": "C1"
+      }
+     ]
+    }
+   ]
+  },
+  "listening": {
+   "minutes": 40,
+   "items": [
+    {
+     "script": [
+      "A: Bonjour, une table pour deux, s'il vous plaît.",
+      "B: Vous avez une réservation ?",
+      "A: Non.",
+      "B: Pas de problème, suivez-moi. Près de la fenêtre, ça vous va ?"
+     ],
+     "q": [
+      {
+       "p": "Où sont ces personnes ?",
+       "o": [
+        "À la banque",
+        "Dans un restaurant",
+        "Dans un hôtel",
+        "Dans un magasin"
+       ],
+       "a": 1,
+       "l": "A1"
+      },
+      {
+       "p": "Combien de personnes vont manger ?",
+       "o": [
+        "Deux",
+        "Quatre",
+        "Trois",
+        "Une"
+       ],
+       "a": 0,
+       "l": "A1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Attention, s'il vous plaît. Un petit garçon de cinq ans, prénommé Léo, attend ses parents au comptoir du service à la clientèle, près de l'entrée principale. Merci."
+     ],
+     "q": [
+      {
+       "p": "Quel âge a l'enfant ?",
+       "o": [
+        "Neuf ans",
+        "Cinq ans",
+        "Sept ans",
+        "Trois ans"
+       ],
+       "a": 1,
+       "l": "A1"
+      },
+      {
+       "p": "Où attend l'enfant ?",
+       "o": [
+        "À la caisse",
+        "Au comptoir du service à la clientèle",
+        "Dans le stationnement",
+        "Aux toilettes"
+       ],
+       "a": 1,
+       "l": "A2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Maman, je peux aller au parc avec Yanis ?",
+      "B: Oui, mais tu reviens avant 18 h. On mange tôt ce soir parce que ton père travaille de nuit."
+     ],
+     "q": [
+      {
+       "p": "Où veut aller l'enfant ?",
+       "o": [
+        "Chez Yanis",
+        "À la piscine",
+        "Au cinéma",
+        "Au parc"
+       ],
+       "a": 3,
+       "l": "A2"
+      },
+      {
+       "p": "Pourquoi doit-il rentrer avant 18 h ?",
+       "o": [
+        "Il a des devoirs.",
+        "La famille mange tôt ce soir.",
+        "Sa mère sort.",
+        "Il va pleuvoir."
+       ],
+       "a": 1,
+       "l": "A2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Bonjour, ici la bibliothèque Marc-Favreau. Le livre que vous avez réservé, « Le Petit Prince », est maintenant disponible. Vous avez sept jours pour venir le chercher. Après ce délai, il sera remis sur les rayons."
+     ],
+     "q": [
+      {
+       "p": "Pourquoi la bibliothèque appelle-t-elle ?",
+       "o": [
+        "Parce qu'un livre réservé est disponible",
+        "Pour annoncer la fermeture",
+        "Pour proposer un abonnement",
+        "Pour une amende"
+       ],
+       "a": 0,
+       "l": "A2"
+      },
+      {
+       "p": "Combien de temps la personne a-t-elle pour venir ?",
+       "o": [
+        "Un mois",
+        "Sept jours",
+        "Trois jours",
+        "Vingt-quatre heures"
+       ],
+       "a": 1,
+       "l": "A2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Je voudrais deux billets pour le spectacle de samedi.",
+      "B: Il ne reste que des places au balcon, à 45 $ chacune.",
+      "A: D'accord, je les prends."
+     ],
+     "q": [
+      {
+       "p": "Quel est le problème ?",
+       "o": [
+        "Il ne reste que des places au balcon.",
+        "Le spectacle est annulé.",
+        "Les billets sont gratuits.",
+        "Le spectacle est dimanche."
+       ],
+       "a": 0,
+       "l": "A2"
+      },
+      {
+       "p": "Combien la personne va-t-elle payer en tout ?",
+       "o": [
+        "45 $",
+        "54 $",
+        "90 $",
+        "100 $"
+       ],
+       "a": 2,
+       "l": "A2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Tu as reçu ta lettre pour la cérémonie de citoyenneté ?",
+      "B: Oui ! C'est le 3 mars. Je suis tellement contente. Ça fait sept ans que je suis arrivée.",
+      "A: Félicitations ! Tu vas inviter ta famille ?",
+      "B: Mon mari et les enfants, bien sûr. Mais mes parents ne pourront pas venir d'Inde, alors ma sœur va filmer la cérémonie pour eux."
+     ],
+     "q": [
+      {
+       "p": "Que va-t-il se passer le 3 mars ?",
+       "o": [
+        "Un mariage",
+        "Un départ en voyage",
+        "Une cérémonie de citoyenneté",
+        "Un examen"
+       ],
+       "a": 2,
+       "l": "B1"
+      },
+      {
+       "p": "Depuis combien de temps la femme est-elle au Canada ?",
+       "o": [
+        "Trois ans",
+        "Cinq ans",
+        "Dix ans",
+        "Sept ans"
+       ],
+       "a": 3,
+       "l": "B1"
+      },
+      {
+       "p": "Que fera sa sœur ?",
+       "o": [
+        "Elle filmera la cérémonie pour leurs parents.",
+        "Elle viendra d'Inde.",
+        "Elle organisera une fête.",
+        "Elle gardera les enfants."
+       ],
+       "a": 0,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Bonjour, j'appelle parce que mon fils de 4 ans a une forte fièvre depuis hier soir.",
+      "B: Est-ce qu'il boit bien ? Est-ce qu'il a des boutons sur la peau ou de la difficulté à respirer ?",
+      "A: Il boit un peu, il n'a pas de boutons, il respire normalement.",
+      "B: D'accord. Vous pouvez lui donner de l'acétaminophène selon son poids. S'il a encore de la fièvre dans 48 heures, ou s'il a de la difficulté à respirer, consultez un médecin."
+     ],
+     "q": [
+      {
+       "p": "Pourquoi la mère appelle-t-elle ?",
+       "o": [
+        "Son fils a des boutons.",
+        "Son fils ne mange pas.",
+        "Son fils s'est blessé.",
+        "Son fils a une forte fièvre."
+       ],
+       "a": 3,
+       "l": "B1"
+      },
+      {
+       "p": "Que lui conseille l'infirmière ?",
+       "o": [
+        "D'attendre une semaine",
+        "De donner de l'acétaminophène selon le poids de l'enfant",
+        "D'aller tout de suite à l'urgence",
+        "D'arrêter de le faire boire"
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Dans quel cas faut-il consulter un médecin ?",
+       "o": [
+        "Si l'enfant a faim",
+        "Si la fièvre dure encore 48 heures ou s'il a du mal à respirer",
+        "Si l'enfant dort beaucoup",
+        "Dans tous les cas"
+       ],
+       "a": 1,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Alors, ce voyage en Gaspésie ?",
+      "B: Magnifique ! Les paysages sont incroyables. Par contre, on a eu de la pluie quatre jours sur sept.",
+      "A: Oh non ! Qu'est-ce que vous avez fait ?",
+      "B: On a visité des musées et on a beaucoup mangé ! Le homard, c'était le meilleur que j'ai jamais goûté."
+     ],
+     "q": [
+      {
+       "p": "Où l'homme est-il allé en voyage ?",
+       "o": [
+        "En France",
+        "À Toronto",
+        "En Gaspésie",
+        "En Ontario"
+       ],
+       "a": 2,
+       "l": "B1"
+      },
+      {
+       "p": "Quel problème a-t-il eu ?",
+       "o": [
+        "Sa voiture est tombée en panne.",
+        "Il a souvent plu.",
+        "Il est tombé malade.",
+        "L'hôtel était fermé."
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Qu'a-t-il particulièrement aimé ?",
+       "o": [
+        "Les plages",
+        "Les musées",
+        "Le temps",
+        "Le homard"
+       ],
+       "a": 3,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Message de la police. Au cours des dernières semaines, plusieurs vols ont été commis dans des voitures stationnées dans le quartier. Dans la majorité des cas, des objets de valeur étaient visibles à l'intérieur. Nous rappelons aux citoyens de verrouiller leur véhicule et de ne laisser aucun sac, téléphone ou ordinateur à la vue. Toute personne témoin d'un comportement suspect peut communiquer avec le poste de quartier."
+     ],
+     "q": [
+      {
+       "p": "Quel est le problème dans le quartier ?",
+       "o": [
+        "Des accidents",
+        "Des vols dans des voitures",
+        "Des vols de voitures",
+        "Du vandalisme"
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Qu'ont en commun la plupart des cas ?",
+       "o": [
+        "Ils ont eu lieu le jour.",
+        "Ils ont eu lieu au centre commercial.",
+        "Les voitures n'étaient pas verrouillées.",
+        "Des objets de valeur étaient visibles."
+       ],
+       "a": 3,
+       "l": "B1"
+      },
+      {
+       "p": "Que demande la police aux témoins ?",
+       "o": [
+        "De poursuivre les voleurs",
+        "De communiquer avec le poste de quartier",
+        "De prendre des photos",
+        "De ne rien faire"
+       ],
+       "a": 1,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Tu as vu ? Ma fille veut prendre une année sabbatique avant l'université pour voyager.",
+      "B: C'est une excellente idée, non ? Elle va apprendre énormément.",
+      "A: Peut-être, mais j'ai peur qu'elle ne reprenne jamais ses études.",
+      "B: Je comprends. Mais si elle a un plan clair, avec un travail pour financer le voyage et une admission différée à l'université, le risque est faible."
+     ],
+     "q": [
+      {
+       "p": "Que veut faire la fille ?",
+       "o": [
+        "Abandonner ses études",
+        "Prendre une année pour voyager avant l'université",
+        "Travailler à temps plein",
+        "Étudier à l'étranger"
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "De quoi la mère a-t-elle peur ?",
+       "o": [
+        "Que le voyage coûte trop cher",
+        "Que sa fille se fasse voler",
+        "Que sa fille se sente seule",
+        "Que sa fille ne reprenne pas ses études"
+       ],
+       "a": 3,
+       "l": "B2"
+      },
+      {
+       "p": "Que conseille son ami ?",
+       "o": [
+        "De s'assurer que sa fille a un plan clair",
+        "D'interdire le voyage",
+        "De partir avec elle",
+        "De payer le voyage"
+       ],
+       "a": 0,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Entrevue avec une avocate en droit de l'immigration.",
+      "A: Maître Nguyen, quelles sont les erreurs les plus fréquentes dans les demandes d'immigration ?",
+      "B: La plus courante, c'est un dossier incomplet : un document manquant, une traduction non certifiée, une signature oubliée. Ça peut sembler mineur, mais un dossier incomplet est souvent renvoyé sans même être étudié, ce qui fait perdre des mois. La deuxième erreur, plus grave, c'est l'incohérence : par exemple, des dates d'emploi qui ne correspondent pas d'un formulaire à l'autre. Les agents peuvent y voir une fausse déclaration, ce qui peut entraîner une interdiction de territoire de cinq ans."
+     ],
+     "q": [
+      {
+       "p": "Quelle est l'erreur la plus fréquente selon l'avocate ?",
+       "o": [
+        "Présenter un dossier incomplet",
+        "Mentir sur son âge",
+        "Payer en retard",
+        "Choisir le mauvais programme"
+       ],
+       "a": 0,
+       "l": "B2"
+      },
+      {
+       "p": "Quelle conséquence peut avoir un dossier incomplet ?",
+       "o": [
+        "Il est renvoyé sans être étudié, ce qui fait perdre du temps.",
+        "Il est transféré à un autre bureau.",
+        "Une amende",
+        "Il est accepté plus vite."
+       ],
+       "a": 0,
+       "l": "B2"
+      },
+      {
+       "p": "Quelle est l'erreur la plus grave ?",
+       "o": [
+        "Un formulaire écrit à la main",
+        "Une demande envoyée trop tôt",
+        "Des informations incohérentes entre les formulaires",
+        "Une photo de mauvaise qualité"
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Que peut entraîner une fausse déclaration ?",
+       "o": [
+        "Un remboursement des frais",
+        "Une simple lettre d'avertissement",
+        "Une interdiction de territoire de cinq ans",
+        "La perte de la citoyenneté des enfants"
+       ],
+       "a": 2,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Reportage. Les jardins communautaires connaissent un succès sans précédent à Laval. La liste d'attente compte maintenant plus de 600 personnes, dont beaucoup de nouveaux arrivants. Pour les participants, le jardin est bien plus qu'une source de légumes frais à bon prix : c'est un lieu de rencontre où l'on échange des semences, des recettes et des conseils. La Ville prévoit d'aménager trois nouveaux jardins d'ici deux ans, mais reconnaît que cela ne suffira pas à répondre à la demande."
+     ],
+     "q": [
+      {
+       "p": "Quel est le problème mentionné ?",
+       "o": [
+        "Il y a une très longue liste d'attente.",
+        "Les légumes coûtent cher.",
+        "Les jardins vont fermer.",
+        "Les jardins sont mal entretenus."
+       ],
+       "a": 0,
+       "l": "B2"
+      },
+      {
+       "p": "Que représente le jardin pour les participants ?",
+       "o": [
+        "Uniquement une source de revenus",
+        "Une obligation municipale",
+        "Un passe-temps coûteux",
+        "Une source de légumes et un lieu de rencontre"
+       ],
+       "a": 3,
+       "l": "B2"
+      },
+      {
+       "p": "Qu'échangent les jardiniers ?",
+       "o": [
+        "Des semences, des recettes et des conseils",
+        "Des outils seulement",
+        "De l'argent",
+        "Des terrains"
+       ],
+       "a": 0,
+       "l": "B2"
+      },
+      {
+       "p": "Que reconnaît la Ville ?",
+       "o": [
+        "Les nouveaux jardins ne suffiront pas à répondre à la demande.",
+        "Les jardins sont inutiles.",
+        "Les jardins coûtent trop cher.",
+        "La liste d'attente va disparaître."
+       ],
+       "a": 0,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Conférence. Le Canada se présente volontiers comme un pays où l'immigration est une réussite, et à bien des égards, c'est vrai. Mais il faut regarder les chiffres de plus près. Une proportion importante d'immigrants très qualifiés occupent des emplois qui ne correspondent pas à leur formation. Le médecin devenu chauffeur de taxi n'est pas qu'un cliché. Ce gaspillage de compétences a un coût, pour les personnes elles-mêmes, qui vivent souvent un déclassement douloureux, mais aussi pour la société tout entière, qui se prive d'une expertise dont elle a cruellement besoin, notamment dans le domaine de la santé. Accélérer la reconnaissance des diplômes n'est donc pas une faveur faite aux immigrants : c'est un investissement collectif."
+     ],
+     "q": [
+      {
+       "p": "Quelle nuance la conférencière apporte-t-elle ?",
+       "o": [
+        "Beaucoup d'immigrants qualifiés travaillent en dessous de leurs compétences.",
+        "L'immigration est un échec total.",
+        "Les immigrants ne sont pas qualifiés.",
+        "Le Canada accueille trop d'immigrants."
+       ],
+       "a": 0,
+       "l": "C1"
+      },
+      {
+       "p": "Que signifie « déclassement » dans ce contexte ?",
+       "o": [
+        "Une promotion rapide",
+        "Un déménagement",
+        "Un changement de classe à l'école",
+        "Une perte de statut professionnel et social"
+       ],
+       "a": 3,
+       "l": "C1"
+      },
+      {
+       "p": "Selon elle, que perd la société ?",
+       "o": [
+        "Des touristes",
+        "Des terres agricoles",
+        "Une expertise dont elle a besoin, notamment en santé",
+        "De l'argent en impôts seulement"
+       ],
+       "a": 2,
+       "l": "C1"
+      },
+      {
+       "p": "Comment présente-t-elle la reconnaissance des diplômes ?",
+       "o": [
+        "Comme une dépense inutile",
+        "Comme un investissement pour toute la société",
+        "Comme un risque pour la qualité des soins",
+        "Comme une faveur aux immigrants"
+       ],
+       "a": 1,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Éditorial radio. Faut-il imposer aux enfants des activités parascolaires tous les soirs de la semaine ? Soccer le lundi, piano le mardi, natation le jeudi… Beaucoup de parents, animés des meilleures intentions, remplissent l'agenda de leurs enfants comme celui d'un ministre. Or, les pédiatres s'inquiètent : le jeu libre, sans adulte et sans objectif, est essentiel au développement de la créativité et de l'autonomie. Un enfant qui s'ennuie n'est pas un enfant négligé ; c'est souvent un enfant qui apprend à s'occuper par lui-même."
+     ],
+     "q": [
+      {
+       "p": "Que critique l'éditorialiste ?",
+       "o": [
+        "Les horaires trop chargés en activités parascolaires",
+        "Le coût du soccer",
+        "Le manque d'activités pour les enfants",
+        "Les devoirs"
+       ],
+       "a": 0,
+       "l": "C1"
+      },
+      {
+       "p": "Pourquoi les pédiatres s'inquiètent-ils ?",
+       "o": [
+        "Les enfants dorment trop.",
+        "Les enfants font trop de sport.",
+        "Les activités sont dangereuses.",
+        "Le jeu libre est essentiel au développement de l'enfant."
+       ],
+       "a": 3,
+       "l": "C1"
+      },
+      {
+       "p": "Que veut dire l'auteur par « un enfant qui s'ennuie n'est pas un enfant négligé » ?",
+       "o": [
+        "L'ennui peut aider l'enfant à apprendre à s'occuper seul.",
+        "Il faut toujours occuper les enfants.",
+        "Les parents doivent jouer davantage avec leurs enfants.",
+        "Les enfants qui s'ennuient sont malheureux."
+       ],
+       "a": 0,
+       "l": "C1"
+      }
+     ]
+    }
+   ]
+  }
+ }
+]

@@ -11,13 +11,38 @@ class ContentTest {
     @Test fun loadsEverything() {
         println("lessons=${c.lessons.size} cards=${c.cards.size} decks=${c.cards.map { it.deck }.distinct().size} quizzes=${c.quizzes.size} " +
             "reading=${c.reading.size} listening=${c.listening.size} writing=${c.writing.size} speaking=${c.speaking.size} mocks=${c.mocks.size}")
-        assertEquals(30, c.lessons.size)
-        assertTrue(c.cards.size > 600)
+        assertEquals(38, c.lessons.size)
+        assertTrue(c.cards.size > 2500)
         assertEquals(8, c.reading.size)
         assertEquals(6, c.listening.size)
-        assertEquals(1, c.mocks.size)
-        assertTrue(c.mocks[0].reading.all { it.text != null })
-        assertTrue(c.mocks[0].listening.all { it.script != null })
+        assertEquals(6, c.mocks.size)
+        c.mocks.forEach { m ->
+            assertTrue(m.reading.all { it.text != null })
+            assertTrue(m.listening.all { it.script != null })
+        }
+    }
+
+    @Test fun fullLengthMocksHave40And40() {
+        c.mocks.filter { it.id != "mock1" }.forEach { m ->
+            assertEquals(m.id, 40, m.reading.sumOf { it.questions.size })
+            assertEquals(m.id, 40, m.listening.sumOf { it.questions.size })
+            assertEquals(60, m.readMinutes); assertEquals(40, m.listenMinutes)
+        }
+    }
+
+    @Test fun everyMockQuestionHasValidAnswerAndLevel() {
+        c.mocks.flatMap { it.reading + it.listening }.flatMap { it.questions }.forEach { q ->
+            val o = q.options!!
+            assertTrue(q.prompt, q.answer in o.indices)
+            assertEquals(q.prompt, o.size, o.toSet().size)
+            assertTrue(q.prompt, q.level in setOf("A1", "A2", "B1", "B2", "C1"))
+        }
+    }
+
+    @Test fun quizMultipleChoiceAnswersInRange() {
+        c.quizzes.flatMap { it.questions }.filter { it.options != null }.forEach { q ->
+            assertTrue(q.prompt, q.answer in q.options!!.indices)
+        }
     }
 
     @Test fun lessonQuizzesExist() {

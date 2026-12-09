@@ -1,0 +1,1063 @@
+[
+ {
+  "id": "mock6",
+  "title": "Mock exam 6 (full-length, harder)",
+  "note": "Final rehearsal: 40 reading questions in 60 minutes, then 40 listening questions in 40 minutes. More B2–C1 questions than the other mocks. Aim for NCLC 7+ here before your real exam.",
+  "reading": {
+   "minutes": 60,
+   "items": [
+    {
+     "text": "CLINIQUE VÉTÉRINAIRE\nFermée le dimanche.\nUrgences : 450 555-0110",
+     "q": [
+      {
+       "p": "Quel jour la clinique est-elle fermée ?",
+       "o": [
+        "Tous les jours",
+        "Le samedi",
+        "Le lundi",
+        "Le dimanche"
+       ],
+       "a": 3,
+       "l": "A1"
+      },
+      {
+       "p": "Que faire en cas d'urgence ?",
+       "o": [
+        "Envoyer un courriel",
+        "Appeler le 450 555-0110",
+        "Attendre lundi",
+        "Aller à l'hôpital"
+       ],
+       "a": 1,
+       "l": "A1"
+      }
+     ]
+    },
+    {
+     "text": "Chers clients,\nÀ compter du 1er mars, nos sacs d'emplettes en plastique ne seront plus offerts. Pensez à apporter vos sacs réutilisables ! Des sacs en tissu sont en vente à la caisse au prix de 2 $.",
+     "q": [
+      {
+       "p": "Qu'est-ce qui change à partir du 1er mars ?",
+       "o": [
+        "Le magasin ferme.",
+        "Les prix augmentent.",
+        "Le magasin ne donnera plus de sacs en plastique.",
+        "Les sacs sont gratuits."
+       ],
+       "a": 2,
+       "l": "A2"
+      },
+      {
+       "p": "Combien coûte un sac en tissu ?",
+       "o": [
+        "1 $",
+        "Il est gratuit.",
+        "5 $",
+        "2 $"
+       ],
+       "a": 3,
+       "l": "A2"
+      }
+     ]
+    },
+    {
+     "text": "Bonjour Kevin,\nMerci pour ta candidature au poste de moniteur au camp de jour. Nous avons le plaisir de t'offrir le poste pour l'été, du 24 juin au 16 août. La formation obligatoire aura lieu les 8 et 9 juin. Merci de confirmer ton acceptation d'ici vendredi en répondant à ce courriel.\nJulie, coordonnatrice",
+     "q": [
+      {
+       "p": "Quel est l'objet de ce courriel ?",
+       "o": [
+        "Une offre d'emploi",
+        "Une invitation à une entrevue",
+        "Une demande de renseignements",
+        "Un refus de candidature"
+       ],
+       "a": 0,
+       "l": "A2"
+      },
+      {
+       "p": "Quand a lieu la formation ?",
+       "o": [
+        "Les 8 et 9 juin",
+        "Le 24 juin",
+        "Le 16 août",
+        "Vendredi"
+       ],
+       "a": 0,
+       "l": "B1"
+      },
+      {
+       "p": "Que doit faire Kevin d'ici vendredi ?",
+       "o": [
+        "Envoyer son CV",
+        "Se présenter au camp",
+        "Payer la formation",
+        "Confirmer qu'il accepte le poste"
+       ],
+       "a": 3,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "text": "AVIS DE CONSULTATION PUBLIQUE\nL'arrondissement invite les citoyens à une séance d'information sur le projet de réaménagement de la rue Saint-Denis, le mercredi 10 avril à 19 h, à la salle communautaire. Le projet prévoit l'élargissement des trottoirs, l'ajout de 40 arbres et la suppression de 60 places de stationnement. Les citoyens qui ne peuvent pas assister à la séance peuvent transmettre leurs commentaires en ligne jusqu'au 30 avril.",
+     "q": [
+      {
+       "p": "Quel est le but de la séance ?",
+       "o": [
+        "Informer les citoyens sur un projet de réaménagement",
+        "Vendre des places de stationnement",
+        "Planter des arbres",
+        "Voter pour un nouveau maire"
+       ],
+       "a": 0,
+       "l": "B1"
+      },
+      {
+       "p": "Lequel de ces changements est prévu ?",
+       "o": [
+        "La suppression de places de stationnement",
+        "Plus de places de stationnement",
+        "La fermeture de la rue",
+        "Une nouvelle ligne de métro"
+       ],
+       "a": 0,
+       "l": "B1"
+      },
+      {
+       "p": "Comment participer si on ne peut pas aller à la séance ?",
+       "o": [
+        "En envoyant ses commentaires en ligne",
+        "Ce n'est pas possible.",
+        "En téléphonant au maire",
+        "En signant une pétition"
+       ],
+       "a": 0,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "text": "Votre bail se termine bientôt ? Voici vos droits\nAu Québec, le bail se renouvelle automatiquement aux mêmes conditions, sauf avis contraire. Le propriétaire qui souhaite augmenter le loyer doit vous envoyer un avis écrit entre trois et six mois avant la fin du bail. Vous disposez ensuite d'un mois pour répondre. Si vous refusez l'augmentation, vous pouvez rester dans le logement : c'est alors au propriétaire de s'adresser au Tribunal administratif du logement, qui fixera le loyer. Attention : si vous ne répondez pas dans le délai d'un mois, vous êtes réputé avoir accepté l'augmentation.",
+     "q": [
+      {
+       "p": "Que se passe-t-il si personne ne fait rien à la fin du bail ?",
+       "o": [
+        "Le bail est annulé.",
+        "Le bail se renouvelle automatiquement aux mêmes conditions.",
+        "Le locataire doit partir.",
+        "Le loyer augmente automatiquement."
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Si le locataire refuse l'augmentation, que se passe-t-il ?",
+       "o": [
+        "Il doit payer une amende.",
+        "Le loyer baisse.",
+        "Il peut rester, et le propriétaire peut s'adresser au tribunal.",
+        "Il doit quitter le logement."
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Que signifie « vous êtes réputé avoir accepté » ?",
+       "o": [
+        "Vous devez payer immédiatement.",
+        "Vous êtes célèbre.",
+        "On considère légalement que vous avez accepté.",
+        "Vous avez signé l'augmentation."
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Combien de temps le locataire a-t-il pour répondre à l'avis ?",
+       "o": [
+        "Une semaine",
+        "Six mois",
+        "Trois mois",
+        "Un mois"
+       ],
+       "a": 3,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "text": "La forêt boréale sous pression\nLa forêt boréale, qui couvre plus de la moitié du territoire canadien, est souvent décrite comme le « poumon » du pays. Elle stocke d'énormes quantités de carbone, dans les arbres, mais surtout dans les sols et les tourbières. Or, la multiplication des feux de forêt, liée au réchauffement climatique, menace cet équilibre : lorsqu'une forêt brûle, elle relâche dans l'atmosphère le carbone accumulé pendant des siècles. Certains scientifiques craignent que, dans certaines régions, la forêt boréale ne devienne une source nette de carbone plutôt qu'un puits.",
+     "q": [
+      {
+       "p": "Où la forêt boréale stocke-t-elle surtout son carbone ?",
+       "o": [
+        "Dans les feuilles",
+        "Dans l'air",
+        "Dans les rivières",
+        "Dans les sols et les tourbières"
+       ],
+       "a": 3,
+       "l": "B2"
+      },
+      {
+       "p": "Pourquoi les feux de forêt sont-ils particulièrement inquiétants ?",
+       "o": [
+        "Ils libèrent le carbone stocké pendant des siècles.",
+        "Ils sont faciles à éteindre.",
+        "Ils détruisent des maisons.",
+        "Ils font baisser la température."
+       ],
+       "a": 0,
+       "l": "B2"
+      },
+      {
+       "p": "Que signifie « une source nette de carbone plutôt qu'un puits » ?",
+       "o": [
+        "La forêt disparaîtrait complètement.",
+        "La forêt absorberait plus de carbone.",
+        "La forêt produirait de l'eau.",
+        "La forêt rejetterait plus de carbone qu'elle n'en absorbe."
+       ],
+       "a": 3,
+       "l": "C1"
+      },
+      {
+       "p": "Quel est le ton de l'article ?",
+       "o": [
+        "Préoccupé, mais mesuré",
+        "Ironique",
+        "Indifférent",
+        "Optimiste"
+       ],
+       "a": 0,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "text": "Santé mentale au travail : la fin d'un tabou ?\nIl y a dix ans, rares étaient les employés qui osaient parler d'anxiété ou d'épuisement à leur supérieur. Aujourd'hui, la majorité des grandes entreprises offrent un programme d'aide aux employés, et les congés liés à la santé mentale sont devenus la première cause d'absence prolongée au Canada. Ce changement témoigne d'une prise de conscience bienvenue. Mais certains experts mettent en garde contre une approche purement individuelle : offrir des séances de méditation ne sert pas à grand-chose si la charge de travail demeure excessive. Selon eux, la prévention passe d'abord par l'organisation du travail elle-même.",
+     "q": [
+      {
+       "p": "Qu'est-ce qui a changé en dix ans ?",
+       "o": [
+        "Les employés travaillent moins.",
+        "On parle plus ouvertement de santé mentale au travail.",
+        "Les entreprises ont réduit les salaires.",
+        "Les congés de maladie ont été supprimés."
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "Quelle est la première cause d'absence prolongée au Canada ?",
+       "o": [
+        "Les congés parentaux",
+        "Les maladies chroniques",
+        "Les accidents de travail",
+        "Les problèmes de santé mentale"
+       ],
+       "a": 3,
+       "l": "B2"
+      },
+      {
+       "p": "Que critiquent certains experts ?",
+       "o": [
+        "La méditation en général",
+        "Une approche qui ne s'attaque pas à la charge de travail",
+        "Les congés trop longs",
+        "Les programmes d'aide aux employés"
+       ],
+       "a": 1,
+       "l": "C1"
+      },
+      {
+       "p": "Selon les experts, par quoi passe la prévention ?",
+       "o": [
+        "Par des séances de méditation",
+        "Par l'organisation du travail",
+        "Par des médicaments",
+        "Par la réduction des salaires"
+       ],
+       "a": 1,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "text": "Doit-on rendre le vote obligatoire ?\nLors des dernières élections municipales, moins de 40 % des électeurs se sont rendus aux urnes. Face à ce désintérêt, certains proposent de rendre le vote obligatoire, comme en Australie ou en Belgique, où l'abstention est sanctionnée par une amende. Leurs arguments : une démocratie plus représentative, des élus qui doivent s'adresser à l'ensemble de la population et non seulement aux groupes qui votent le plus.\nLes opposants rétorquent que le droit de vote implique aussi celui de ne pas voter, et que forcer des citoyens peu informés à se prononcer n'améliore pas la qualité du débat. Ils proposent plutôt de s'attaquer aux causes de l'abstention : méfiance envers les politiciens, sentiment d'impuissance, mais aussi obstacles pratiques comme les horaires de travail.",
+     "q": [
+      {
+       "p": "Quel problème est à l'origine du débat ?",
+       "o": [
+        "Le coût des élections",
+        "La fraude électorale",
+        "Le nombre de candidats",
+        "Le faible taux de participation aux élections"
+       ],
+       "a": 3,
+       "l": "B2"
+      },
+      {
+       "p": "Que se passe-t-il en Australie si on ne vote pas ?",
+       "o": [
+        "On va en prison.",
+        "On perd son droit de vote.",
+        "Rien",
+        "On paie une amende."
+       ],
+       "a": 3,
+       "l": "B2"
+      },
+      {
+       "p": "Quel argument avancent les partisans du vote obligatoire ?",
+       "o": [
+        "Les élus devraient s'adresser à toute la population.",
+        "Le débat serait plus court.",
+        "Les élections coûteraient moins cher.",
+        "Les citoyens seraient mieux informés."
+       ],
+       "a": 0,
+       "l": "C1"
+      },
+      {
+       "p": "Que proposent plutôt les opposants ?",
+       "o": [
+        "Réduire l'âge du vote",
+        "S'attaquer aux causes de l'abstention",
+        "Supprimer les élections municipales",
+        "Imposer des amendes plus faibles"
+       ],
+       "a": 1,
+       "l": "C1"
+      },
+      {
+       "p": "Selon les opposants, que comprend le droit de vote ?",
+       "o": [
+        "Le droit de voter plusieurs fois",
+        "L'obligation de s'informer",
+        "Le droit de ne pas voter",
+        "Le droit de se présenter aux élections"
+       ],
+       "a": 2,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "text": "Le français au Québec : entre vitalité et inquiétude\nLes données du dernier recensement ont relancé un débat récurrent : la proportion de Québécois qui parlent principalement le français à la maison est en légère baisse, en particulier dans la région de Montréal. Pour certains, ces chiffres sont la preuve d'un recul préoccupant qui justifie des mesures plus strictes. Pour d'autres, ils reflètent surtout la diversification de la population : de nombreux immigrants parlent leur langue maternelle à la maison, mais utilisent le français au travail et dans l'espace public.\nLes linguistes rappellent qu'aucun indicateur ne suffit à lui seul à mesurer la santé d'une langue. La langue parlée au travail, celle de la consommation culturelle et celle que les enfants utilisent entre eux à la récréation sont tout aussi révélatrices que la langue du foyer.",
+     "q": [
+      {
+       "p": "Qu'indiquent les données du recensement ?",
+       "o": [
+        "Une forte hausse du français",
+        "Une légère baisse du français parlé à la maison",
+        "Une hausse du nombre de francophones à Montréal",
+        "La disparition de l'anglais"
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "Comment certains interprètent-ils ces chiffres ?",
+       "o": [
+        "Comme le reflet de la diversification de la population",
+        "Comme la fin du français",
+        "Comme une erreur de calcul",
+        "Comme une bonne nouvelle"
+       ],
+       "a": 0,
+       "l": "C1"
+      },
+      {
+       "p": "Que rappellent les linguistes ?",
+       "o": [
+        "La langue du foyer est le seul indicateur fiable.",
+        "Plusieurs indicateurs sont nécessaires pour mesurer la santé d'une langue.",
+        "Le français est en danger immédiat.",
+        "Les enfants ne parlent plus français."
+       ],
+       "a": 1,
+       "l": "C1"
+      },
+      {
+       "p": "Pourquoi mentionne-t-on la langue utilisée « à la récréation » ?",
+       "o": [
+        "Parce que les enfants parlent anglais en classe",
+        "Parce qu'elle révèle la langue spontanée des jeunes",
+        "Parce que les écoles sont importantes",
+        "Parce que la récréation est trop courte"
+       ],
+       "a": 1,
+       "l": "C1"
+      },
+      {
+       "p": "Dans quelle région la baisse est-elle la plus marquée ?",
+       "o": [
+        "Dans le Nord",
+        "En Gaspésie",
+        "Dans la région de Montréal",
+        "À Québec"
+       ],
+       "a": 2,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "text": "Chronique – L'économie du partage a-t-elle tenu ses promesses ?\nIl y a quinze ans, l'économie du partage promettait une révolution : plutôt que de posséder, nous allions partager nos voitures, nos logements, nos outils. Moins de gaspillage, plus de liens sociaux, des revenus d'appoint pour tous. Force est de constater que la réalité s'est révélée plus prosaïque. Les grandes plateformes ont surtout créé de nouveaux marchés, souvent dominés par des investisseurs professionnels. Le voisin qui louait sa chambre d'amis a cédé la place à des entreprises gérant des dizaines d'appartements. Le partage, lui, n'a pas disparu : il survit dans les bibliothèques d'outils de quartier et les groupes d'entraide en ligne, loin des projecteurs et des profits.",
+     "q": [
+      {
+       "p": "Que promettait l'économie du partage au départ ?",
+       "o": [
+        "Des emplois stables",
+        "Moins de gaspillage, plus de liens sociaux et des revenus d'appoint",
+        "La fin de la propriété privée",
+        "Des logements gratuits"
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "Selon l'auteur, qu'ont surtout fait les grandes plateformes ?",
+       "o": [
+        "Elles ont aidé les voisins à partager.",
+        "Elles ont disparu.",
+        "Elles ont créé de nouveaux marchés dominés par des professionnels.",
+        "Elles ont réduit le gaspillage."
+       ],
+       "a": 2,
+       "l": "C1"
+      },
+      {
+       "p": "Où le véritable partage existe-t-il encore ?",
+       "o": [
+        "Dans des initiatives locales comme les bibliothèques d'outils",
+        "Dans les hôtels",
+        "Dans les grandes plateformes",
+        "Nulle part"
+       ],
+       "a": 0,
+       "l": "C1"
+      },
+      {
+       "p": "Que signifie « la réalité s'est révélée plus prosaïque » ?",
+       "o": [
+        "La réalité a été pire qu'une catastrophe.",
+        "La réalité a été plus poétique.",
+        "La réalité a été plus ordinaire et moins idéaliste que prévu.",
+        "La réalité a dépassé les promesses."
+       ],
+       "a": 2,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "text": "Chronique – Le mythe de l'accent parfait\nCombien d'apprenants renoncent à prendre la parole par crainte de leur accent ? Pourtant, l'objectif d'une prononciation « native » est non seulement irréaliste pour la plupart des adultes, mais aussi largement inutile. Ce qui compte, en situation réelle, c'est l'intelligibilité : être compris sans effort excessif de la part de l'interlocuteur. Un accent marqué n'empêche nullement une communication efficace, à condition que l'intonation et le rythme de la phrase soient respectés. Au Québec, où se côtoient des dizaines d'accents français, du gaspésien à l'haïtien, la diversité des façons de parler est la norme plutôt que l'exception.",
+     "q": [
+      {
+       "p": "Selon l'auteur, quel objectif est irréaliste ?",
+       "o": [
+        "Avoir une prononciation identique à celle d'un natif",
+        "Parler couramment",
+        "Comprendre les accents",
+        "Apprendre le vocabulaire"
+       ],
+       "a": 0,
+       "l": "C1"
+      },
+      {
+       "p": "Qu'est-ce qui compte vraiment selon lui ?",
+       "o": [
+        "Être compris facilement par son interlocuteur",
+        "Imiter l'accent québécois",
+        "La grammaire parfaite",
+        "Parler vite"
+       ],
+       "a": 0,
+       "l": "C1"
+      },
+      {
+       "p": "Quelle condition l'auteur pose-t-il pour qu'un accent ne nuise pas à la communication ?",
+       "o": [
+        "Respecter l'intonation et le rythme de la phrase",
+        "Parler lentement",
+        "Éviter les expressions québécoises",
+        "Utiliser des mots simples"
+       ],
+       "a": 0,
+       "l": "C1"
+      },
+      {
+       "p": "Pourquoi l'auteur mentionne-t-il la diversité des accents au Québec ?",
+       "o": [
+        "Pour montrer qu'avoir un accent est normal",
+        "Pour critiquer l'accent gaspésien",
+        "Pour dire que le français québécois est difficile",
+        "Pour recommander l'accent haïtien"
+       ],
+       "a": 0,
+       "l": "C1"
+      }
+     ]
+    }
+   ]
+  },
+  "listening": {
+   "minutes": 40,
+   "items": [
+    {
+     "script": [
+      "A: Excusez-moi, vous avez l'heure ?",
+      "B: Oui, il est trois heures moins le quart."
+     ],
+     "q": [
+      {
+       "p": "Quelle heure est-il ?",
+       "o": [
+        "3 h 15",
+        "2 h 45",
+        "3 h 45",
+        "2 h 15"
+       ],
+       "a": 1,
+       "l": "A1"
+      },
+      {
+       "p": "Que demande la personne ?",
+       "o": [
+        "Un stylo",
+        "De l'argent",
+        "L'heure",
+        "Son chemin"
+       ],
+       "a": 2,
+       "l": "A1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Bienvenue à bord. Le prochain arrêt est la station Berri-UQAM. Correspondance avec les lignes jaune et orange."
+     ],
+     "q": [
+      {
+       "p": "Où sont ces personnes ?",
+       "o": [
+        "Dans un taxi",
+        "Dans le métro",
+        "Dans un avion",
+        "Dans un autobus"
+       ],
+       "a": 1,
+       "l": "A1"
+      },
+      {
+       "p": "Quelles correspondances sont possibles à la prochaine station ?",
+       "o": [
+        "Les lignes jaune et orange",
+        "Aucune",
+        "La ligne bleue",
+        "Le train de banlieue"
+       ],
+       "a": 0,
+       "l": "A2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Je ne peux pas venir au travail aujourd'hui, j'ai une gastro.",
+      "B: Oh, repose-toi bien. Tu pourras m'envoyer ton rapport demain ?",
+      "A: Oui, sans problème."
+     ],
+     "q": [
+      {
+       "p": "Pourquoi la personne ne vient-elle pas au travail ?",
+       "o": [
+        "Sa voiture est en panne.",
+        "Elle est en vacances.",
+        "Elle a un rendez-vous.",
+        "Elle est malade."
+       ],
+       "a": 3,
+       "l": "A2"
+      },
+      {
+       "p": "Que doit-elle envoyer demain ?",
+       "o": [
+        "Un courriel à l'équipe",
+        "Sa démission",
+        "Un certificat médical",
+        "Son rapport"
+       ],
+       "a": 3,
+       "l": "A2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Bonjour, ici le cabinet de dentiste du docteur Ahmed. Nous vous rappelons votre rendez-vous de nettoyage demain, jeudi, à 10 h 15. Si vous ne pouvez pas venir, merci de nous prévenir au moins 24 heures à l'avance, sinon des frais de 50 $ s'appliqueront."
+     ],
+     "q": [
+      {
+       "p": "Quand est le rendez-vous ?",
+       "o": [
+        "Aujourd'hui à 10 h 15",
+        "Jeudi à 15 h",
+        "Jeudi à 10 h 15",
+        "Vendredi à 10 h"
+       ],
+       "a": 2,
+       "l": "A2"
+      },
+      {
+       "p": "Que se passe-t-il si on annule à la dernière minute ?",
+       "o": [
+        "Rien",
+        "Le nettoyage est gratuit.",
+        "On paie des frais de 50 $.",
+        "On ne peut plus prendre de rendez-vous."
+       ],
+       "a": 2,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Bonjour, je viens chercher mon passeport. On m'a dit qu'il était prêt.",
+      "B: Avez-vous votre reçu et une pièce d'identité avec photo ?",
+      "A: J'ai mon permis de conduire, mais j'ai oublié le reçu.",
+      "B: Ce n'est pas grave, je peux retrouver votre dossier avec votre date de naissance. Mais je dois récupérer votre ancien passeport."
+     ],
+     "q": [
+      {
+       "p": "Pourquoi la personne est-elle venue ?",
+       "o": [
+        "Pour payer une amende",
+        "Pour récupérer son nouveau passeport",
+        "Pour faire une demande de passeport",
+        "Pour renouveler son permis de conduire"
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Qu'a-t-elle oublié ?",
+       "o": [
+        "Son reçu",
+        "Ses photos",
+        "Son permis de conduire",
+        "Son ancien passeport"
+       ],
+       "a": 0,
+       "l": "B1"
+      },
+      {
+       "p": "Que demande l'employé à la fin ?",
+       "o": [
+        "De l'argent",
+        "Une photo",
+        "Un formulaire",
+        "L'ancien passeport"
+       ],
+       "a": 3,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Tu viens au souper de quartier samedi ?",
+      "B: J'aimerais bien, mais je ne connais personne.",
+      "A: Justement, c'est l'occasion ! Chacun apporte un plat de son pays. L'an dernier, il y avait de la nourriture de quinze pays différents.",
+      "B: D'accord, je vais faire des samosas."
+     ],
+     "q": [
+      {
+       "p": "Pourquoi l'homme hésite-t-il à aller au souper ?",
+       "o": [
+        "Il ne sait pas cuisiner.",
+        "Il ne connaît personne.",
+        "Il n'aime pas la foule.",
+        "Il travaille samedi."
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Quel est le principe du souper ?",
+       "o": [
+        "On paie un traiteur.",
+        "On cuisine ensemble sur place.",
+        "On va au restaurant.",
+        "Chacun apporte un plat de son pays."
+       ],
+       "a": 3,
+       "l": "B1"
+      },
+      {
+       "p": "Que va-t-il préparer ?",
+       "o": [
+        "Rien",
+        "Des samosas",
+        "Un dessert",
+        "Une salade"
+       ],
+       "a": 1,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Bulletin de circulation. Ralentissements importants ce matin sur l'autoroute 40 en direction est, en raison d'un accident impliquant deux camions à la hauteur du boulevard Saint-Laurent. Deux voies sur trois sont fermées. On prévoit des délais d'au moins quarante-cinq minutes. Les automobilistes sont invités à emprunter la rue Jean-Talon ou à utiliser le transport en commun."
+     ],
+     "q": [
+      {
+       "p": "Quelle est la cause des ralentissements ?",
+       "o": [
+        "Un accident impliquant deux camions",
+        "La neige",
+        "Des travaux",
+        "Une manifestation"
+       ],
+       "a": 0,
+       "l": "B1"
+      },
+      {
+       "p": "Combien de voies sont ouvertes ?",
+       "o": [
+        "Deux",
+        "Trois",
+        "Aucune",
+        "Une"
+       ],
+       "a": 3,
+       "l": "B1"
+      },
+      {
+       "p": "Que conseille-t-on aux automobilistes ?",
+       "o": [
+        "D'attendre",
+        "De rester à la maison",
+        "De prendre la rue Jean-Talon ou le transport en commun",
+        "De rouler plus vite"
+       ],
+       "a": 2,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Ma fille veut un téléphone. Elle a seulement dix ans. Tous ses amis en ont un, paraît-il.",
+      "B: Tu sais, ce n'est pas obligé d'être un téléphone intelligent. Il existe des modèles simples, juste pour appeler et texter.",
+      "A: C'est vrai. Mais elle va me dire que c'est un téléphone de grand-mère !",
+      "B: Peut-être. Mais c'est toi le parent. Et tu peux lui promettre un téléphone intelligent à douze ans, avec des règles claires."
+     ],
+     "q": [
+      {
+       "p": "Quel âge a la fille ?",
+       "o": [
+        "Huit ans",
+        "Quatorze ans",
+        "Douze ans",
+        "Dix ans"
+       ],
+       "a": 3,
+       "l": "B1"
+      },
+      {
+       "p": "Que suggère l'amie ?",
+       "o": [
+        "De choisir un téléphone simple pour appeler et texter",
+        "D'acheter le dernier modèle",
+        "De refuser complètement",
+        "De prêter son propre téléphone"
+       ],
+       "a": 0,
+       "l": "B2"
+      },
+      {
+       "p": "Quelle est la position finale de l'amie ?",
+       "o": [
+        "Les enfants doivent décider.",
+        "Le parent doit décider et fixer des règles claires.",
+        "Les téléphones sont dangereux à tout âge.",
+        "Il faut faire comme les autres parents."
+       ],
+       "a": 1,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Entrevue avec une spécialiste du sommeil.",
+      "A: Docteure Simard, les Canadiens dorment-ils assez ?",
+      "B: Pas vraiment. Environ un adulte sur trois dort moins de sept heures par nuit, ce qui est le minimum recommandé. Et chez les adolescents, c'est encore pire.",
+      "A: Pourquoi les adolescents ?",
+      "B: Leur horloge biologique se décale naturellement : ils ont sommeil plus tard le soir. Mais l'école commence tôt. Ajoutez à cela les écrans, dont la lumière retarde encore l'endormissement, et vous obtenez une génération en manque chronique de sommeil. Plusieurs études montrent qu'en retardant le début des cours, même de trente minutes, on améliore les résultats scolaires et l'humeur des élèves."
+     ],
+     "q": [
+      {
+       "p": "Quelle proportion d'adultes dort moins de sept heures ?",
+       "o": [
+        "Un sur trois",
+        "Un sur cinq",
+        "Un sur deux",
+        "Un sur dix"
+       ],
+       "a": 0,
+       "l": "B2"
+      },
+      {
+       "p": "Pourquoi les adolescents ont-ils sommeil plus tard ?",
+       "o": [
+        "Ils boivent trop de café.",
+        "Leur horloge biologique se décale naturellement.",
+        "Ils font du sport le soir.",
+        "Ils font trop de devoirs."
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "Quel est l'effet des écrans, selon la spécialiste ?",
+       "o": [
+        "Ils aident à se détendre.",
+        "Ils n'ont aucun effet.",
+        "Leur lumière retarde l'endormissement.",
+        "Ils réveillent la nuit."
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Que montrent les études sur le début des cours ?",
+       "o": [
+        "L'heure n'a pas d'importance.",
+        "Il faut commencer plus tôt.",
+        "Commencer plus tard améliore les résultats et l'humeur.",
+        "Il faut raccourcir la journée."
+       ],
+       "a": 2,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Reportage. Dans plusieurs régions du Québec, des pharmacies et des épiceries ferment faute de personnel. À Rimouski, une pharmacie a dû réduire ses heures d'ouverture de moitié. Les propriétaires racontent avoir publié des offres pendant des mois sans recevoir une seule candidature. Pour attirer des travailleurs, certaines entreprises offrent maintenant des primes à l'embauche, des logements temporaires et même des cours de français payés pour les travailleurs étrangers. Mais la concurrence entre les régions est féroce, et les grandes villes restent plus attrayantes."
+     ],
+     "q": [
+      {
+       "p": "Quel est le problème décrit ?",
+       "o": [
+        "Les clients sont trop nombreux.",
+        "Les médicaments manquent.",
+        "Des commerces ferment ou réduisent leurs heures faute de personnel.",
+        "Les loyers sont trop élevés."
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Qu'est-il arrivé à la pharmacie de Rimouski ?",
+       "o": [
+        "Elle a réduit ses heures d'ouverture de moitié.",
+        "Elle a fermé.",
+        "Elle a embauché dix personnes.",
+        "Elle a déménagé."
+       ],
+       "a": 0,
+       "l": "B2"
+      },
+      {
+       "p": "Quelles mesures prennent certaines entreprises ?",
+       "o": [
+        "Elles ferment la fin de semaine.",
+        "Elles baissent les salaires.",
+        "Elles offrent des primes, des logements et des cours de français.",
+        "Elles automatisent tout."
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Pourquoi ces mesures ne suffisent-elles pas toujours ?",
+       "o": [
+        "Les travailleurs ne veulent pas apprendre le français.",
+        "Le gouvernement les interdit.",
+        "Les primes sont trop faibles.",
+        "Les grandes villes restent plus attrayantes."
+       ],
+       "a": 3,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Débat.",
+      "A: Selon vous, faut-il interdire les voitures à essence dès 2035 ?",
+      "B: L'objectif est louable, mais le calendrier me semble irréaliste. Le réseau de recharge est encore insuffisant, surtout en région, et le prix des véhicules électriques reste hors de portée pour beaucoup de familles.",
+      "C: Je ne suis pas d'accord. Si l'on attend que toutes les conditions soient réunies, on n'agira jamais. C'est justement l'annonce d'une date ferme qui pousse les constructeurs à investir et les gouvernements à développer le réseau.",
+      "B: À condition que les ménages modestes ne soient pas laissés pour compte."
+     ],
+     "q": [
+      {
+       "p": "Que pense le premier invité de l'interdiction en 2035 ?",
+       "o": [
+        "Il n'a pas d'opinion.",
+        "Il faudrait l'avancer à 2030.",
+        "L'objectif est bon, mais le calendrier est irréaliste.",
+        "C'est une très mauvaise idée."
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Quel argument présente le deuxième invité ?",
+       "o": [
+        "Fixer une date ferme pousse les industriels et les gouvernements à agir.",
+        "Les voitures électriques sont trop chères.",
+        "Il faut interdire toutes les voitures.",
+        "Le réseau de recharge est suffisant."
+       ],
+       "a": 0,
+       "l": "C1"
+      },
+      {
+       "p": "Quelle réserve exprime le premier invité à la fin ?",
+       "o": [
+        "Les voitures hybrides doivent être permises.",
+        "Les ménages modestes ne doivent pas être pénalisés.",
+        "Les constructeurs doivent baisser leurs prix.",
+        "Les régions doivent être exclues."
+       ],
+       "a": 1,
+       "l": "C1"
+      },
+      {
+       "p": "Que signifie « louable » ?",
+       "o": [
+        "Coûteux",
+        "Que l'on peut louer",
+        "Digne d'éloges, bon",
+        "Impossible"
+       ],
+       "a": 2,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Conférence. On présente souvent le bilinguisme canadien comme une évidence. Pourtant, hors du Québec et de quelques régions du Nouveau-Brunswick et de l'Ontario, la proportion de personnes capables de soutenir une conversation en français demeure faible et stagne depuis des décennies. Les programmes d'immersion connaissent un grand succès, mais ils manquent d'enseignants. Paradoxalement, de nombreux immigrants francophones s'installent dans des provinces majoritairement anglophones, où ils finissent par adopter l'anglais, faute d'occasions de vivre en français. Une politique d'immigration francophone ambitieuse doit donc s'accompagner de services, d'écoles et d'emplois en français, sans quoi elle risque de n'avoir qu'un effet temporaire."
+     ],
+     "q": [
+      {
+       "p": "Que dit la conférencière du bilinguisme au Canada hors Québec ?",
+       "o": [
+        "Il est en forte hausse.",
+        "Il est obligatoire.",
+        "Il reste faible et stagne.",
+        "Il a disparu."
+       ],
+       "a": 2,
+       "l": "C1"
+      },
+      {
+       "p": "Quel est le problème des programmes d'immersion ?",
+       "o": [
+        "Ils manquent d'enseignants.",
+        "Ils sont trop chers.",
+        "Ils sont trop difficiles.",
+        "Ils sont peu populaires."
+       ],
+       "a": 0,
+       "l": "C1"
+      },
+      {
+       "p": "Quel paradoxe souligne-t-elle ?",
+       "o": [
+        "Des immigrants francophones finissent par adopter l'anglais faute d'occasions de vivre en français.",
+        "Les anglophones apprennent mieux le français que les francophones.",
+        "Les francophones refusent d'immigrer.",
+        "Les écoles françaises sont vides."
+       ],
+       "a": 0,
+       "l": "C1"
+      },
+      {
+       "p": "Que faut-il pour que l'immigration francophone ait un effet durable ?",
+       "o": [
+        "Réduire l'immersion",
+        "Offrir des services, des écoles et des emplois en français",
+        "Augmenter le nombre d'immigrants seulement",
+        "Rendre le français obligatoire partout"
+       ],
+       "a": 1,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Éditorial radio. On ne compte plus les palmarès qui classent les villes « où il fait bon vivre ». Ces classements reposent sur des critères mesurables : prix du logement, espaces verts, temps de transport, taux de criminalité. Ils oublient pourtant l'essentiel, ce qui ne se mesure pas : le sentiment de faire partie d'une communauté, la possibilité de croiser un visage familier à l'épicerie, la confiance entre voisins. Une ville peut cocher toutes les cases d'un palmarès et laisser pourtant ses habitants profondément seuls. Avant de choisir où vivre, peut-être faudrait-il se demander moins « combien » que « avec qui »."
+     ],
+     "q": [
+      {
+       "p": "Que critique l'éditorialiste ?",
+       "o": [
+        "Les classements des villes basés uniquement sur des critères mesurables",
+        "Le prix du logement",
+        "Les villes trop grandes",
+        "La criminalité"
+       ],
+       "a": 0,
+       "l": "C1"
+      },
+      {
+       "p": "Qu'est-ce qui est « essentiel » selon lui ?",
+       "o": [
+        "Le temps de transport",
+        "Le sentiment de communauté et la confiance entre voisins",
+        "Les espaces verts",
+        "Le prix des maisons"
+       ],
+       "a": 1,
+       "l": "C1"
+      },
+      {
+       "p": "Que signifie la conclusion « moins combien que avec qui » ?",
+       "o": [
+        "Il faut choisir la ville la moins chère.",
+        "Les relations humaines comptent plus que les chiffres.",
+        "Il faut compter ses voisins.",
+        "Il faut vivre seul."
+       ],
+       "a": 1,
+       "l": "C1"
+      },
+      {
+       "p": "Quel est le ton de cet éditorial ?",
+       "o": [
+        "Publicitaire",
+        "Agressif",
+        "Réflexif",
+        "Humoristique"
+       ],
+       "a": 2,
+       "l": "C1"
+      }
+     ]
+    }
+   ]
+  }
+ }
+]

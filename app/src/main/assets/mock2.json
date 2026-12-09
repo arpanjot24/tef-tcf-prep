@@ -1,0 +1,1080 @@
+[
+ {
+  "id": "mock2",
+  "title": "Mock exam 2 (full-length)",
+  "note": "Full TEF Canada format: 40 reading questions in 60 minutes, then 40 listening questions in 40 minutes. Difficulty rises from A1 to C1, like the real test.",
+  "reading": {
+   "minutes": 60,
+   "items": [
+    {
+     "text": "AVIS AUX LOCATAIRES\nL'eau sera coupée dans tout l'immeuble le jeudi 14 mars, de 9 h à 13 h, pour des travaux de plomberie. Merci de votre compréhension.\nLa direction",
+     "q": [
+      {
+       "p": "Que va-t-il se passer le 14 mars ?",
+       "o": [
+        "Le loyer augmentera.",
+        "L'immeuble sera fermé.",
+        "Il n'y aura pas d'eau pendant quelques heures.",
+        "Il n'y aura pas d'électricité."
+       ],
+       "a": 2,
+       "l": "A1"
+      },
+      {
+       "p": "Qui a écrit ce message ?",
+       "o": [
+        "La direction de l'immeuble",
+        "Un locataire",
+        "La ville",
+        "Le plombier"
+       ],
+       "a": 0,
+       "l": "A1"
+      }
+     ]
+    },
+    {
+     "text": "PHARMACIE DU QUARTIER\nLundi au vendredi : 8 h – 21 h\nSamedi : 9 h – 18 h\nDimanche : 10 h – 17 h\nLivraison gratuite pour les personnes de 65 ans et plus.",
+     "q": [
+      {
+       "p": "À quelle heure la pharmacie ferme-t-elle le samedi ?",
+       "o": [
+        "À 21 h",
+        "À 17 h",
+        "À 18 h",
+        "À 9 h"
+       ],
+       "a": 2,
+       "l": "A1"
+      },
+      {
+       "p": "Qui peut recevoir ses médicaments à la maison sans payer ?",
+       "o": [
+        "Les clients du dimanche",
+        "Les familles avec enfants",
+        "Les personnes âgées de 65 ans et plus",
+        "Tous les clients"
+       ],
+       "a": 2,
+       "l": "A2"
+      }
+     ]
+    },
+    {
+     "text": "Salut Karim,\nJe ne pourrai pas venir au soccer ce soir, j'ai une réunion qui finit tard. Est-ce que tu peux dire à l'entraîneur que je serai là samedi pour le match ? Merci !\nJulien",
+     "q": [
+      {
+       "p": "Pourquoi Julien écrit-il ?",
+       "o": [
+        "Pour annuler le match de samedi",
+        "Pour dire qu'il sera absent ce soir",
+        "Pour inviter Karim au match",
+        "Pour demander l'heure de la réunion"
+       ],
+       "a": 1,
+       "l": "A2"
+      },
+      {
+       "p": "Que demande Julien à Karim ?",
+       "o": [
+        "De venir le chercher",
+        "De transmettre un message à l'entraîneur",
+        "De le remplacer à la réunion",
+        "D'acheter des billets"
+       ],
+       "a": 1,
+       "l": "A2"
+      }
+     ]
+    },
+    {
+     "text": "OFFRE D'EMPLOI – Caissier / caissière (temps partiel)\nÉpicerie Bonmarché, Laval. 20 heures par semaine, soirs et fins de semaine. Aucune expérience requise : formation offerte sur place. Bilinguisme un atout. Envoyez votre CV à emplois@bonmarche.ca avant le 30 avril.",
+     "q": [
+      {
+       "p": "Quel type d'emploi est proposé ?",
+       "o": [
+        "Un stage non payé",
+        "Un emploi à temps plein de jour",
+        "Un poste de gestionnaire",
+        "Un emploi à temps partiel"
+       ],
+       "a": 3,
+       "l": "A2"
+      },
+      {
+       "p": "Que faut-il pour poser sa candidature ?",
+       "o": [
+        "Envoyer son CV avant la fin avril",
+        "Avoir de l'expérience en épicerie",
+        "Parler anglais et français obligatoirement",
+        "Se présenter au magasin le 30 avril"
+       ],
+       "a": 0,
+       "l": "A2"
+      },
+      {
+       "p": "Que signifie « bilinguisme un atout » ?",
+       "o": [
+        "Être bilingue est un avantage, pas une obligation.",
+        "Il faut absolument être bilingue.",
+        "Les bilingues ne sont pas acceptés.",
+        "Le salaire est plus bas pour les bilingues."
+       ],
+       "a": 0,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "text": "BIBLIOTHÈQUE MUNICIPALE – Nouveau service\nDepuis le 1er septembre, vous pouvez emprunter des ordinateurs portables pour une durée de deux semaines. Il suffit de présenter votre carte de bibliothèque valide et une pièce d'identité avec photo. Les appareils doivent être rendus au comptoir, et non dans la chute à livres. Tout retard entraîne une amende de 5 $ par jour.",
+     "q": [
+      {
+       "p": "Quel est le nouveau service ?",
+       "o": [
+        "Des cours d'informatique",
+        "La vente d'ordinateurs",
+        "Un accès Wi-Fi gratuit",
+        "Le prêt d'ordinateurs portables"
+       ],
+       "a": 3,
+       "l": "B1"
+      },
+      {
+       "p": "Où faut-il rapporter l'ordinateur ?",
+       "o": [
+        "Au comptoir de la bibliothèque",
+        "À la mairie",
+        "Par la poste",
+        "Dans la chute à livres"
+       ],
+       "a": 0,
+       "l": "B1"
+      },
+      {
+       "p": "Que se passe-t-il si on rend l'appareil en retard ?",
+       "o": [
+        "La carte est annulée.",
+        "On ne peut plus emprunter de livres.",
+        "On paie une amende chaque jour de retard.",
+        "On doit acheter l'ordinateur."
+       ],
+       "a": 2,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "text": "CENTRE COMMUNAUTAIRE SAINT-MICHEL – Activités d'automne\n• Cours de francisation (gratuit) : mardi et jeudi, 18 h 30 – 21 h. Inscription obligatoire.\n• Aide aux devoirs pour enfants de 6 à 12 ans : lundi au jeudi, 15 h 30 – 17 h.\n• Cuisine du monde : un samedi par mois, 10 $ par séance (ingrédients inclus).\nLes places sont limitées. Inscrivez-vous à l'accueil ou par téléphone au 514 555-0142.",
+     "q": [
+      {
+       "p": "Combien coûte le cours de francisation ?",
+       "o": [
+        "Le prix n'est pas indiqué.",
+        "Rien, il est gratuit",
+        "10 $ par séance",
+        "10 $ par mois"
+       ],
+       "a": 1,
+       "l": "A2"
+      },
+      {
+       "p": "Pour qui est l'aide aux devoirs ?",
+       "o": [
+        "Pour tout le monde",
+        "Pour les adolescents",
+        "Pour les adultes",
+        "Pour les enfants de 6 à 12 ans"
+       ],
+       "a": 3,
+       "l": "A2"
+      },
+      {
+       "p": "Que comprend le prix de l'atelier « Cuisine du monde » ?",
+       "o": [
+        "Le repas au restaurant",
+        "Les ingrédients",
+        "Un livre de recettes",
+        "Le transport"
+       ],
+       "a": 1,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "text": "Le compost obligatoire arrive dans votre quartier\nÀ partir du 1er mai, la collecte des résidus alimentaires sera obligatoire pour tous les immeubles de huit logements et moins. Chaque foyer recevra gratuitement un petit bac de cuisine et un bac brun. Les restes de fruits et de légumes, le marc de café et les coquilles d'œufs sont acceptés ; en revanche, les sacs en plastique, même ceux dits « compostables », sont interdits. La collecte aura lieu chaque mardi. Selon la Ville, ce programme permettra de réduire d'un tiers la quantité de déchets envoyés au site d'enfouissement.",
+     "q": [
+      {
+       "p": "Que vont recevoir les foyers ?",
+       "o": [
+        "Un calendrier de collecte payant",
+        "Deux bacs, gratuitement",
+        "Des sacs compostables",
+        "Une réduction de taxes"
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Lequel de ces articles est interdit dans le bac brun ?",
+       "o": [
+        "Le marc de café",
+        "Les coquilles d'œufs",
+        "Les restes de légumes",
+        "Les sacs en plastique « compostables »"
+       ],
+       "a": 3,
+       "l": "B1"
+      },
+      {
+       "p": "Quel est l'objectif du programme ?",
+       "o": [
+        "Vendre du compost",
+        "Réduire la quantité de déchets enfouis",
+        "Créer des emplois",
+        "Nettoyer les rues"
+       ],
+       "a": 1,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "text": "Montréal, le 3 février\nMadame, Monsieur,\nLe 12 janvier, j'ai commandé sur votre site un manteau d'hiver (commande no 45821). J'ai reçu le colis le 20 janvier, mais la taille ne correspondait pas à celle que j'avais choisie. J'ai renvoyé l'article le jour même, comme le prévoit votre politique de retour. Or, plus de deux semaines plus tard, je n'ai toujours pas été remboursée. Je vous prie de bien vouloir procéder au remboursement dans les plus brefs délais, faute de quoi je devrai m'adresser à l'Office de la protection du consommateur.\nVeuillez agréer, Madame, Monsieur, mes salutations distinguées.\nPriya Sharma",
+     "q": [
+      {
+       "p": "Quel problème Priya a-t-elle eu avec sa commande ?",
+       "o": [
+        "Le colis n'est jamais arrivé.",
+        "La taille n'était pas la bonne.",
+        "Elle a reçu le mauvais article.",
+        "Le manteau était abîmé."
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Qu'a-t-elle fait le 20 janvier ?",
+       "o": [
+        "Elle a porté plainte.",
+        "Elle a appelé le service à la clientèle.",
+        "Elle a commandé un autre manteau.",
+        "Elle a renvoyé l'article."
+       ],
+       "a": 3,
+       "l": "B1"
+      },
+      {
+       "p": "Que fera Priya si elle n'est pas remboursée rapidement ?",
+       "o": [
+        "Elle gardera le manteau.",
+        "Elle laissera un commentaire négatif en ligne.",
+        "Elle annulera sa carte de crédit.",
+        "Elle contactera un organisme de protection des consommateurs."
+       ],
+       "a": 3,
+       "l": "B2"
+      },
+      {
+       "p": "Quel est le ton de cette lettre ?",
+       "o": [
+        "Amical et détendu",
+        "Formel et ferme",
+        "Désespéré et agressif",
+        "Humoristique"
+       ],
+       "a": 1,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "text": "Le télétravail : une révolution qui s'installe\nSelon une enquête récente, près d'un travailleur canadien sur quatre travaille aujourd'hui de la maison au moins une partie de la semaine. Pour beaucoup, les avantages sont évidents : moins de temps perdu dans les transports, plus de flexibilité et un meilleur équilibre entre le travail et la vie familiale. Les employeurs, eux, y voient l'occasion de réduire leurs coûts de bureau.\nPourtant, le tableau n'est pas entièrement positif. Plusieurs employés disent se sentir isolés et avoir du mal à « décrocher » le soir. Certains gestionnaires craignent aussi que la créativité et l'esprit d'équipe en souffrent. C'est pourquoi de nombreuses entreprises adoptent désormais un modèle hybride, qui combine deux ou trois jours au bureau et le reste à la maison.",
+     "q": [
+      {
+       "p": "Selon le texte, combien de travailleurs canadiens font du télétravail ?",
+       "o": [
+        "La moitié",
+        "Environ un sur quatre",
+        "Très peu",
+        "Presque tous"
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Quel avantage du télétravail est mentionné pour les employeurs ?",
+       "o": [
+        "Des employés plus jeunes",
+        "Des économies sur les bureaux",
+        "Moins de réunions",
+        "Une meilleure créativité"
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Que signifie « avoir du mal à décrocher » dans le texte ?",
+       "o": [
+        "Avoir de la difficulté à arrêter de penser au travail",
+        "Ne pas répondre au téléphone",
+        "Avoir des problèmes de connexion Internet",
+        "Perdre son emploi"
+       ],
+       "a": 0,
+       "l": "B2"
+      },
+      {
+       "p": "Quelle solution les entreprises choisissent-elles souvent ?",
+       "o": [
+        "Interdire le télétravail",
+        "Payer davantage les employés au bureau",
+        "Fermer leurs bureaux",
+        "Combiner le travail au bureau et à la maison"
+       ],
+       "a": 3,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "text": "Le Québec face à la pénurie de main-d'œuvre\nRestaurants qui ferment certains jours, délais de livraison qui s'allongent, hôpitaux qui manquent d'infirmières : la pénurie de main-d'œuvre touche aujourd'hui presque tous les secteurs. Le phénomène s'explique d'abord par la démographie. Les baby-boomers partent massivement à la retraite, alors que les jeunes générations, moins nombreuses, ne suffisent pas à les remplacer.\nPour y faire face, le gouvernement mise en partie sur l'immigration. Toutefois, les spécialistes rappellent que l'arrivée de travailleurs étrangers ne constitue pas une solution miracle. Encore faut-il que leurs diplômes soient reconnus rapidement et qu'ils puissent suivre des cours de français adaptés à leur horaire. Sans cela, de nombreux immigrants qualifiés risquent d'occuper des emplois bien en dessous de leurs compétences, ce qui représente une perte pour tous.",
+     "q": [
+      {
+       "p": "Quelle est la cause principale de la pénurie, selon le texte ?",
+       "o": [
+        "La fermeture des restaurants",
+        "Les salaires trop bas",
+        "Le manque de formation des jeunes",
+        "Le départ à la retraite d'un grand nombre de personnes"
+       ],
+       "a": 3,
+       "l": "B2"
+      },
+      {
+       "p": "Que veut dire « l'immigration ne constitue pas une solution miracle » ?",
+       "o": [
+        "Il faut arrêter l'immigration.",
+        "L'immigration est inutile.",
+        "Les immigrants refusent de travailler.",
+        "L'immigration seule ne suffit pas à régler le problème."
+       ],
+       "a": 3,
+       "l": "B2"
+      },
+      {
+       "p": "Quelles conditions sont nécessaires selon les spécialistes ?",
+       "o": [
+        "Des salaires plus élevés pour les immigrants",
+        "La reconnaissance des diplômes et des cours de français accessibles",
+        "Une baisse des impôts",
+        "La construction de nouveaux hôpitaux"
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "Qu'est-ce qui « représente une perte pour tous » ?",
+       "o": [
+        "Le coût des cours de français",
+        "La fermeture des restaurants",
+        "Le départ des baby-boomers",
+        "Le fait que des immigrants qualifiés travaillent en dessous de leurs compétences"
+       ],
+       "a": 3,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "text": "Les villes peuvent-elles se passer de la voiture ?\nDepuis une dizaine d'années, plusieurs grandes villes ont entrepris de réduire la place de l'automobile : rues piétonnes, pistes cyclables protégées, péages urbains. Les résultats sont souvent spectaculaires : baisse de la pollution, diminution du bruit, revitalisation des commerces de proximité. Les détracteurs de ces mesures, eux, dénoncent une politique qui pénaliserait les habitants des banlieues, pour qui la voiture demeure souvent indispensable faute de transport en commun efficace.\nLe débat révèle en réalité une tension plus profonde : celle entre l'urgence climatique, qui exige des changements rapides, et l'équité sociale, qui suppose que personne ne soit laissé pour compte. Les urbanistes s'accordent néanmoins sur un point : retirer la voiture sans offrir d'alternative crédible ne fait que déplacer le problème.",
+     "q": [
+      {
+       "p": "Quels résultats positifs sont mentionnés ?",
+       "o": [
+        "Une hausse du nombre de voitures électriques",
+        "Des loyers plus bas en centre-ville",
+        "Moins de pollution et de bruit, et des commerces revitalisés",
+        "Une diminution des impôts"
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Qui sont les « détracteurs » de ces mesures ?",
+       "o": [
+        "Les personnes qui les soutiennent",
+        "Les urbanistes",
+        "Les personnes qui les critiquent",
+        "Les commerçants"
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Pourquoi les habitants des banlieues seraient-ils pénalisés ?",
+       "o": [
+        "Ils dépendent de la voiture parce que le transport en commun y est insuffisant.",
+        "Ils travaillent tous au centre-ville.",
+        "Ils n'aiment pas le vélo.",
+        "Ils paient plus d'impôts."
+       ],
+       "a": 0,
+       "l": "C1"
+      },
+      {
+       "p": "Sur quoi les urbanistes sont-ils d'accord ?",
+       "o": [
+        "Il faut proposer de vraies alternatives avant de réduire la place de la voiture.",
+        "Il faut interdire complètement la voiture.",
+        "Le débat est inutile.",
+        "L'équité sociale est moins importante que le climat."
+       ],
+       "a": 0,
+       "l": "C1"
+      },
+      {
+       "p": "Quelle « tension » le débat révèle-t-il ?",
+       "o": [
+        "Entre les villes et le gouvernement fédéral",
+        "Entre l'urgence d'agir pour le climat et la justice sociale",
+        "Entre les jeunes et les aînés",
+        "Entre les commerçants et les cyclistes"
+       ],
+       "a": 1,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "text": "Chronique – L'art de ne rien faire\nNous vivons à l'ère de l'optimisation. Chaque minute doit être rentabilisée : on écoute un balado en faisant la vaisselle, on répond à ses courriels dans l'autobus, on compte ses pas pendant la promenade du chien. L'ennui, autrefois considéré comme une composante banale de l'existence, est devenu un ennemi à abattre.\nOr, plusieurs chercheurs en psychologie soutiennent que ces moments de vide sont loin d'être inutiles. C'est précisément lorsque l'esprit vagabonde qu'il établit des liens inattendus et que surgissent les idées nouvelles. En comblant le moindre temps mort, nous nous privons donc peut-être de ce qui nous rend créatifs. Je ne prétends pas qu'il faille renoncer à nos téléphones ; je suggère simplement, de temps à autre, de regarder par la fenêtre. Sans but. Sans culpabilité.",
+     "q": [
+      {
+       "p": "Selon l'auteur, comment considère-t-on l'ennui aujourd'hui ?",
+       "o": [
+        "Comme un moment agréable",
+        "Comme une perte d'argent",
+        "Comme quelque chose qu'il faut éliminer",
+        "Comme une maladie grave"
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Selon les chercheurs cités, à quoi servent les moments de vide ?",
+       "o": [
+        "À favoriser la créativité",
+        "À se reposer physiquement",
+        "À mieux dormir",
+        "À rentabiliser son temps"
+       ],
+       "a": 0,
+       "l": "C1"
+      },
+      {
+       "p": "Que propose l'auteur ?",
+       "o": [
+        "De faire de la méditation chaque jour",
+        "De travailler moins d'heures",
+        "De ne plus utiliser son téléphone",
+        "De s'accorder parfois des moments sans rien faire"
+       ],
+       "a": 3,
+       "l": "C1"
+      },
+      {
+       "p": "Quel est le ton de la chronique ?",
+       "o": [
+        "Alarmiste",
+        "Publicitaire",
+        "Scientifique et neutre",
+        "Réflexif et légèrement ironique"
+       ],
+       "a": 3,
+       "l": "C1"
+      },
+      {
+       "p": "Que signifie « l'esprit vagabonde » ?",
+       "o": [
+        "On voyage beaucoup.",
+        "On oublie tout.",
+        "L'esprit est fatigué.",
+        "Les pensées se promènent librement."
+       ],
+       "a": 3,
+       "l": "C1"
+      }
+     ]
+    }
+   ]
+  },
+  "listening": {
+   "minutes": 40,
+   "items": [
+    {
+     "script": [
+      "A: Bonjour, je voudrais un café, s'il vous plaît.",
+      "B: Petit, moyen ou grand ?",
+      "A: Moyen, avec du lait.",
+      "B: Ça fait trois dollars vingt-cinq."
+     ],
+     "q": [
+      {
+       "p": "Qu'est-ce que la cliente commande ?",
+       "o": [
+        "Un thé",
+        "Un jus",
+        "Un grand café noir",
+        "Un café moyen avec du lait"
+       ],
+       "a": 3,
+       "l": "A1"
+      },
+      {
+       "p": "Combien ça coûte ?",
+       "o": [
+        "3,25 $",
+        "4,25 $",
+        "3,75 $",
+        "2,25 $"
+       ],
+       "a": 0,
+       "l": "A1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Votre attention, s'il vous plaît. Le train numéro 64 à destination de Québec partira de la voie 7 avec un retard d'environ vingt minutes. Nous nous excusons de ce contretemps."
+     ],
+     "q": [
+      {
+       "p": "Où va le train ?",
+       "o": [
+        "À Montréal",
+        "À Toronto",
+        "À Québec",
+        "À Ottawa"
+       ],
+       "a": 2,
+       "l": "A1"
+      },
+      {
+       "p": "Quel est le problème ?",
+       "o": [
+        "Le train change de voie.",
+        "Le train est annulé.",
+        "Le train partira en retard.",
+        "Le train est complet."
+       ],
+       "a": 2,
+       "l": "A2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Allô, Sophie ? C'est Amrit. Tu veux venir souper chez nous samedi ?",
+      "B: Samedi ? Oh, désolée, je vais au mariage de ma cousine. Mais dimanche, je suis libre !",
+      "A: Parfait, alors dimanche, vers dix-huit heures ?",
+      "B: Super, j'apporte le dessert."
+     ],
+     "q": [
+      {
+       "p": "Pourquoi Sophie ne peut-elle pas venir samedi ?",
+       "o": [
+        "Elle part en voyage.",
+        "Elle est malade.",
+        "Elle va à un mariage.",
+        "Elle travaille."
+       ],
+       "a": 2,
+       "l": "A2"
+      },
+      {
+       "p": "Qu'est-ce que Sophie va apporter ?",
+       "o": [
+        "Du vin",
+        "Des fleurs",
+        "Le dessert",
+        "Rien"
+       ],
+       "a": 2,
+       "l": "A2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Bonjour, vous êtes bien à la clinique dentaire du Parc. Nos bureaux sont présentement fermés. Nous sommes ouverts du lundi au jeudi de 8 h à 20 h, et le vendredi de 8 h à 16 h. En cas d'urgence, composez le 514 555-0199. Pour prendre rendez-vous, appuyez sur le 1."
+     ],
+     "q": [
+      {
+       "p": "Quand la clinique ferme-t-elle le vendredi ?",
+       "o": [
+        "À 18 h",
+        "À 20 h",
+        "À 16 h",
+        "Elle est fermée le vendredi."
+       ],
+       "a": 2,
+       "l": "A2"
+      },
+      {
+       "p": "Que faut-il faire pour prendre rendez-vous ?",
+       "o": [
+        "Appeler le 514 555-0199",
+        "Envoyer un courriel",
+        "Venir sur place",
+        "Appuyer sur le 1"
+       ],
+       "a": 3,
+       "l": "A2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Excusez-moi, je cherche les produits sans gluten.",
+      "B: Ils sont dans l'allée cinq, à côté des céréales. Mais le pain sans gluten, lui, est à la boulangerie, au fond du magasin.",
+      "A: Merci beaucoup !"
+     ],
+     "q": [
+      {
+       "p": "Où se trouvent la plupart des produits sans gluten ?",
+       "o": [
+        "À l'entrée du magasin",
+        "Dans l'allée cinq",
+        "À la boulangerie",
+        "Dans l'allée des fruits"
+       ],
+       "a": 1,
+       "l": "A2"
+      },
+      {
+       "p": "Où le client peut-il trouver du pain sans gluten ?",
+       "o": [
+        "À côté des céréales",
+        "Dans l'allée cinq",
+        "Le magasin n'en vend pas.",
+        "Au fond du magasin, à la boulangerie"
+       ],
+       "a": 3,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Alors, comment s'est passée ta première semaine au nouveau travail ?",
+      "B: Plutôt bien ! L'équipe est très accueillante. Par contre, le trajet est long : presque une heure en autobus, avec une correspondance.",
+      "A: Tu ne pourrais pas faire du covoiturage ?",
+      "B: J'y ai pensé. Une collègue habite dans mon quartier, je vais lui en parler lundi."
+     ],
+     "q": [
+      {
+       "p": "Que pense l'homme de sa nouvelle équipe ?",
+       "o": [
+        "Il ne la connaît pas encore.",
+        "Elle est très accueillante.",
+        "Elle est trop stricte.",
+        "Elle est peu organisée."
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Quel est le problème de l'homme ?",
+       "o": [
+        "Son salaire est trop bas.",
+        "Son trajet pour aller au travail est long.",
+        "Il n'a pas de voiture pour les réunions.",
+        "Il travaille trop tard."
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Que va-t-il faire lundi ?",
+       "o": [
+        "Parler de covoiturage avec une collègue",
+        "Acheter une voiture",
+        "Déménager",
+        "Démissionner"
+       ],
+       "a": 0,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Et maintenant, la météo. Aujourd'hui, ciel nuageux le matin avec possibilité d'averses en après-midi. Maximum de 18 degrés. Ce soir, le vent se lèvera et la température descendra jusqu'à 6 degrés. Demain, retour du soleil, mais attention : un avertissement de gel a été émis pour la nuit de demain dans les Laurentides."
+     ],
+     "q": [
+      {
+       "p": "Quel temps fera-t-il cet après-midi ?",
+       "o": [
+        "Ensoleillé",
+        "Il fera très chaud.",
+        "Il neigera.",
+        "Il pourrait pleuvoir."
+       ],
+       "a": 3,
+       "l": "B1"
+      },
+      {
+       "p": "Quelle sera la température ce soir ?",
+       "o": [
+        "6 degrés",
+        "Zéro degré",
+        "18 degrés",
+        "10 degrés"
+       ],
+       "a": 0,
+       "l": "B1"
+      },
+      {
+       "p": "Quel avertissement est donné ?",
+       "o": [
+        "Un avertissement de gel dans les Laurentides",
+        "Un avertissement de tempête de neige",
+        "Un avertissement de chaleur",
+        "Un avertissement de smog"
+       ],
+       "a": 0,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Bonjour, j'ai reçu ma facture d'électricité et le montant est deux fois plus élevé que d'habitude.",
+      "B: Je comprends. Pouvez-vous me donner votre numéro de compte ?",
+      "A: Oui, c'est le 3-4-7-2-8-1.",
+      "B: Merci. Je vois qu'il s'agit d'une facture estimée : votre compteur n'a pas pu être lu le mois dernier. Si vous nous transmettez la lecture actuelle, nous corrigerons le montant."
+     ],
+     "q": [
+      {
+       "p": "Pourquoi la cliente appelle-t-elle ?",
+       "o": [
+        "Pour payer sa facture",
+        "Pour changer de fournisseur",
+        "Parce que sa facture est anormalement élevée",
+        "Pour déménager"
+       ],
+       "a": 2,
+       "l": "B1"
+      },
+      {
+       "p": "Quelle est l'explication de l'employé ?",
+       "o": [
+        "Le prix de l'électricité a augmenté.",
+        "Il s'agit d'une erreur de nom.",
+        "La cliente a trop consommé.",
+        "La facture a été estimée, car le compteur n'a pas été lu."
+       ],
+       "a": 3,
+       "l": "B1"
+      },
+      {
+       "p": "Que doit faire la cliente ?",
+       "o": [
+        "Changer de compteur",
+        "Venir au bureau",
+        "Transmettre la lecture actuelle du compteur",
+        "Payer le montant complet"
+       ],
+       "a": 2,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Bonjour, je vous appelle au sujet de l'appartement à louer sur la rue Masson. Est-il toujours disponible ?",
+      "B: Oui, il est libre à partir du premier juillet. C'est un quatre et demie au deuxième étage, chauffé et éclairé, à 1 450 $ par mois.",
+      "A: Est-ce que les animaux sont acceptés ? J'ai un petit chat.",
+      "B: Les chats, oui, mais pas les chiens. Vous voulez le visiter jeudi soir ?"
+     ],
+     "q": [
+      {
+       "p": "Quand l'appartement est-il disponible ?",
+       "o": [
+        "Tout de suite",
+        "Le 1er juin",
+        "Jeudi soir",
+        "Le 1er juillet"
+       ],
+       "a": 3,
+       "l": "B1"
+      },
+      {
+       "p": "Que comprend le loyer ?",
+       "o": [
+        "Internet",
+        "Le stationnement",
+        "Le chauffage et l'électricité",
+        "Les meubles"
+       ],
+       "a": 2,
+       "l": "B1"
+      },
+      {
+       "p": "Que dit le propriétaire au sujet des animaux ?",
+       "o": [
+        "Il faut payer un supplément.",
+        "Les chats sont acceptés, mais pas les chiens.",
+        "Tous les animaux sont acceptés.",
+        "Aucun animal n'est accepté."
+       ],
+       "a": 1,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Moi, je trouve que les devoirs à l'école primaire, c'est inutile. Les enfants passent déjà six heures en classe.",
+      "B: Je ne suis pas tout à fait d'accord. Un peu de lecture le soir, ça développe l'autonomie.",
+      "A: De la lecture, d'accord. Mais des pages d'exercices de mathématiques, à sept ans ?",
+      "B: Là-dessus, je te donne raison. Tout dépend de la quantité."
+     ],
+     "q": [
+      {
+       "p": "De quoi parlent ces personnes ?",
+       "o": [
+        "Du choix d'une école",
+        "Des cours de mathématiques",
+        "Du nombre d'heures de classe",
+        "Des devoirs à l'école primaire"
+       ],
+       "a": 3,
+       "l": "B1"
+      },
+      {
+       "p": "Sur quel point la femme est-elle d'accord avec l'homme ?",
+       "o": [
+        "La lecture est inutile.",
+        "Les enfants passent trop de temps en classe.",
+        "Trop d'exercices de mathématiques ne conviennent pas aux jeunes enfants.",
+        "Les devoirs sont toujours inutiles."
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Selon la femme, qu'apporte la lecture le soir ?",
+       "o": [
+        "De meilleures notes en maths",
+        "Moins de stress",
+        "Plus d'autonomie",
+        "Un meilleur sommeil"
+       ],
+       "a": 2,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Bienvenue à l'émission « Vivre ici ». Aujourd'hui, nous recevons Mme Lucie Fortin, conseillère dans un organisme d'aide aux nouveaux arrivants.",
+      "B: Merci de m'accueillir. Ce que je constate, c'est que beaucoup de nouveaux arrivants pensent que trouver un emploi dépend seulement de leur CV. Or, au Québec comme ailleurs au Canada, une grande partie des postes ne sont jamais affichés. Ils sont pourvus grâce au réseau de contacts. C'est pourquoi nous organisons des activités de réseautage et des jumelages avec des professionnels du même domaine."
+     ],
+     "q": [
+      {
+       "p": "Qui est Lucie Fortin ?",
+       "o": [
+        "Une nouvelle arrivante",
+        "Une recruteuse d'entreprise",
+        "Une journaliste",
+        "Une conseillère dans un organisme d'aide aux immigrants"
+       ],
+       "a": 3,
+       "l": "B2"
+      },
+      {
+       "p": "Quelle erreur font souvent les nouveaux arrivants selon elle ?",
+       "o": [
+        "Ils croient que le CV suffit pour trouver un emploi.",
+        "Ils ne cherchent pas sur Internet.",
+        "Ils refusent les emplois à temps partiel.",
+        "Ils n'apprennent pas le français."
+       ],
+       "a": 0,
+       "l": "B2"
+      },
+      {
+       "p": "Comment beaucoup de postes sont-ils pourvus ?",
+       "o": [
+        "Par des agences gouvernementales",
+        "Par des annonces dans les journaux",
+        "Grâce au réseau de contacts",
+        "Par des concours publics"
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Que propose son organisme ?",
+       "o": [
+        "Des prêts d'argent",
+        "La rédaction de CV gratuite seulement",
+        "Des cours d'anglais",
+        "Du réseautage et des jumelages avec des professionnels"
+       ],
+       "a": 3,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Reportage. La ville de Gatineau lance un projet pilote : pendant six mois, les autobus seront gratuits le week-end pour tous les usagers. L'objectif est double : encourager les familles à délaisser la voiture et dynamiser les commerces du centre-ville. Les commerçants se réjouissent, mais certains contribuables s'interrogent : qui paiera la facture ? Selon la mairie, le coût, estimé à 1,2 million de dollars, sera en partie compensé par une subvention provinciale."
+     ],
+     "q": [
+      {
+       "p": "En quoi consiste le projet pilote ?",
+       "o": [
+        "Des billets moins chers pour les étudiants",
+        "Des autobus gratuits tous les jours",
+        "De nouvelles lignes d'autobus",
+        "Des autobus gratuits le week-end pendant six mois"
+       ],
+       "a": 3,
+       "l": "B2"
+      },
+      {
+       "p": "Quels sont les deux objectifs ?",
+       "o": [
+        "Réduire l'usage de la voiture et aider les commerces du centre-ville",
+        "Réduire le bruit et la pollution",
+        "Attirer les touristes et les étudiants",
+        "Créer des emplois et baisser les impôts"
+       ],
+       "a": 0,
+       "l": "B2"
+      },
+      {
+       "p": "Quelle inquiétude expriment certains contribuables ?",
+       "o": [
+        "La sécurité dans les autobus",
+        "Le manque de chauffeurs",
+        "Le coût du projet",
+        "La pollution"
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Comment le coût sera-t-il en partie couvert ?",
+       "o": [
+        "Par les commerçants",
+        "Par une hausse des taxes municipales",
+        "Par une subvention de la province",
+        "Par la vente de publicité"
+       ],
+       "a": 2,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Entrevue avec un chercheur.",
+      "A: Professeur Gagnon, vous affirmez que le bilinguisme retarde certains effets du vieillissement cérébral. Qu'entendez-vous par là ?",
+      "B: Nos travaux, comme ceux d'autres équipes, suggèrent que les personnes qui utilisent deux langues au quotidien présentent, en moyenne, les premiers symptômes de démence quelques années plus tard que les personnes unilingues. Attention : cela ne veut pas dire que le bilinguisme empêche la maladie. Il semblerait plutôt que le cerveau, habitué à passer constamment d'une langue à l'autre, développe une sorte de réserve qui lui permet de compenser plus longtemps les dommages.",
+      "A: Et pour ceux qui apprennent une langue à l'âge adulte ?",
+      "B: Les bénéfices semblent moins marqués, mais ils existent. Et surtout, il n'est jamais trop tard pour commencer."
+     ],
+     "q": [
+      {
+       "p": "Quel est le sujet de l'entrevue ?",
+       "o": [
+        "Les causes de la démence",
+        "Les effets du bilinguisme sur le vieillissement du cerveau",
+        "L'apprentissage des langues chez les enfants",
+        "Les méthodes d'enseignement du français"
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "Selon le chercheur, le bilinguisme…",
+       "o": [
+        "accélère le vieillissement.",
+        "retarde l'apparition des symptômes de démence.",
+        "n'a aucun effet sur le cerveau.",
+        "empêche la démence."
+       ],
+       "a": 1,
+       "l": "C1"
+      },
+      {
+       "p": "Comment le chercheur explique-t-il ce phénomène ?",
+       "o": [
+        "Les bilingues ont un cerveau plus grand.",
+        "Les bilingues dorment mieux.",
+        "Le cerveau développe une réserve qui compense les dommages plus longtemps.",
+        "Les bilingues font plus d'exercice."
+       ],
+       "a": 2,
+       "l": "C1"
+      },
+      {
+       "p": "Que dit-il des adultes qui apprennent une langue ?",
+       "o": [
+        "C'est dangereux pour leur mémoire.",
+        "Cela n'a aucun effet.",
+        "Les bénéfices sont plus importants.",
+        "Les bénéfices sont moindres, mais réels."
+       ],
+       "a": 3,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Éditorial radio. On nous répète que la lecture se meurt, que les jeunes ne lisent plus. Les chiffres racontent pourtant une autre histoire : jamais les adolescents n'ont autant lu… sur leurs écrans. Messages, fils de discussion, articles, sous-titres : la lecture n'a pas disparu, elle a changé de forme. Le véritable enjeu n'est donc pas de savoir si les jeunes lisent, mais comment ils lisent. Une lecture fragmentée, interrompue toutes les trente secondes par une notification, ne développe pas la même capacité de concentration que la lecture d'un roman. C'est cette lecture profonde, et non la lecture tout court, qu'il faut aujourd'hui protéger."
+     ],
+     "q": [
+      {
+       "p": "Quelle idée l'éditorialiste critique-t-il au début ?",
+       "o": [
+        "Que les adolescents lisent trop",
+        "Que les romans sont trop longs",
+        "Que les écrans sont utiles",
+        "Que les jeunes ne lisent plus"
+       ],
+       "a": 3,
+       "l": "C1"
+      },
+      {
+       "p": "Selon lui, quel est le véritable enjeu ?",
+       "o": [
+        "L'interdiction des téléphones à l'école",
+        "La manière dont les jeunes lisent",
+        "Le prix des livres",
+        "Le nombre de livres vendus"
+       ],
+       "a": 1,
+       "l": "C1"
+      },
+      {
+       "p": "Que faut-il protéger selon lui ?",
+       "o": [
+        "Les librairies indépendantes",
+        "Les journaux papier",
+        "Les sous-titres",
+        "La lecture profonde et concentrée"
+       ],
+       "a": 3,
+       "l": "C1"
+      }
+     ]
+    }
+   ]
+  }
+ }
+]

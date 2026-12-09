@@ -1,0 +1,1076 @@
+[
+ {
+  "id": "mock3",
+  "title": "Mock exam 3 (full-length)",
+  "note": "Full TEF Canada format: 40 reading questions in 60 minutes, then 40 listening questions in 40 minutes. Themes: health, housing, education and environment.",
+  "reading": {
+   "minutes": 60,
+   "items": [
+    {
+     "text": "PISCINE MUNICIPALE\nBain libre pour adultes : lundi, mercredi et vendredi de 12 h à 13 h.\nBonnet de bain obligatoire.",
+     "q": [
+      {
+       "p": "Quand les adultes peuvent-ils nager ?",
+       "o": [
+        "Le soir seulement",
+        "Tous les jours le matin",
+        "Le samedi après-midi",
+        "Le lundi, le mercredi et le vendredi à midi"
+       ],
+       "a": 3,
+       "l": "A1"
+      },
+      {
+       "p": "Qu'est-ce qui est obligatoire ?",
+       "o": [
+        "Des lunettes de natation",
+        "Une serviette",
+        "Un bonnet de bain",
+        "Une carte de membre"
+       ],
+       "a": 2,
+       "l": "A1"
+      }
+     ]
+    },
+    {
+     "text": "Maman, je suis chez Leila pour faire notre projet de sciences. Je rentre vers 19 h. Pas besoin de m'attendre pour souper, sa mère nous prépare des pâtes. Bisous, Nora",
+     "q": [
+      {
+       "p": "Où est Nora ?",
+       "o": [
+        "Au restaurant",
+        "À la bibliothèque",
+        "À l'école",
+        "Chez son amie Leila"
+       ],
+       "a": 3,
+       "l": "A1"
+      },
+      {
+       "p": "Pourquoi sa mère n'a-t-elle pas besoin de l'attendre pour souper ?",
+       "o": [
+        "Nora n'a pas faim.",
+        "Nora est malade.",
+        "Nora rentre à 22 h.",
+        "Nora va manger chez Leila."
+       ],
+       "a": 3,
+       "l": "A2"
+      }
+     ]
+    },
+    {
+     "text": "À VENDRE – Bicyclette pour enfant\nPour enfant de 6 à 9 ans. Très bon état, utilisée deux étés seulement. Casque inclus. 60 $, prix ferme. Disponible le soir après 18 h. Écrire à Marc par texto : 438 555-0177.",
+     "q": [
+      {
+       "p": "Pour qui est cette bicyclette ?",
+       "o": [
+        "Pour un bébé",
+        "Pour un enfant de 6 à 9 ans",
+        "Pour un adulte",
+        "Pour un adolescent"
+       ],
+       "a": 1,
+       "l": "A2"
+      },
+      {
+       "p": "Que signifie « prix ferme » ?",
+       "o": [
+        "Le prix est bas.",
+        "Le prix ne peut pas être négocié.",
+        "Le magasin est fermé.",
+        "On peut payer plus tard."
+       ],
+       "a": 1,
+       "l": "A2"
+      },
+      {
+       "p": "Comment contacter le vendeur ?",
+       "o": [
+        "Par téléphone fixe",
+        "En passant chez lui le matin",
+        "Par courriel",
+        "Par message texte"
+       ],
+       "a": 3,
+       "l": "A2"
+      }
+     ]
+    },
+    {
+     "text": "CHANGEMENT D'HORAIRE – COLLECTE DES ORDURES\nEn raison de la fête du Travail, la collecte du lundi 2 septembre est reportée au mardi 3 septembre. Les bacs doivent être placés en bordure de rue la veille, après 19 h. La collecte du recyclage du mercredi n'est pas modifiée.",
+     "q": [
+      {
+       "p": "Pourquoi la collecte change-t-elle ?",
+       "o": [
+        "C'est un jour férié.",
+        "Les camions sont en panne.",
+        "Il va neiger.",
+        "Il y a une grève."
+       ],
+       "a": 0,
+       "l": "A2"
+      },
+      {
+       "p": "Quand faut-il sortir les bacs d'ordures ?",
+       "o": [
+        "Le mardi après-midi",
+        "Le lundi matin",
+        "Le mercredi matin",
+        "Le lundi soir après 19 h"
+       ],
+       "a": 3,
+       "l": "A2"
+      },
+      {
+       "p": "Qu'est-ce qui ne change pas ?",
+       "o": [
+        "L'heure de sortie des bacs",
+        "La fête du Travail",
+        "La collecte des ordures",
+        "La collecte du recyclage"
+       ],
+       "a": 3,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "text": "Bonjour Mme Tremblay,\nJe suis la mère de Diya, élève de votre classe de 3e année. Diya a eu de la fièvre toute la nuit et le médecin lui a conseillé de rester à la maison jusqu'à jeudi. Pourriez-vous me faire savoir quels devoirs elle doit faire pendant son absence ? Je passerai les chercher au secrétariat demain matin, si cela vous convient.\nMerci d'avance,\nAnjali Patel",
+     "q": [
+      {
+       "p": "Pourquoi Anjali écrit-elle à l'enseignante ?",
+       "o": [
+        "Pour demander un rendez-vous",
+        "Pour inscrire sa fille à l'école",
+        "Pour se plaindre des devoirs",
+        "Pour signaler l'absence de sa fille"
+       ],
+       "a": 3,
+       "l": "B1"
+      },
+      {
+       "p": "Jusqu'à quand Diya restera-t-elle à la maison ?",
+       "o": [
+        "Jusqu'à demain",
+        "Jusqu'à jeudi",
+        "Une semaine",
+        "Ce n'est pas précisé."
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Que propose Anjali ?",
+       "o": [
+        "D'annuler les devoirs",
+        "Que les devoirs soient envoyés par la poste",
+        "Que l'enseignante vienne chez elle",
+        "De passer prendre les devoirs au secrétariat"
+       ],
+       "a": 3,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "text": "Les cliniques sans rendez-vous débordées\nDepuis le début de l'hiver, les cliniques sans rendez-vous de la région affichent complet dès l'ouverture. Certains patients font la file à partir de 6 h du matin, dans le froid, pour obtenir une consultation. La principale cause : près d'un résident sur cinq n'a toujours pas de médecin de famille. Les autorités rappellent qu'il est possible d'appeler la ligne Info-Santé 811, qui permet de parler à une infirmière 24 heures sur 24 et d'être orienté vers le bon service, parfois sans avoir à se déplacer.",
+     "q": [
+      {
+       "p": "Quel est le problème décrit ?",
+       "o": [
+        "Les cliniques ferment plus tôt.",
+        "Les pharmacies manquent de médicaments.",
+        "Les cliniques sans rendez-vous sont pleines dès l'ouverture.",
+        "Les médecins sont en grève."
+       ],
+       "a": 2,
+       "l": "B1"
+      },
+      {
+       "p": "Selon l'article, pourquoi y a-t-il autant de monde ?",
+       "o": [
+        "Parce qu'il fait froid",
+        "À cause d'une épidémie de grippe",
+        "Parce que les consultations sont gratuites",
+        "Parce que beaucoup de résidents n'ont pas de médecin de famille"
+       ],
+       "a": 3,
+       "l": "B1"
+      },
+      {
+       "p": "Que permet la ligne 811 ?",
+       "o": [
+        "Prendre un rendez-vous avec un spécialiste",
+        "Parler à une infirmière à toute heure",
+        "Commander des médicaments",
+        "Appeler une ambulance"
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Que suggère l'expression « parfois sans avoir à se déplacer » ?",
+       "o": [
+        "Les cliniques livrent les médicaments.",
+        "Certains problèmes peuvent être réglés par téléphone.",
+        "Les infirmières viennent à domicile.",
+        "Il est interdit d'aller à la clinique."
+       ],
+       "a": 1,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "text": "RÈGLEMENT DE L'IMMEUBLE – EXTRAIT\n1. Le bruit est interdit entre 22 h et 7 h.\n2. Les vélos doivent être rangés dans le local prévu à cet effet, au sous-sol, et non dans les corridors.\n3. Il est interdit de fumer sur les balcons et dans les aires communes.\n4. Tout bris doit être signalé au concierge dans les 48 heures.",
+     "q": [
+      {
+       "p": "Où faut-il ranger les vélos ?",
+       "o": [
+        "Dans le corridor",
+        "Sur le balcon",
+        "Dans l'appartement",
+        "Dans un local au sous-sol"
+       ],
+       "a": 3,
+       "l": "B1"
+      },
+      {
+       "p": "Que doit faire un locataire si quelque chose est brisé ?",
+       "o": [
+        "Prévenir le concierge dans les deux jours",
+        "Appeler la police",
+        "Le réparer lui-même",
+        "Écrire au propriétaire dans la semaine"
+       ],
+       "a": 0,
+       "l": "B1"
+      },
+      {
+       "p": "Lequel de ces comportements respecte le règlement ?",
+       "o": [
+        "Fumer sur son balcon",
+        "Laisser son vélo dans le corridor",
+        "Passer l'aspirateur à 9 h du matin",
+        "Faire une fête jusqu'à minuit"
+       ],
+       "a": 2,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "text": "Faut-il interdire les cellulaires à l'école ?\nPlusieurs provinces ont récemment interdit les téléphones cellulaires en classe. Les partisans de cette mesure invoquent des études montrant que la simple présence d'un téléphone sur le bureau réduit la concentration, même s'il est éteint. Ils évoquent aussi la cyberintimidation, qui se poursuit souvent pendant les heures de classe.\nLes opposants, de leur côté, estiment qu'il serait plus utile d'apprendre aux élèves à utiliser leur téléphone de façon responsable que de le leur retirer. Certains parents s'inquiètent en outre de ne plus pouvoir joindre leur enfant en cas d'urgence. Dans les faits, la plupart des écoles autorisent le téléphone pendant les pauses et prévoient une ligne fixe pour les urgences.",
+     "q": [
+      {
+       "p": "Quel argument est avancé par les partisans de l'interdiction ?",
+       "o": [
+        "Les téléphones coûtent trop cher.",
+        "Les enseignants n'aiment pas la technologie.",
+        "Le téléphone nuit à la concentration, même éteint.",
+        "Les élèves perdent leur téléphone."
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Que proposent les opposants ?",
+       "o": [
+        "Apprendre aux élèves à utiliser leur téléphone de manière responsable",
+        "Interdire aussi les ordinateurs",
+        "Laisser les parents décider",
+        "Donner un téléphone à chaque élève"
+       ],
+       "a": 0,
+       "l": "B2"
+      },
+      {
+       "p": "Quelle inquiétude ont certains parents ?",
+       "o": [
+        "La cyberintimidation à la maison",
+        "Ne pas pouvoir contacter leur enfant en cas d'urgence",
+        "Le retard scolaire",
+        "Le coût des forfaits"
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "Comment la plupart des écoles appliquent-elles la mesure ?",
+       "o": [
+        "Les téléphones sont confisqués toute la journée.",
+        "Les téléphones sont permis en classe s'ils sont éteints.",
+        "Les téléphones sont permis pendant les pauses.",
+        "Les élèves doivent laisser leur téléphone à la maison."
+       ],
+       "a": 2,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "text": "Courrier des lecteurs\nJe lis depuis des semaines que la solution à la crise du logement consiste à construire davantage. Soit. Mais construire quoi, et pour qui ? Dans mon quartier, trois immeubles neufs ont vu le jour en deux ans. Résultat : des condos à 600 000 $ et des studios à 2 000 $ par mois. Pendant ce temps, les familles qui habitaient là depuis vingt ans sont parties, faute de pouvoir payer. Construire, oui, mais à condition qu'une part réelle de ces logements soit abordable. Sinon, on ne fait qu'accélérer l'embourgeoisement.\nHélène R., Québec",
+     "q": [
+      {
+       "p": "Quelle est l'opinion de l'auteure ?",
+       "o": [
+        "Les condos sont une bonne solution.",
+        "Les familles devraient acheter des condos.",
+        "Il faut construire, mais des logements abordables.",
+        "Il faut arrêter de construire."
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Qu'est-il arrivé aux familles de son quartier ?",
+       "o": [
+        "Elles ont acheté des condos.",
+        "Elles ont reçu des logements sociaux.",
+        "Elles ont dû partir, car elles ne pouvaient plus payer.",
+        "Elles se sont plaintes au gouvernement."
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Que signifie « Soit. » au début du texte ?",
+       "o": [
+        "« C'est urgent. »",
+        "« D'accord, admettons. »",
+        "« Peut-être pas. »",
+        "« C'est faux. »"
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "Le mot « embourgeoisement » désigne ici…",
+       "o": [
+        "la baisse des loyers",
+        "la rénovation des vieux immeubles",
+        "la construction de logements sociaux",
+        "l'arrivée de résidents plus riches qui remplacent les moins aisés"
+       ],
+       "a": 3,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "text": "Les microplastiques, une menace invisible\nOn les retrouve partout : dans l'eau du robinet, dans le sel de table, et même dans le sang humain. Les microplastiques, ces fragments de moins de cinq millimètres, proviennent en grande partie de la dégradation des déchets plastiques, mais aussi du lavage des vêtements synthétiques, qui en libère des milliers de fibres à chaque cycle.\nLes effets sur la santé humaine demeurent encore mal connus. Les chercheurs soupçonnent toutefois qu'ils pourraient favoriser certaines inflammations. En attendant des données plus solides, les spécialistes recommandent de réduire l'usage du plastique jetable et d'installer, lorsque c'est possible, un filtre sur la sortie de la laveuse.",
+     "q": [
+      {
+       "p": "D'où viennent les microplastiques, selon le texte ?",
+       "o": [
+        "Du sang humain",
+        "Des usines de sel",
+        "De la dégradation des déchets plastiques et du lavage de vêtements synthétiques",
+        "Uniquement des bouteilles d'eau"
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Que sait-on de leurs effets sur la santé ?",
+       "o": [
+        "Ils sont encore mal connus.",
+        "Ils causent le cancer.",
+        "Ils améliorent l'immunité.",
+        "Ils sont sans danger."
+       ],
+       "a": 0,
+       "l": "B2"
+      },
+      {
+       "p": "Que recommandent les spécialistes ?",
+       "o": [
+        "Ne plus boire l'eau du robinet",
+        "Réduire le plastique jetable et filtrer l'eau de la laveuse",
+        "Éviter le sel de table",
+        "Laver ses vêtements à la main"
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "Quel est le ton de l'article ?",
+       "o": [
+        "Prudent et informatif",
+        "Humoristique",
+        "Publicitaire",
+        "Alarmiste et exagéré"
+       ],
+       "a": 0,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "text": "L'apprentissage tout au long de la vie\nPendant longtemps, le parcours professionnel suivait un modèle linéaire : on étudiait, on travaillait, puis on prenait sa retraite. Ce schéma est aujourd'hui remis en question. L'évolution rapide des technologies rend certaines compétences obsolètes en quelques années à peine, obligeant les travailleurs à se former à plusieurs reprises au cours de leur carrière.\nLes gouvernements ont pris la mesure du phénomène et multiplient les programmes de requalification. Mais ceux-ci profitent surtout aux personnes déjà diplômées, plus enclines à poursuivre leur formation. Paradoxalement, les travailleurs les plus menacés par l'automatisation sont aussi ceux qui y participent le moins. Pour les experts, l'enjeu n'est donc pas seulement d'offrir des formations, mais de lever les obstacles qui en éloignent les publics vulnérables : manque de temps, coût, mais aussi peur de l'échec.",
+     "q": [
+      {
+       "p": "Qu'est-ce qui remet en question le modèle de carrière linéaire ?",
+       "o": [
+        "La hausse des salaires",
+        "L'évolution rapide des technologies",
+        "La retraite plus tardive",
+        "Le manque d'universités"
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "Quel paradoxe l'auteur souligne-t-il ?",
+       "o": [
+        "Les diplômés refusent de se former.",
+        "Les formations sont trop faciles.",
+        "Les gouvernements n'offrent aucune formation.",
+        "Les travailleurs les plus menacés sont ceux qui se forment le moins."
+       ],
+       "a": 3,
+       "l": "C1"
+      },
+      {
+       "p": "Selon les experts, quel est le véritable enjeu ?",
+       "o": [
+        "Allonger les études",
+        "Réduire l'automatisation",
+        "Créer plus de programmes",
+        "Éliminer les obstacles qui empêchent certains publics de se former"
+       ],
+       "a": 3,
+       "l": "C1"
+      },
+      {
+       "p": "Le mot « obsolètes » signifie…",
+       "o": [
+        "difficiles à apprendre",
+        "très recherchées",
+        "obligatoires",
+        "dépassées, qui ne servent plus"
+       ],
+       "a": 3,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "text": "Chronique – Éloge de la lenteur administrative\nOn a coutume de pester contre la lenteur des administrations : formulaires interminables, délais de traitement qui s'étirent, numéros de dossier à rappeler à chaque appel. Les nouveaux arrivants en savent quelque chose. Pourtant, avant de réclamer une bureaucratie « à la vitesse d'une application », peut-être faudrait-il se demander ce que l'on est prêt à sacrifier. Car derrière chaque vérification se cache, en principe, une garantie : celle que le dossier a été examiné avec soin, que la fraude a été détectée, que l'erreur a été corrigée. Bien sûr, cela n'excuse ni les formulaires mal conçus ni les attentes injustifiées. Mais l'efficacité ne saurait être le seul critère d'un service public, qui doit aussi être juste et fiable.",
+     "q": [
+      {
+       "p": "De quoi les gens se plaignent-ils souvent, selon l'auteur ?",
+       "o": [
+        "De la fermeture des bureaux",
+        "Du manque de fonctionnaires bilingues",
+        "De la lenteur administrative",
+        "Du coût des services publics"
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Quelle est la position de l'auteur ?",
+       "o": [
+        "Il faut tout remplacer par des applications.",
+        "La rapidité ne doit pas être le seul critère ; la fiabilité compte aussi.",
+        "Les nouveaux arrivants exagèrent.",
+        "La lenteur administrative est toujours justifiée."
+       ],
+       "a": 1,
+       "l": "C1"
+      },
+      {
+       "p": "Que reconnaît l'auteur dans la conclusion ?",
+       "o": [
+        "La fraude n'existe pas.",
+        "Les fonctionnaires sont trop nombreux.",
+        "Les applications sont plus fiables.",
+        "Certains formulaires sont mal conçus et certaines attentes injustifiées."
+       ],
+       "a": 3,
+       "l": "C1"
+      },
+      {
+       "p": "Que signifie « pester contre » ?",
+       "o": [
+        "Ignorer",
+        "Se plaindre avec mauvaise humeur",
+        "Admirer",
+        "Remercier"
+       ],
+       "a": 1,
+       "l": "C1"
+      }
+     ]
+    }
+   ]
+  },
+  "listening": {
+   "minutes": 40,
+   "items": [
+    {
+     "script": [
+      "A: Pardon, madame, l'arrêt d'autobus pour l'hôpital, c'est où ?",
+      "B: Juste en face, de l'autre côté de la rue. Prenez le 45."
+     ],
+     "q": [
+      {
+       "p": "Où veut aller l'homme ?",
+       "o": [
+        "Au centre commercial",
+        "À l'hôpital",
+        "À l'école",
+        "À la gare"
+       ],
+       "a": 1,
+       "l": "A1"
+      },
+      {
+       "p": "Quel autobus doit-il prendre ?",
+       "o": [
+        "Le 45",
+        "Le 15",
+        "Le 54",
+        "Le 5"
+       ],
+       "a": 0,
+       "l": "A1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Mesdames et messieurs, le magasin fermera ses portes dans quinze minutes. Nous vous invitons à vous diriger vers les caisses. Merci de votre visite et à bientôt !"
+     ],
+     "q": [
+      {
+       "p": "Dans combien de temps le magasin ferme-t-il ?",
+       "o": [
+        "Une heure",
+        "Cinq minutes",
+        "Quinze minutes",
+        "Cinquante minutes"
+       ],
+       "a": 2,
+       "l": "A1"
+      },
+      {
+       "p": "Que doivent faire les clients ?",
+       "o": [
+        "Attendre à l'entrée",
+        "Sortir par l'arrière",
+        "Revenir demain",
+        "Aller aux caisses"
+       ],
+       "a": 3,
+       "l": "A1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Bonjour, j'ai rendez-vous avec le docteur Roy à 10 h 30.",
+      "B: Votre nom, s'il vous plaît ?",
+      "A: Gurpreet Singh.",
+      "B: Merci. Prenez place dans la salle d'attente, il a environ quinze minutes de retard."
+     ],
+     "q": [
+      {
+       "p": "Pourquoi l'homme est-il là ?",
+       "o": [
+        "Pour un rendez-vous chez le médecin",
+        "Pour un entretien d'embauche",
+        "Pour voir un ami",
+        "Pour acheter des médicaments"
+       ],
+       "a": 0,
+       "l": "A2"
+      },
+      {
+       "p": "Que lui dit la réceptionniste ?",
+       "o": [
+        "Il doit revenir demain.",
+        "Le médecin a un peu de retard.",
+        "Le rendez-vous est annulé.",
+        "Il est en retard."
+       ],
+       "a": 1,
+       "l": "A2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Salut Maya, c'est Thomas. Je t'appelle parce que le cours de yoga de jeudi est déplacé à vendredi, même heure. Si ça ne te convient pas, rappelle-moi, on peut aller à celui du samedi matin. Bye !"
+     ],
+     "q": [
+      {
+       "p": "Pourquoi Thomas appelle-t-il ?",
+       "o": [
+        "Pour demander de l'argent",
+        "Pour annuler le yoga",
+        "Pour inviter Maya à souper",
+        "Pour annoncer un changement de jour"
+       ],
+       "a": 3,
+       "l": "A2"
+      },
+      {
+       "p": "Quelle autre possibilité propose-t-il ?",
+       "o": [
+        "Le samedi matin",
+        "Le dimanche",
+        "Le vendredi matin",
+        "Le jeudi soir"
+       ],
+       "a": 0,
+       "l": "A2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Je voudrais envoyer ce colis à Vancouver.",
+      "B: En régulier, il arrivera dans six jours ouvrables. En express, c'est deux jours, mais ça coûte vingt dollars de plus.",
+      "A: Ce n'est pas pressé. Le régulier, ce sera parfait."
+     ],
+     "q": [
+      {
+       "p": "Où se passe cette conversation ?",
+       "o": [
+        "Au bureau de poste",
+        "À la banque",
+        "Dans un magasin de vêtements",
+        "À l'aéroport"
+       ],
+       "a": 0,
+       "l": "A2"
+      },
+      {
+       "p": "Quel service choisit le client ?",
+       "o": [
+        "Le régulier",
+        "Il ne choisit pas.",
+        "L'express",
+        "La livraison le jour même"
+       ],
+       "a": 0,
+       "l": "A2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Tu as l'air fatiguée, ça va ?",
+      "B: Pas vraiment. Les voisins du dessus ont un nouveau bébé qui pleure toute la nuit. Je dors à peine quatre heures.",
+      "A: Oh là là… Tu pourrais essayer des bouchons d'oreilles ?",
+      "B: J'en ai acheté hier. On verra bien ! De toute façon, je ne vais pas me plaindre : ce n'est pas leur faute."
+     ],
+     "q": [
+      {
+       "p": "Pourquoi la femme est-elle fatiguée ?",
+       "o": [
+        "Elle est malade.",
+        "Le bébé des voisins pleure la nuit.",
+        "Elle travaille de nuit.",
+        "Elle a un nouveau bébé."
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Qu'a-t-elle fait hier ?",
+       "o": [
+        "Elle s'est plainte aux voisins.",
+        "Elle a acheté des bouchons d'oreilles.",
+        "Elle a déménagé.",
+        "Elle a appelé le propriétaire."
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Quelle est son attitude envers les voisins ?",
+       "o": [
+        "Elle veut porter plainte.",
+        "Elle est fâchée.",
+        "Elle est compréhensive.",
+        "Elle les ignore."
+       ],
+       "a": 2,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Service à la clientèle, bonjour.",
+      "B: Bonjour, mon Internet ne fonctionne plus depuis ce matin. J'ai déjà redémarré le modem deux fois.",
+      "A: Je vois qu'il y a une panne dans votre secteur. Nos techniciens y travaillent et le service devrait être rétabli d'ici 16 h. Nous vous accorderons un crédit d'une journée sur votre prochaine facture."
+     ],
+     "q": [
+      {
+       "p": "Quel est le problème du client ?",
+       "o": [
+        "Sa facture est trop élevée.",
+        "Son téléphone est brisé.",
+        "Son Internet ne fonctionne pas.",
+        "Il a perdu son modem."
+       ],
+       "a": 2,
+       "l": "B1"
+      },
+      {
+       "p": "Quelle est la cause du problème ?",
+       "o": [
+        "Le câble a été coupé par le client.",
+        "Le client n'a pas payé.",
+        "Le modem est défectueux.",
+        "Il y a une panne dans son secteur."
+       ],
+       "a": 3,
+       "l": "B1"
+      },
+      {
+       "p": "Qu'est-ce que l'entreprise offre au client ?",
+       "o": [
+        "Un crédit d'une journée sur sa facture",
+        "Un mois gratuit",
+        "La visite d'un technicien",
+        "Un nouveau modem"
+       ],
+       "a": 0,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Alors, tu as choisi ton programme au cégep ?",
+      "B: J'hésite encore entre soins infirmiers et techniques policières. Mes parents préfèrent les soins infirmiers, parce qu'il y a beaucoup de postes.",
+      "A: Et toi, qu'est-ce que tu préfères ?",
+      "B: Honnêtement, j'aimerais mieux la police. Mais je vais faire un stage d'un jour dans chacun des deux programmes avant de décider."
+     ],
+     "q": [
+      {
+       "p": "Entre quels programmes la jeune fille hésite-t-elle ?",
+       "o": [
+        "Enseignement et soins infirmiers",
+        "Médecine et droit",
+        "Soins infirmiers et techniques policières",
+        "Informatique et police"
+       ],
+       "a": 2,
+       "l": "B1"
+      },
+      {
+       "p": "Pourquoi ses parents préfèrent-ils les soins infirmiers ?",
+       "o": [
+        "C'est plus court.",
+        "Il y a beaucoup d'emplois.",
+        "C'est plus près de la maison.",
+        "C'est mieux payé."
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Que va-t-elle faire avant de décider ?",
+       "o": [
+        "Faire un stage d'un jour dans chaque programme",
+        "Demander l'avis de ses amis",
+        "Attendre la fin de l'année",
+        "Parler à un conseiller"
+       ],
+       "a": 0,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Message de la Ville. En raison de la tempête de neige prévue cette nuit, le stationnement dans les rues sera interdit de 23 h à 7 h afin de permettre le déneigement. Les véhicules stationnés seront remorqués aux frais de leur propriétaire. Les stationnements des écoles du quartier seront accessibles gratuitement aux résidents."
+     ],
+     "q": [
+      {
+       "p": "Pourquoi le stationnement est-il interdit ?",
+       "o": [
+        "Pour des travaux de rue",
+        "Pour un défilé",
+        "Pour une fête de quartier",
+        "Pour permettre le déneigement"
+       ],
+       "a": 3,
+       "l": "B1"
+      },
+      {
+       "p": "Que risquent les propriétaires de voitures stationnées dans la rue ?",
+       "o": [
+        "Rien",
+        "Une simple amende",
+        "Le remorquage à leurs frais",
+        "Une suspension de permis"
+       ],
+       "a": 2,
+       "l": "B1"
+      },
+      {
+       "p": "Où les résidents peuvent-ils stationner ?",
+       "o": [
+        "Dans les parcs",
+        "Devant l'hôtel de ville",
+        "Au centre commercial",
+        "Dans les stationnements des écoles"
+       ],
+       "a": 3,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Je ne comprends pas pourquoi tu refuses cette promotion. C'est plus d'argent !",
+      "B: Oui, mais c'est aussi cinquante heures par semaine et beaucoup de déplacements. Avec deux jeunes enfants, ce n'est pas le bon moment.",
+      "A: Tu ne risques pas de le regretter ?",
+      "B: Peut-être. Mais j'ai demandé à mon patron si l'offre pourrait être reconsidérée dans deux ans, et il m'a dit oui."
+     ],
+     "q": [
+      {
+       "p": "Pourquoi la femme refuse-t-elle la promotion ?",
+       "o": [
+        "Elle n'aime pas son patron.",
+        "Elle veut changer d'entreprise.",
+        "Le poste demande trop d'heures et de déplacements pour sa situation familiale.",
+        "Le salaire est trop bas."
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Quelle est la réaction de son ami ?",
+       "o": [
+        "Il se demande si elle ne le regrettera pas.",
+        "Il l'approuve totalement.",
+        "Il veut le poste pour lui.",
+        "Il est fâché."
+       ],
+       "a": 0,
+       "l": "B2"
+      },
+      {
+       "p": "Qu'a obtenu la femme de son patron ?",
+       "o": [
+        "Un horaire réduit",
+        "La possibilité de reconsidérer l'offre dans deux ans",
+        "Une augmentation",
+        "Une semaine de congé"
+       ],
+       "a": 1,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Entrevue. Nous recevons Karine Lévesque, nutritionniste.",
+      "A: Madame Lévesque, l'épicerie coûte de plus en plus cher. Comment bien manger avec un petit budget ?",
+      "B: D'abord, planifier les repas de la semaine avant d'aller à l'épicerie. On achète seulement ce dont on a besoin, et on gaspille moins. Ensuite, miser sur les légumineuses : lentilles, pois chiches, haricots secs. Elles sont nourrissantes et beaucoup moins chères que la viande. Enfin, les fruits et légumes surgelés sont souvent aussi nutritifs que les frais, et ils se conservent plus longtemps."
+     ],
+     "q": [
+      {
+       "p": "Quel est le sujet de l'entrevue ?",
+       "o": [
+        "Les produits biologiques",
+        "Comment bien manger avec un petit budget",
+        "Les régimes pour maigrir",
+        "Les allergies alimentaires"
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "Pourquoi faut-il planifier les repas, selon elle ?",
+       "o": [
+        "Pour cuisiner en famille",
+        "Pour acheter seulement le nécessaire et moins gaspiller",
+        "Pour profiter des soldes",
+        "Pour manger plus vite"
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "Que dit-elle des légumineuses ?",
+       "o": [
+        "Elles sont nourrissantes et économiques.",
+        "Il faut les éviter.",
+        "Elles sont difficiles à cuisiner.",
+        "Elles sont plus chères que la viande."
+       ],
+       "a": 0,
+       "l": "B2"
+      },
+      {
+       "p": "Que dit-elle des fruits et légumes surgelés ?",
+       "o": [
+        "Ils sont plus chers.",
+        "Ils contiennent trop de sucre.",
+        "Ils sont souvent aussi nutritifs que les frais.",
+        "Ils sont moins nutritifs."
+       ],
+       "a": 2,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Reportage. Dans les Laurentides, de plus en plus de municipalités interdisent la location à court terme de type Airbnb dans les secteurs résidentiels. Les élus affirment vouloir protéger la tranquillité des quartiers et, surtout, remettre des logements sur le marché locatif pour les résidents permanents. Les propriétaires concernés dénoncent une atteinte à leur droit de disposer de leur bien. Certains affirment que ces revenus leur permettent de payer leur hypothèque et menacent de vendre."
+     ],
+     "q": [
+      {
+       "p": "Que font plusieurs municipalités ?",
+       "o": [
+        "Elles encouragent le tourisme.",
+        "Elles interdisent la location à court terme dans certains secteurs.",
+        "Elles construisent des hôtels.",
+        "Elles baissent les taxes."
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "Quel est le principal objectif des élus ?",
+       "o": [
+        "Réduire la circulation",
+        "Rendre des logements disponibles pour les résidents permanents",
+        "Augmenter les revenus de la ville",
+        "Attirer plus de touristes"
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "Que reprochent les propriétaires ?",
+       "o": [
+        "Les hôtels leur font concurrence.",
+        "Les taxes sont trop élevées.",
+        "Les touristes sont trop bruyants.",
+        "On porte atteinte à leur droit d'utiliser leur bien."
+       ],
+       "a": 3,
+       "l": "B2"
+      },
+      {
+       "p": "Que menacent de faire certains propriétaires ?",
+       "o": [
+        "De vendre leur propriété",
+        "De porter plainte",
+        "De quitter le Québec",
+        "D'augmenter les loyers"
+       ],
+       "a": 0,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Conférence. Quand on parle d'intégration des immigrants, on pense surtout à la langue et à l'emploi. C'est essentiel, évidemment. Mais nos recherches montrent qu'un troisième facteur est souvent sous-estimé : le sentiment d'appartenance. Une personne peut parler parfaitement français et avoir un bon emploi, et pourtant se sentir étrangère dans son quartier. À l'inverse, des gens qui maîtrisent encore mal la langue s'intègrent remarquablement bien parce qu'ils participent à la vie locale : un club de soccer, un jardin communautaire, une association de parents. Autrement dit, l'intégration ne se décrète pas ; elle se construit dans les relations quotidiennes."
+     ],
+     "q": [
+      {
+       "p": "Quel facteur d'intégration est souvent sous-estimé, selon la conférencière ?",
+       "o": [
+        "L'emploi",
+        "Le sentiment d'appartenance",
+        "Le logement",
+        "La langue"
+       ],
+       "a": 1,
+       "l": "C1"
+      },
+      {
+       "p": "Quel exemple donne-t-elle ?",
+       "o": [
+        "Des employeurs qui refusent d'embaucher",
+        "Des immigrants qui retournent dans leur pays",
+        "Des immigrants qui refusent d'apprendre le français",
+        "Des personnes qui parlent mal la langue mais s'intègrent grâce à la vie locale"
+       ],
+       "a": 3,
+       "l": "C1"
+      },
+      {
+       "p": "Que signifie « l'intégration ne se décrète pas » ?",
+       "o": [
+        "L'intégration est impossible.",
+        "Le gouvernement doit adopter une loi.",
+        "Il faut un diplôme pour s'intégrer.",
+        "On ne peut pas l'imposer par une décision officielle."
+       ],
+       "a": 3,
+       "l": "C1"
+      },
+      {
+       "p": "Où se construit l'intégration, selon elle ?",
+       "o": [
+        "Dans les cours de langue seulement",
+        "Dans les relations de tous les jours",
+        "Dans les bureaux du gouvernement",
+        "Au travail uniquement"
+       ],
+       "a": 1,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Débat radio.",
+      "A: Le gouvernement propose d'imposer une taxe sur les boissons sucrées. Pour vous, c'est une bonne mesure ?",
+      "B: Sur le principe, oui. L'expérience de plusieurs pays montre que la consommation diminue lorsque le prix augmente. Mais une taxe seule a ses limites : elle pèse davantage sur les ménages à faible revenu. Il faudrait que les sommes perçues servent à financer, par exemple, l'accès à l'eau potable dans les écoles ou des programmes d'alimentation saine. Sinon, on risque de pénaliser les plus pauvres sans améliorer réellement leur santé."
+     ],
+     "q": [
+      {
+       "p": "Quelle est la position de l'invité sur la taxe ?",
+       "o": [
+        "Il n'a pas d'opinion.",
+        "Il veut une taxe plus élevée.",
+        "Il l'approuve, mais avec des conditions.",
+        "Il s'y oppose totalement."
+       ],
+       "a": 2,
+       "l": "C1"
+      },
+      {
+       "p": "Quelle limite de la taxe mentionne-t-il ?",
+       "o": [
+        "Elle n'a jamais fonctionné ailleurs.",
+        "Elle ne rapporte pas assez d'argent.",
+        "Elle touche davantage les ménages à faible revenu.",
+        "Elle est trop difficile à appliquer."
+       ],
+       "a": 2,
+       "l": "C1"
+      },
+      {
+       "p": "Que propose-t-il de faire avec l'argent de la taxe ?",
+       "o": [
+        "Le rendre aux consommateurs",
+        "Baisser les impôts",
+        "Financer des mesures pour la santé, comme l'eau potable dans les écoles",
+        "Construire des hôpitaux"
+       ],
+       "a": 2,
+       "l": "C1"
+      }
+     ]
+    }
+   ]
+  }
+ }
+]

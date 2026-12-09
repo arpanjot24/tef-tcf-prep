@@ -1,0 +1,1080 @@
+[
+ {
+  "id": "mock4",
+  "title": "Mock exam 4 (full-length)",
+  "note": "Full TEF Canada format: 40 reading questions in 60 minutes, then 40 listening questions in 40 minutes. Themes: work, money, technology and transport.",
+  "reading": {
+   "minutes": 60,
+   "items": [
+    {
+     "text": "ATTENTION\nAscenseur en panne. Veuillez utiliser l'escalier.\nRéparation prévue : mercredi.",
+     "q": [
+      {
+       "p": "Quel est le problème ?",
+       "o": [
+        "L'escalier est fermé.",
+        "L'ascenseur ne fonctionne pas.",
+        "La porte est bloquée.",
+        "Il n'y a pas d'électricité."
+       ],
+       "a": 1,
+       "l": "A1"
+      },
+      {
+       "p": "Quand l'ascenseur sera-t-il réparé ?",
+       "o": [
+        "Aujourd'hui",
+        "Mercredi",
+        "Le texte ne le dit pas.",
+        "Lundi"
+       ],
+       "a": 1,
+       "l": "A1"
+      }
+     ]
+    },
+    {
+     "text": "RESTAURANT CHEZ ANITA\nMenu du midi : 14,95 $\nSoupe du jour + plat principal + café ou thé\nDu lundi au vendredi, de 11 h 30 à 14 h",
+     "q": [
+      {
+       "p": "Qu'est-ce qui est inclus dans le menu du midi ?",
+       "o": [
+        "Une soupe, un plat et une boisson chaude",
+        "Un dessert",
+        "Une bière",
+        "Une salade et un dessert"
+       ],
+       "a": 0,
+       "l": "A1"
+      },
+      {
+       "p": "Peut-on prendre ce menu le samedi ?",
+       "o": [
+        "Non",
+        "Oui",
+        "Seulement sur réservation",
+        "Seulement le soir"
+       ],
+       "a": 0,
+       "l": "A2"
+      }
+     ]
+    },
+    {
+     "text": "Bonjour à tous,\nPetit rappel : la fête de fin d'année de l'équipe aura lieu le vendredi 15 décembre à 17 h, dans la salle de conférence du 3e étage. Chacun est invité à apporter un plat à partager. Merci de répondre à ce courriel avant mardi pour que je puisse prévoir les boissons.\nNathalie",
+     "q": [
+      {
+       "p": "Où aura lieu la fête ?",
+       "o": [
+        "Au restaurant",
+        "Chez Nathalie",
+        "Dans une salle de l'entreprise",
+        "Dans un parc"
+       ],
+       "a": 2,
+       "l": "A2"
+      },
+      {
+       "p": "Que doivent apporter les employés ?",
+       "o": [
+        "Un cadeau",
+        "Des boissons",
+        "Un plat à partager",
+        "De l'argent"
+       ],
+       "a": 2,
+       "l": "A2"
+      },
+      {
+       "p": "Pourquoi faut-il répondre avant mardi ?",
+       "o": [
+        "Pour choisir la date",
+        "Pour que Nathalie puisse prévoir les boissons",
+        "Pour réserver le restaurant",
+        "Pour recevoir un cadeau"
+       ],
+       "a": 1,
+       "l": "A2"
+      }
+     ]
+    },
+    {
+     "text": "STM – AVIS AUX USAGERS\nDu 5 au 18 août, la station de métro Jean-Talon sera fermée pour des travaux de modernisation. Des autobus-navettes gratuits relieront les stations De Castelnau et Beaubien toutes les 5 minutes. Prévoyez 15 minutes de plus pour vos déplacements.",
+     "q": [
+      {
+       "p": "Pourquoi la station est-elle fermée ?",
+       "o": [
+        "Pour un festival",
+        "À cause d'une grève",
+        "À cause d'un accident",
+        "Pour des travaux"
+       ],
+       "a": 3,
+       "l": "A2"
+      },
+      {
+       "p": "Comment les usagers peuvent-ils se déplacer ?",
+       "o": [
+        "En train de banlieue",
+        "À vélo",
+        "En autobus-navette gratuit",
+        "En taxi gratuit"
+       ],
+       "a": 2,
+       "l": "A2"
+      },
+      {
+       "p": "Que conseille-t-on aux usagers ?",
+       "o": [
+        "De prendre leur voiture",
+        "De prévoir plus de temps pour leurs déplacements",
+        "D'éviter le centre-ville",
+        "D'acheter un billet spécial"
+       ],
+       "a": 1,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "text": "Bonjour Monsieur Dubois,\nJe vous remercie de m'avoir reçu en entrevue mardi dernier pour le poste de technicien comptable. J'ai beaucoup apprécié notre échange et la présentation de votre équipe. Ce poste correspond tout à fait à mon expérience et à mes objectifs professionnels. Je reste à votre disposition pour toute information complémentaire et je vous joins, comme convenu, mes lettres de référence.\nCordialement,\nRohit Mehra",
+     "q": [
+      {
+       "p": "Pourquoi Rohit écrit-il ce courriel ?",
+       "o": [
+        "Pour remercier après une entrevue",
+        "Pour démissionner",
+        "Pour demander une entrevue",
+        "Pour refuser une offre d'emploi"
+       ],
+       "a": 0,
+       "l": "B1"
+      },
+      {
+       "p": "Quel poste l'intéresse ?",
+       "o": [
+        "Réceptionniste",
+        "Gestionnaire d'équipe",
+        "Technicien comptable",
+        "Programmeur"
+       ],
+       "a": 2,
+       "l": "B1"
+      },
+      {
+       "p": "Que joint-il à son courriel ?",
+       "o": [
+        "Ses lettres de référence",
+        "Son CV",
+        "Son diplôme",
+        "Son contrat"
+       ],
+       "a": 0,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "text": "Les arnaques par texto en hausse\nLe Centre antifraude du Canada constate une forte augmentation des arnaques par message texte. Le scénario est souvent le même : un message prétend venir de Postes Canada, d'une banque ou de l'Agence du revenu, et invite à cliquer sur un lien pour régler un problème urgent : colis bloqué, compte suspendu, remboursement d'impôt. Le lien mène à un faux site qui demande des renseignements personnels ou bancaires. Les autorités rappellent qu'aucun organisme officiel ne demande ce type d'information par texto et conseillent de supprimer le message sans cliquer.",
+     "q": [
+      {
+       "p": "Que constate le Centre antifraude ?",
+       "o": [
+        "Une augmentation des arnaques par texto",
+        "Des problèmes à Postes Canada",
+        "Une hausse des vols de colis",
+        "Une baisse des fraudes"
+       ],
+       "a": 0,
+       "l": "B1"
+      },
+      {
+       "p": "Que demande le faux site ?",
+       "o": [
+        "Un numéro de colis",
+        "Une adresse de livraison seulement",
+        "Des renseignements personnels ou bancaires",
+        "Un mot de passe Wi-Fi"
+       ],
+       "a": 2,
+       "l": "B1"
+      },
+      {
+       "p": "Que faut-il faire si on reçoit un tel message ?",
+       "o": [
+        "Appeler le numéro indiqué",
+        "Supprimer le message sans cliquer",
+        "Cliquer pour vérifier",
+        "Répondre « STOP »"
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Pourquoi ces messages parlent-ils d'un problème « urgent » ?",
+       "o": [
+        "Pour respecter la loi",
+        "Parce que les colis sont en retard",
+        "Pour pousser les gens à agir sans réfléchir",
+        "Parce que c'est vrai"
+       ],
+       "a": 2,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "text": "Covoiturage : mode d'emploi\nL'application RouleEnsemble met en relation des conducteurs et des passagers qui font le même trajet. Le passager paie une contribution qui couvre une partie des frais d'essence ; le conducteur ne peut pas réaliser de profit. Chaque utilisateur doit vérifier son identité et peut être évalué après chaque trajet. En cas d'annulation moins de 24 heures avant le départ, des frais de 5 $ s'appliquent.",
+     "q": [
+      {
+       "p": "Quel est le principe de l'application ?",
+       "o": [
+        "Mettre en contact des personnes qui font le même trajet",
+        "Réserver un taxi",
+        "Louer une voiture",
+        "Acheter des billets d'autobus"
+       ],
+       "a": 0,
+       "l": "B1"
+      },
+      {
+       "p": "Que paie le passager ?",
+       "o": [
+        "Rien du tout",
+        "Une contribution aux frais d'essence",
+        "Un abonnement mensuel",
+        "Le prix d'un taxi"
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Que se passe-t-il si un passager annule 12 heures avant le départ ?",
+       "o": [
+        "Il est remboursé en double.",
+        "Il est exclu de l'application.",
+        "Rien",
+        "Il paie des frais de 5 $."
+       ],
+       "a": 3,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "text": "Votre déclaration de revenus : ce qu'il faut savoir\nMême si vous êtes arrivé au Canada en cours d'année, vous devez produire une déclaration de revenus. Au Québec, il faut en remplir deux : une pour le gouvernement fédéral et une pour la province. La date limite est le 30 avril. Produire sa déclaration est important même si vous avez peu ou pas de revenus, car c'est ce qui vous donne accès à plusieurs prestations, comme l'allocation canadienne pour enfants ou le crédit pour la TPS. Des cliniques d'impôts gratuites, animées par des bénévoles, aident les personnes à faible revenu à remplir leurs formulaires.",
+     "q": [
+      {
+       "p": "Combien de déclarations faut-il remplir au Québec ?",
+       "o": [
+        "Deux : une fédérale et une provinciale",
+        "Trois",
+        "Aucune la première année",
+        "Une seule"
+       ],
+       "a": 0,
+       "l": "B1"
+      },
+      {
+       "p": "Quelle est la date limite ?",
+       "o": [
+        "Le 31 décembre",
+        "Le 30 avril",
+        "Le 30 juin",
+        "Le 1er mars"
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Pourquoi faut-il produire une déclaration même sans revenus ?",
+       "o": [
+        "Pour éviter une amende",
+        "Pour avoir accès à certaines prestations",
+        "Pour obtenir la citoyenneté",
+        "Pour ouvrir un compte bancaire"
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "Qui peut utiliser les cliniques d'impôts gratuites ?",
+       "o": [
+        "Les comptables",
+        "Toutes les entreprises",
+        "Les personnes à faible revenu",
+        "Seulement les nouveaux arrivants"
+       ],
+       "a": 2,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "text": "Quatre jours par semaine : l'expérience d'une PME\nIl y a un an, une PME de Sherbrooke spécialisée en logiciels a fait le pari de la semaine de quatre jours, sans baisse de salaire. Bilan : la productivité est restée stable, l'absentéisme a diminué de 30 % et l'entreprise n'a perdu aucun employé, alors qu'elle en perdait auparavant plusieurs chaque année. La direction reconnaît toutefois que le modèle exige une organisation rigoureuse : réunions écourtées, priorités clairement définies et outils de gestion partagés. Elle admet aussi qu'il serait difficile à appliquer dans les secteurs où une présence continue est nécessaire, comme le commerce de détail ou les soins de santé.",
+     "q": [
+      {
+       "p": "Qu'a changé la PME il y a un an ?",
+       "o": [
+        "Elle est passée à la semaine de quatre jours sans baisse de salaire.",
+        "Elle a réduit les salaires.",
+        "Elle a déménagé à Sherbrooke.",
+        "Elle a embauché plus d'employés."
+       ],
+       "a": 0,
+       "l": "B2"
+      },
+      {
+       "p": "Quel résultat est mentionné ?",
+       "o": [
+        "Plus d'heures supplémentaires",
+        "Une baisse des ventes",
+        "Une hausse importante de la productivité",
+        "Moins d'absentéisme et aucun départ d'employé"
+       ],
+       "a": 3,
+       "l": "B2"
+      },
+      {
+       "p": "Qu'est-ce que ce modèle exige, selon la direction ?",
+       "o": [
+        "Des employés plus jeunes",
+        "Une organisation très rigoureuse",
+        "Des journées de 12 heures",
+        "Un bureau plus grand"
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "Pourquoi le modèle serait-il difficile dans certains secteurs ?",
+       "o": [
+        "Les logiciels y sont mal adaptés.",
+        "Ces secteurs exigent une présence continue.",
+        "Les employés refusent le changement.",
+        "Les salaires y sont trop bas."
+       ],
+       "a": 1,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "text": "Opinion – Le paiement sans contact nous fait-il dépenser plus ?\nDepuis que je paie tout avec mon téléphone, j'ai le sentiment que l'argent a cessé d'exister. Je ne le vois plus, je ne le compte plus, je ne le sens plus partir. Plusieurs études confirment cette impression : lorsque le paiement devient indolore, nous avons tendance à dépenser davantage. Remettre un billet de vingt dollars provoque une petite résistance ; effleurer un terminal, aucune. Je ne plaide pas pour un retour à l'argent comptant, mais pour une prise de conscience. Depuis trois mois, je consulte mon relevé chaque dimanche. Ce simple geste a suffi à réduire mes dépenses impulsives.",
+     "q": [
+      {
+       "p": "Quel effet du paiement sans contact l'auteur décrit-il ?",
+       "o": [
+        "Il fait perdre la conscience de l'argent dépensé.",
+        "Il coûte plus cher en frais.",
+        "Il rend les achats plus sûrs.",
+        "Il est plus lent."
+       ],
+       "a": 0,
+       "l": "B2"
+      },
+      {
+       "p": "Que confirment les études citées ?",
+       "o": [
+        "Les gens préfèrent l'argent comptant.",
+        "Un paiement « indolore » pousse à dépenser plus.",
+        "Le paiement mobile est dangereux.",
+        "Les jeunes dépensent moins."
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "Que propose l'auteur ?",
+       "o": [
+        "D'utiliser une seule carte",
+        "D'interdire le paiement mobile",
+        "De revenir à l'argent comptant",
+        "De prendre conscience de ses dépenses"
+       ],
+       "a": 3,
+       "l": "B2"
+      },
+      {
+       "p": "Que veut dire « indolore » dans ce contexte ?",
+       "o": [
+        "Qui est gratuit",
+        "Qui ne provoque aucune sensation désagréable",
+        "Qui est sécuritaire",
+        "Qui est rapide"
+       ],
+       "a": 1,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "text": "L'intelligence artificielle au bureau : alliée ou menace ?\nRédiger un courriel, résumer un rapport, traduire un document : les outils d'intelligence artificielle accomplissent désormais en quelques secondes des tâches qui prenaient autrefois des heures. Pour certains, ils annoncent la disparition de nombreux emplois de bureau. D'autres y voient au contraire une occasion de libérer les travailleurs des tâches répétitives pour qu'ils se consacrent à ce qui exige du jugement et des relations humaines.\nLa réalité se situera probablement entre ces deux extrêmes. L'histoire montre que les innovations technologiques détruisent certains emplois tout en en créant d'autres, souvent difficiles à imaginer à l'avance. La véritable question est celle de la transition : qui formera les travailleurs dont les tâches changent, et qui en assumera le coût ?",
+     "q": [
+      {
+       "p": "Quelles tâches l'IA peut-elle faire selon le texte ?",
+       "o": [
+        "Recruter des employés",
+        "Prendre des décisions de gestion",
+        "Négocier des contrats",
+        "Rédiger, résumer et traduire des documents"
+       ],
+       "a": 3,
+       "l": "B2"
+      },
+      {
+       "p": "Quelle est la vision optimiste présentée ?",
+       "o": [
+        "L'IA réduira les salaires.",
+        "L'IA sera interdite.",
+        "L'IA libérera les travailleurs des tâches répétitives.",
+        "L'IA remplacera tous les emplois."
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Que montre l'histoire, selon l'auteur ?",
+       "o": [
+        "Les technologies n'ont aucun effet sur l'emploi.",
+        "Les innovations détruisent certains emplois et en créent d'autres.",
+        "Les technologies détruisent seulement des emplois.",
+        "Il faut refuser l'innovation."
+       ],
+       "a": 1,
+       "l": "C1"
+      },
+      {
+       "p": "Quelle est « la véritable question » selon l'auteur ?",
+       "o": [
+        "Quel pays domine l'IA",
+        "Faut-il interdire l'IA ?",
+        "Combien d'emplois seront perdus",
+        "Comment organiser et financer la transition des travailleurs"
+       ],
+       "a": 3,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "text": "Chronique – La politesse est-elle soluble dans le courriel ?\nIl fut un temps où l'on commençait une lettre par « Madame, Monsieur » et la terminait par une formule de trois lignes. Le courriel a simplifié tout cela, puis le message instantané a achevé le travail : « Ok », « Reçu », parfois rien du tout. Faut-il y voir un déclin de la politesse ? Pas nécessairement. Chaque époque invente ses propres codes, et la brièveté peut être une forme de respect pour le temps de l'autre. Le danger réside ailleurs : dans l'absence de réponse, devenue banale. Ne pas répondre, c'est laisser l'autre dans l'incertitude. Et cela, aucun gain d'efficacité ne le justifie.",
+     "q": [
+      {
+       "p": "Comment la communication écrite a-t-elle évolué selon l'auteur ?",
+       "o": [
+        "Elle est revenue aux lettres.",
+        "Elle est devenue de plus en plus brève.",
+        "Elle est devenue plus formelle.",
+        "Elle a disparu."
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "L'auteur pense-t-il que la brièveté est impolie ?",
+       "o": [
+        "Oui, toujours.",
+        "Il ne donne pas son avis.",
+        "Oui, sauf au travail.",
+        "Non, elle peut même être une forme de respect."
+       ],
+       "a": 3,
+       "l": "C1"
+      },
+      {
+       "p": "Quel comportement critique-t-il vraiment ?",
+       "o": [
+        "Le tutoiement",
+        "L'utilisation des émojis",
+        "Le fait de ne pas répondre du tout",
+        "Les formules trop longues"
+       ],
+       "a": 2,
+       "l": "C1"
+      },
+      {
+       "p": "Le titre « La politesse est-elle soluble dans le courriel ? » signifie…",
+       "o": [
+        "La politesse disparaît-elle avec le courriel ?",
+        "Peut-on résoudre les conflits par courriel ?",
+        "Faut-il interdire le courriel ?",
+        "Le courriel est-il plus poli que la lettre ?"
+       ],
+       "a": 0,
+       "l": "C1"
+      }
+     ]
+    }
+   ]
+  },
+  "listening": {
+   "minutes": 40,
+   "items": [
+    {
+     "script": [
+      "A: Un billet pour Ottawa, s'il vous plaît.",
+      "B: Aller simple ou aller-retour ?",
+      "A: Aller-retour.",
+      "B: Ça fait quatre-vingt-dix dollars."
+     ],
+     "q": [
+      {
+       "p": "Où va la personne ?",
+       "o": [
+        "À Québec",
+        "À Toronto",
+        "À Ottawa",
+        "À Montréal"
+       ],
+       "a": 2,
+       "l": "A1"
+      },
+      {
+       "p": "Quel billet achète-t-elle ?",
+       "o": [
+        "Un abonnement",
+        "Deux allers simples",
+        "Un aller-retour",
+        "Un aller simple"
+       ],
+       "a": 2,
+       "l": "A1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Tu as vu mes clés ? Je ne les trouve pas.",
+      "B: Elles sont sur la table de la cuisine, à côté de ton sac."
+     ],
+     "q": [
+      {
+       "p": "Que cherche l'homme ?",
+       "o": [
+        "Son portefeuille",
+        "Son sac",
+        "Ses clés",
+        "Son téléphone"
+       ],
+       "a": 2,
+       "l": "A1"
+      },
+      {
+       "p": "Où sont les clés ?",
+       "o": [
+        "Dans la voiture",
+        "Dans le sac",
+        "Sur la table de la cuisine",
+        "Dans la chambre"
+       ],
+       "a": 2,
+       "l": "A1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Bonjour, je voudrais ouvrir un compte bancaire. Je viens d'arriver au Canada.",
+      "B: Bienvenue ! Vous avez votre passeport et votre permis de travail ?",
+      "A: Oui, les voici.",
+      "B: Parfait. Avec notre forfait nouveaux arrivants, vous n'aurez aucuns frais mensuels pendant un an."
+     ],
+     "q": [
+      {
+       "p": "Que veut faire le client ?",
+       "o": [
+        "Demander un prêt",
+        "Changer de l'argent",
+        "Payer une facture",
+        "Ouvrir un compte"
+       ],
+       "a": 3,
+       "l": "A2"
+      },
+      {
+       "p": "Quel avantage lui propose-t-on ?",
+       "o": [
+        "Une carte de crédit gratuite",
+        "Pas de frais mensuels pendant un an",
+        "Un taux d'intérêt élevé",
+        "Un cadeau de bienvenue"
+       ],
+       "a": 1,
+       "l": "A2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Bonjour, ici Linda des ressources humaines de l'entreprise Novatek. Nous avons bien reçu votre candidature et nous aimerions vous rencontrer pour une entrevue mardi prochain à 14 h. Merci de me rappeler au 450 555-0123 pour confirmer votre présence."
+     ],
+     "q": [
+      {
+       "p": "Pourquoi Linda appelle-t-elle ?",
+       "o": [
+        "Pour offrir un emploi directement",
+        "Pour refuser une candidature",
+        "Pour demander un CV",
+        "Pour proposer une entrevue"
+       ],
+       "a": 3,
+       "l": "A2"
+      },
+      {
+       "p": "Que doit faire la personne ?",
+       "o": [
+        "Rien",
+        "Rappeler pour confirmer",
+        "Se présenter lundi",
+        "Envoyer un courriel"
+       ],
+       "a": 1,
+       "l": "A2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Je peux payer par carte ?",
+      "B: Oui, mais le terminal ne fonctionne pas pour les cartes de crédit aujourd'hui. Seulement débit ou comptant.",
+      "A: Pas de problème, j'ai ma carte de débit."
+     ],
+     "q": [
+      {
+       "p": "Quel est le problème ?",
+       "o": [
+        "Le terminal n'accepte pas les cartes de crédit aujourd'hui.",
+        "Le magasin est fermé.",
+        "Le client n'a pas d'argent.",
+        "Le prix est erroné."
+       ],
+       "a": 0,
+       "l": "A2"
+      },
+      {
+       "p": "Comment le client va-t-il payer ?",
+       "o": [
+        "Par chèque",
+        "Par carte de crédit",
+        "Par carte de débit",
+        "En argent comptant"
+       ],
+       "a": 2,
+       "l": "A2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Allô, c'est le garage Lemieux ?",
+      "B: Oui, bonjour.",
+      "A: Je vous appelle pour faire installer mes pneus d'hiver. Est-ce que vous avez de la place cette semaine ?",
+      "B: Malheureusement, c'est complet jusqu'au 20. C'est la grosse saison ! Je peux vous proposer le mardi 21 à 8 h.",
+      "A: D'accord. Et ça prend combien de temps ?",
+      "B: Environ quarante-cinq minutes. Vous pouvez attendre sur place, on a du café."
+     ],
+     "q": [
+      {
+       "p": "Pourquoi le client appelle-t-il ?",
+       "o": [
+        "Pour faire installer ses pneus d'hiver",
+        "Pour acheter une voiture",
+        "Pour un changement d'huile",
+        "Pour une réparation de moteur"
+       ],
+       "a": 0,
+       "l": "B1"
+      },
+      {
+       "p": "Pourquoi ne peut-il pas venir cette semaine ?",
+       "o": [
+        "Le client travaille.",
+        "Le garage est complet.",
+        "Les pneus ne sont pas arrivés.",
+        "Le garage est fermé."
+       ],
+       "a": 1,
+       "l": "B1"
+      },
+      {
+       "p": "Combien de temps dure le service ?",
+       "o": [
+        "Quinze minutes",
+        "Environ quarante-cinq minutes",
+        "Toute la journée",
+        "Deux heures"
+       ],
+       "a": 1,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Alors, ton premier hiver au Québec, ça se passe comment ?",
+      "B: Franchement, mieux que je pensais ! Le froid, ce n'est pas si terrible quand on est bien habillé. Ce qui est difficile, c'est le manque de lumière. Il fait noir à 16 h 30 !",
+      "A: Oui, beaucoup de gens trouvent ça dur. Tu devrais aller dehors le midi, même vingt minutes.",
+      "B: Bonne idée. Je vais aller marcher pendant ma pause."
+     ],
+     "q": [
+      {
+       "p": "Comment l'homme vit-il son premier hiver ?",
+       "o": [
+        "Mieux que prévu",
+        "Il est souvent malade.",
+        "Il n'aime pas du tout le froid.",
+        "Très mal"
+       ],
+       "a": 0,
+       "l": "B1"
+      },
+      {
+       "p": "Qu'est-ce qui est le plus difficile pour lui ?",
+       "o": [
+        "Le prix du chauffage",
+        "La neige",
+        "Le manque de lumière",
+        "Le froid"
+       ],
+       "a": 2,
+       "l": "B1"
+      },
+      {
+       "p": "Que va-t-il faire ?",
+       "o": [
+        "Partir en voyage",
+        "Acheter une lampe",
+        "Travailler moins",
+        "Marcher dehors pendant sa pause du midi"
+       ],
+       "a": 3,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Annonce à l'aéroport. Les passagers du vol AC 856 à destination de Londres sont priés de se présenter à la porte 52. Veuillez noter que la porte d'embarquement a changé : il ne s'agit plus de la porte 48. L'embarquement commencera dans dix minutes, en commençant par les familles avec de jeunes enfants."
+     ],
+     "q": [
+      {
+       "p": "Où va le vol AC 856 ?",
+       "o": [
+        "À Paris",
+        "À Delhi",
+        "À Londres",
+        "À Vancouver"
+       ],
+       "a": 2,
+       "l": "B1"
+      },
+      {
+       "p": "Quel changement est annoncé ?",
+       "o": [
+        "L'heure de départ a changé.",
+        "Le vol est annulé.",
+        "Le vol est retardé.",
+        "La porte d'embarquement a changé."
+       ],
+       "a": 3,
+       "l": "B1"
+      },
+      {
+       "p": "Qui va embarquer en premier ?",
+       "o": [
+        "Les passagers en classe affaires",
+        "Les familles avec de jeunes enfants",
+        "Les passagers sans bagages",
+        "Les personnes âgées"
+       ],
+       "a": 1,
+       "l": "B1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Je pense acheter une voiture électrique, mais j'hésite.",
+      "B: Pourquoi ? C'est économique : pas d'essence, peu d'entretien.",
+      "A: Oui, mais le prix d'achat est encore élevé. Et j'habite en appartement, je ne sais pas où la recharger.",
+      "B: Il y a des subventions du gouvernement, tu sais. Et pour la recharge, demande à ton propriétaire s'il peut installer une borne au stationnement."
+     ],
+     "q": [
+      {
+       "p": "Quels avantages de la voiture électrique la femme mentionne-t-elle ?",
+       "o": [
+        "Pas d'essence et peu d'entretien",
+        "Elle est plus grande.",
+        "Elle est rapide et belle.",
+        "Elle est moins chère à l'achat."
+       ],
+       "a": 0,
+       "l": "B1"
+      },
+      {
+       "p": "Quelles sont les deux hésitations de l'homme ?",
+       "o": [
+        "L'autonomie et la vitesse",
+        "La sécurité et l'assurance",
+        "La couleur et la taille",
+        "Le prix d'achat et la recharge en appartement"
+       ],
+       "a": 3,
+       "l": "B1"
+      },
+      {
+       "p": "Que lui conseille la femme pour la recharge ?",
+       "o": [
+        "De déménager",
+        "De demander à son propriétaire d'installer une borne",
+        "De recharger au travail",
+        "D'acheter une voiture hybride"
+       ],
+       "a": 1,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "A: Je dois préparer mon budget, et honnêtement, je ne sais pas par où commencer.",
+      "B: La méthode la plus simple, c'est de noter toutes tes dépenses pendant un mois. Tout, même le café du matin. Tu vas être surprise.",
+      "A: Et ensuite ?",
+      "B: Ensuite, tu sépares les dépenses fixes, comme le loyer et le cellulaire, des dépenses variables. C'est sur les variables que tu peux agir. Et dès que tu reçois ta paie, mets un petit montant de côté. Même vingt dollars, c'est une habitude qui compte."
+     ],
+     "q": [
+      {
+       "p": "Quelle est la première étape conseillée ?",
+       "o": [
+        "Ouvrir un compte d'épargne",
+        "Noter toutes ses dépenses pendant un mois",
+        "Réduire son loyer",
+        "Annuler son cellulaire"
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "Sur quelles dépenses peut-on agir plus facilement ?",
+       "o": [
+        "Les dépenses variables",
+        "Le loyer",
+        "Les impôts",
+        "Les dépenses fixes"
+       ],
+       "a": 0,
+       "l": "B2"
+      },
+      {
+       "p": "Que recommande-t-il de faire à chaque paie ?",
+       "o": [
+        "Acheter des actions",
+        "Payer ses dettes en premier",
+        "Sortir au restaurant",
+        "Mettre de côté un petit montant"
+       ],
+       "a": 3,
+       "l": "B2"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Entrevue. Nous parlons aujourd'hui avec Marc-André Pelletier, économiste.",
+      "A: Monsieur Pelletier, l'inflation a ralenti, mais les gens ont toujours l'impression que tout coûte cher. Pourquoi ?",
+      "B: Parce qu'un ralentissement de l'inflation ne signifie pas que les prix baissent. Cela veut dire qu'ils augmentent moins vite. Les prix de l'épicerie, par exemple, restent bien plus élevés qu'il y a trois ans. Et les salaires, eux, n'ont pas toujours suivi. C'est cet écart entre les prix et les revenus que les ménages ressentent au quotidien."
+     ],
+     "q": [
+      {
+       "p": "Que signifie un ralentissement de l'inflation, selon l'économiste ?",
+       "o": [
+        "Les prix baissent.",
+        "Les prix augmentent moins vite.",
+        "Les salaires augmentent.",
+        "Les taux d'intérêt baissent."
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "Que dit-il des prix de l'épicerie ?",
+       "o": [
+        "Ils restent beaucoup plus élevés qu'il y a trois ans.",
+        "Ils sont stables depuis dix ans.",
+        "Ils ont baissé.",
+        "Ils augmentent plus vite que jamais."
+       ],
+       "a": 0,
+       "l": "B2"
+      },
+      {
+       "p": "Qu'est-ce que les ménages ressentent, selon lui ?",
+       "o": [
+        "Une hausse de leurs revenus",
+        "Une stabilité économique",
+        "L'écart entre les prix et les revenus",
+        "Une baisse des loyers"
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Pourquoi les gens ont-ils toujours « l'impression que tout coûte cher » ?",
+       "o": [
+        "Parce que les prix restent élevés et que les salaires n'ont pas suivi",
+        "Parce qu'ils exagèrent",
+        "Parce que l'inflation augmente encore fortement",
+        "Parce que les médias mentent"
+       ],
+       "a": 0,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Reportage. À Montréal, un nombre croissant de travailleurs de livraison utilisent des vélos électriques. Ces travailleurs autonomes, payés à la course, dénoncent des conditions précaires : aucune assurance en cas d'accident, des revenus imprévisibles et une pression constante pour livrer plus vite. Les plateformes affirment offrir une flexibilité appréciée par beaucoup. Un projet de loi propose de leur garantir un revenu minimum par heure travaillée et une protection en cas d'accident."
+     ],
+     "q": [
+      {
+       "p": "De qui parle ce reportage ?",
+       "o": [
+        "Des chauffeurs d'autobus",
+        "Des cyclistes amateurs",
+        "Des livreurs à vélo électrique",
+        "Des employés de restaurant"
+       ],
+       "a": 2,
+       "l": "B2"
+      },
+      {
+       "p": "Que dénoncent ces travailleurs ?",
+       "o": [
+        "Le prix des vélos",
+        "Des conditions de travail précaires",
+        "La météo",
+        "Le manque de pistes cyclables"
+       ],
+       "a": 1,
+       "l": "B2"
+      },
+      {
+       "p": "Quel argument présentent les plateformes ?",
+       "o": [
+        "Le travail offre de la flexibilité.",
+        "Les salaires sont élevés.",
+        "Les livreurs sont assurés.",
+        "Les livraisons sont lentes."
+       ],
+       "a": 0,
+       "l": "B2"
+      },
+      {
+       "p": "Que propose le projet de loi ?",
+       "o": [
+        "De transformer les livreurs en fonctionnaires",
+        "De réduire les livraisons",
+        "Un revenu minimum par heure et une protection en cas d'accident",
+        "D'interdire la livraison à vélo"
+       ],
+       "a": 2,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Conférence. On entend souvent dire que les jeunes ne sont plus loyaux envers leur employeur, qu'ils changent d'emploi au moindre désaccord. Les données nuancent ce portrait. Oui, la durée moyenne en poste a diminué. Mais ce comportement s'explique en grande partie par le fonctionnement actuel du marché du travail : dans bien des entreprises, la meilleure façon d'obtenir une augmentation significative consiste à changer d'employeur. Autrement dit, ce que l'on interprète comme un trait générationnel serait plutôt une réponse rationnelle aux règles du jeu. Les employeurs qui veulent retenir leurs talents devraient peut-être revoir leurs pratiques avant de blâmer une génération."
+     ],
+     "q": [
+      {
+       "p": "Quelle idée reçue la conférencière remet-elle en question ?",
+       "o": [
+        "Les entreprises paient trop.",
+        "Les jeunes ne sont plus loyaux envers leur employeur.",
+        "Les jeunes refusent le télétravail.",
+        "Les jeunes travaillent trop."
+       ],
+       "a": 1,
+       "l": "C1"
+      },
+      {
+       "p": "Comment explique-t-elle les changements d'emploi fréquents ?",
+       "o": [
+        "Par la paresse des jeunes",
+        "Par la mode",
+        "Par le manque de formation",
+        "Par le fait que changer d'employeur est souvent le meilleur moyen d'être mieux payé"
+       ],
+       "a": 3,
+       "l": "C1"
+      },
+      {
+       "p": "Que suggère-t-elle aux employeurs ?",
+       "o": [
+        "D'interdire les démissions",
+        "De revoir leurs pratiques pour retenir les employés",
+        "De réduire les salaires",
+        "De recruter des employés plus âgés"
+       ],
+       "a": 1,
+       "l": "C1"
+      },
+      {
+       "p": "Que veut dire « une réponse rationnelle aux règles du jeu » ?",
+       "o": [
+        "Une réaction logique à la façon dont fonctionne le marché",
+        "Une règle imposée par la loi",
+        "Une stratégie de jeu vidéo",
+        "Un comportement impulsif"
+       ],
+       "a": 0,
+       "l": "C1"
+      }
+     ]
+    },
+    {
+     "script": [
+      "Éditorial radio. Chaque année, les villes dépensent des millions pour élargir des autoroutes dans l'espoir de réduire les embouteillages. Et chaque année, les bouchons reviennent. Les spécialistes connaissent bien ce phénomène : la « demande induite ». Quand on augmente la capacité d'une route, on rend la voiture plus attrayante, et de nouveaux automobilistes s'y engagent, jusqu'à ce que la congestion revienne. Ce n'est pas un argument contre toute construction routière, mais un appel à la cohérence : si l'objectif est de réduire la congestion, il faut offrir de véritables solutions de rechange à la voiture."
+     ],
+     "q": [
+      {
+       "p": "Qu'est-ce que la « demande induite » ?",
+       "o": [
+        "Une baisse du nombre de voitures",
+        "Une hausse du prix de l'essence",
+        "L'augmentation de la circulation causée par l'élargissement des routes",
+        "La demande de nouvelles autoroutes par les citoyens"
+       ],
+       "a": 2,
+       "l": "C1"
+      },
+      {
+       "p": "L'éditorialiste s'oppose-t-il à toute construction routière ?",
+       "o": [
+        "Oui, sauf en banlieue",
+        "Il ne le précise pas.",
+        "Oui, totalement",
+        "Non, il appelle à la cohérence"
+       ],
+       "a": 3,
+       "l": "C1"
+      },
+      {
+       "p": "Que propose-t-il pour réduire la congestion ?",
+       "o": [
+        "Offrir de vraies solutions de rechange à la voiture",
+        "Interdire les camions",
+        "Élargir encore les autoroutes",
+        "Augmenter les amendes"
+       ],
+       "a": 0,
+       "l": "C1"
+      }
+     ]
+    }
+   ]
+  }
+ }
+]
