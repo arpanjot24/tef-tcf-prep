@@ -1,47 +1,353 @@
 [
-{"id":"r1","title":"Signs & notices","level":"A1","src":"Exam-style (written for this app)","text":"1) PHARMACIE — Ouvert du lundi au samedi de 9 h à 21 h. Fermé le dimanche.\n\n2) INTERDIT DE STATIONNER — Déneigement cette nuit de 23 h à 7 h. Remorquage aux frais du propriétaire.\n\n3) Bibliothèque municipale : retour des livres dans la boîte à l'extérieur après la fermeture.\n\n4) À LOUER — 3 ½, chauffé, éclairé, près du métro. 1 150 $/mois. Libre le 1er juillet. Pas d'animaux.","q":[
-{"p":"Quand la pharmacie est-elle fermée ?","o":["Le samedi","Le dimanche","Le soir après 19 h"],"a":1},
-{"p":"Pourquoi est-il interdit de stationner cette nuit ?","o":["À cause d'un festival","À cause du déneigement","À cause de travaux sur le métro"],"a":1},
-{"p":"Si vous stationnez quand même, …","o":["votre voiture sera remorquée et vous paierez","on vous donnera un avertissement seulement","la ville paiera le remorquage"],"a":0},
-{"p":"La bibliothèque est fermée. Que faites-vous avec vos livres ?","o":["Vous les gardez","Vous les mettez dans la boîte dehors","Vous les laissez devant la porte"],"a":1},
-{"p":"Dans l'annonce 4, que comprend le loyer ?","o":["Le chauffage et l'électricité","Le stationnement","Les meubles"],"a":0},
-{"p":"Vous avez un chat. Pouvez-vous louer cet appartement ?","o":["Oui","Non","Seulement en juillet"],"a":1}
-]},
-{"id":"r2","title":"A message from a colleague","level":"A2","src":"Exam-style","text":"Salut Priya,\n\nJe ne pourrai pas venir au travail demain matin parce que mon fils est malade. Je dois l'emmener chez le médecin à 9 h 30. Je serai au bureau vers 13 h. Est-ce que tu peux me remplacer à la réunion de 10 h avec le client ? Le dossier est sur mon bureau, dans la chemise bleue. Le client veut surtout parler des prix et des délais de livraison.\n\nMerci mille fois ! Je t'invite à dîner la semaine prochaine pour te remercier.\n\nMarc","q":[
-{"p":"Pourquoi Marc sera-t-il absent ?","o":["Il est malade","Son fils est malade","Il a un rendez-vous chez le dentiste"],"a":1},
-{"p":"À quelle heure Marc arrivera-t-il au bureau ?","o":["9 h 30","10 h","13 h"],"a":2},
-{"p":"Que demande Marc à Priya ?","o":["D'emmener son fils chez le médecin","De participer à la réunion à sa place","D'appeler le client pour annuler"],"a":1},
-{"p":"Où se trouve le dossier ?","o":["Dans la chemise bleue sur le bureau de Marc","Dans l'ordinateur de Priya","Chez le client"],"a":0},
-{"p":"De quoi le client veut-il parler ?","o":["Du personnel","Des prix et des délais de livraison","D'un nouveau contrat de travail"],"a":1}
-]},
-{"id":"r3","title":"A course ad (TEF-style)","level":"A2","src":"Exam-style","text":"CENTRE COMMUNAUTAIRE DU PLATEAU\nCours de français pour nouveaux arrivants\n\nVous venez d'arriver au Québec ? Améliorez votre français tout en rencontrant d'autres immigrants !\n• Niveaux : débutant, intermédiaire, avancé\n• Horaires : mardi et jeudi de 18 h 30 à 21 h, ou samedi de 9 h à 12 h\n• Durée : 11 semaines, début le 13 janvier\n• Prix : gratuit pour les résidents permanents ; 120 $ pour les autres participants\n• Test de classement obligatoire avant l'inscription\n• Halte-garderie gratuite le samedi matin\nInscription en ligne ou sur place, du lundi au vendredi de 10 h à 16 h.","q":[
-{"p":"À qui s'adresse ce cours ?","o":["Aux touristes","Aux personnes récemment arrivées","Aux enfants"],"a":1},
-{"p":"Combien coûte le cours pour un résident permanent ?","o":["Rien","120 $","Le prix dépend du niveau"],"a":0},
-{"p":"Que faut-il faire avant de s'inscrire ?","o":["Payer 120 $","Passer un test de niveau","Apporter un passeport"],"a":1},
-{"p":"Vous avez un enfant de 3 ans. Quel horaire est le plus pratique ?","o":["Mardi soir","Jeudi soir","Samedi matin"],"a":2},
-{"p":"Combien de temps dure la session ?","o":["11 semaines","3 mois et demi","13 semaines"],"a":0}
-]},
-{"id":"r4","title":"Email to a landlord","level":"B1","src":"Exam-style","text":"Objet : Problème de chauffage – appartement 204\n\nMadame Tremblay,\n\nJe vous écris au sujet du chauffage de mon appartement. Depuis lundi dernier, les radiateurs de la chambre et du salon ne fonctionnent plus, alors que la température extérieure descend à moins quinze degrés la nuit. J'ai déjà laissé deux messages sur votre répondeur, mais je n'ai reçu aucune réponse.\n\nComme vous le savez, selon mon bail, le chauffage est inclus dans le loyer et doit être assuré par la propriétaire. Je vous demande donc d'envoyer un technicien dans les plus brefs délais. Je suis disponible tous les jours après 17 h, ainsi que toute la journée de samedi.\n\nSi la situation n'est pas réglée d'ici vendredi, je me verrai dans l'obligation de contacter le Tribunal administratif du logement.\n\nDans l'attente d'une réponse rapide, je vous prie d'agréer, Madame, mes salutations distinguées.\n\nHarpreet Singh, locataire","q":[
-{"p":"Quel est le but de ce courriel ?","o":["Annuler le bail","Demander une réparation","Payer le loyer en retard"],"a":1},
-{"p":"Depuis quand y a-t-il un problème ?","o":["Depuis lundi dernier","Depuis vendredi","Depuis un mois"],"a":0},
-{"p":"Comment Harpreet a-t-il d'abord essayé de contacter la propriétaire ?","o":["Par courriel","En laissant des messages téléphoniques","En allant la voir"],"a":1},
-{"p":"Selon le bail, qui doit payer le chauffage ?","o":["Le locataire","La propriétaire","La ville"],"a":1},
-{"p":"Que fera Harpreet si rien ne change avant vendredi ?","o":["Il déménagera","Il contactera un organisme officiel","Il arrêtera de payer le loyer"],"a":1},
-{"p":"Le ton de ce message est…","o":["amical et familier","poli mais ferme","agressif et impoli"],"a":1}
-]},
-{"id":"r5","title":"News: the four-day week","level":"B1","src":"Exam-style","text":"Une entreprise de Sherbrooke teste la semaine de quatre jours\n\nDepuis septembre, les 85 employés de Logitech-Est, une PME spécialisée en logiciels, ne travaillent plus le vendredi. Leur salaire, lui, n'a pas changé. « Nous voulions attirer de nouveaux talents dans un marché où il manque de main-d'œuvre », explique la directrice, Sophie Gagnon.\n\nAprès six mois, les résultats sont plutôt positifs : les absences pour maladie ont diminué de 30 % et la production est restée stable. Les employés disent avoir plus de temps pour leur famille et leurs loisirs.\n\nCependant, tout n'est pas parfait. Certains clients se plaignent de ne pas pouvoir joindre l'entreprise le vendredi, et quelques employés trouvent les journées de travail plus intenses. La direction réfléchit donc à un système de rotation pour qu'une petite équipe reste disponible ce jour-là.","q":[
-{"p":"Qu'est-ce qui a changé pour les employés ?","o":["Ils gagnent moins","Ils ne travaillent pas le vendredi","Ils travaillent de la maison"],"a":1},
-{"p":"Pourquoi l'entreprise a-t-elle fait ce changement ?","o":["Pour économiser de l'argent","Pour recruter plus facilement","Parce que les clients l'ont demandé"],"a":1},
-{"p":"Quel résultat positif est mentionné ?","o":["Moins d'absences pour maladie","Une production deux fois plus grande","Plus de clients"],"a":0},
-{"p":"Quel problème les clients rencontrent-ils ?","o":["Les prix ont augmenté","Ils ne peuvent pas contacter l'entreprise le vendredi","Les produits sont livrés en retard"],"a":1},
-{"p":"Quelle solution la direction envisage-t-elle ?","o":["Revenir à la semaine de cinq jours","Une équipe de garde par rotation le vendredi","Fermer le lundi aussi"],"a":1}
-]},
-{"id":"r6","title":"Opinion: remote work","level":"B2","src":"Exam-style","text":"Le télétravail : liberté ou isolement ?\n\nDepuis la pandémie, le télétravail s'est imposé dans de nombreux secteurs. Ses partisans mettent en avant un gain de temps considérable : fini les embouteillages et les heures perdues dans les transports. Ils soulignent également une meilleure conciliation entre vie professionnelle et vie familiale.\n\nPourtant, plusieurs études récentes nuancent ce tableau enthousiaste. Privés des échanges informels autour de la machine à café, certains salariés éprouvent un sentiment d'isolement qui finit par nuire à leur motivation. Les jeunes employés, en particulier, apprennent moins vite lorsqu'ils ne peuvent pas observer leurs collègues plus expérimentés. Par ailleurs, la frontière entre le bureau et la maison devient floue : nombreux sont ceux qui consultent leurs courriels tard le soir.\n\nLa plupart des spécialistes s'accordent aujourd'hui sur une formule hybride, qui combinerait deux ou trois jours au bureau avec des journées de travail à domicile. Encore faut-il que les entreprises définissent des règles claires, notamment un véritable droit à la déconnexion.","q":[
-{"p":"Selon les partisans, le principal avantage du télétravail est…","o":["un salaire plus élevé","le temps gagné","un meilleur matériel"],"a":1},
-{"p":"Le mot « Pourtant » au début du 2e paragraphe introduit…","o":["un exemple","une opposition","une conclusion"],"a":1},
-{"p":"Pourquoi les jeunes employés sont-ils désavantagés ?","o":["Ils n'ont pas d'ordinateur","Ils apprennent moins en observant les collègues","Ils travaillent trop lentement"],"a":1},
-{"p":"« La frontière devient floue » signifie que…","o":["on sépare mieux travail et vie privée","on ne sait plus bien où s'arrête le travail","les frontières entre pays sont fermées"],"a":1},
-{"p":"Quelle est la position de l'auteur ?","o":["Totalement contre le télétravail","Favorable à un modèle mixte avec des règles","Favorable au télétravail à 100 %"],"a":1},
-{"p":"Le « droit à la déconnexion », c'est…","o":["le droit de ne pas répondre aux messages hors des heures de travail","le droit d'avoir Internet gratuit","l'obligation de travailler au bureau"],"a":0}
-]}
+ {
+  "id": "r1",
+  "title": "Signs & notices",
+  "level": "A1",
+  "src": "Exam-style (written for this app)",
+  "text": "1) PHARMACIE — Ouvert du lundi au samedi de 9 h à 21 h. Fermé le dimanche.\n\n2) INTERDIT DE STATIONNER — Déneigement cette nuit de 23 h à 7 h. Remorquage aux frais du propriétaire.\n\n3) Bibliothèque municipale : retour des livres dans la boîte à l'extérieur après la fermeture.\n\n4) À LOUER — 3 ½, chauffé, éclairé, près du métro. 1 150 $/mois. Libre le 1er juillet. Pas d'animaux.",
+  "q": [
+   {
+    "p": "Quand la pharmacie est-elle fermée ?",
+    "o": [
+     "Le samedi",
+     "Le dimanche",
+     "Le soir après 19 h"
+    ],
+    "a": 1
+   },
+   {
+    "p": "Pourquoi est-il interdit de stationner cette nuit ?",
+    "o": [
+     "À cause d'un festival",
+     "À cause du déneigement",
+     "À cause de travaux sur le métro"
+    ],
+    "a": 1
+   },
+   {
+    "p": "Si vous stationnez quand même, …",
+    "o": [
+     "votre voiture sera remorquée et vous paierez",
+     "on vous donnera un avertissement seulement",
+     "la ville paiera le remorquage"
+    ],
+    "a": 0
+   },
+   {
+    "p": "La bibliothèque est fermée. Que faites-vous avec vos livres ?",
+    "o": [
+     "Vous les gardez",
+     "Vous les mettez dans la boîte dehors",
+     "Vous les laissez devant la porte"
+    ],
+    "a": 1
+   },
+   {
+    "p": "Dans l'annonce 4, que comprend le loyer ?",
+    "o": [
+     "Le chauffage et l'électricité",
+     "Le stationnement",
+     "Les meubles"
+    ],
+    "a": 0
+   },
+   {
+    "p": "Vous avez un chat. Pouvez-vous louer cet appartement ?",
+    "o": [
+     "Oui",
+     "Non",
+     "Seulement en juillet"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "r2",
+  "title": "A message from a colleague",
+  "level": "A2",
+  "src": "Exam-style",
+  "text": "Salut Priya,\n\nJe ne pourrai pas venir au travail demain matin parce que mon fils est malade. Je dois l'emmener chez le médecin à 9 h 30. Je serai au bureau vers 13 h. Est-ce que tu peux me remplacer à la réunion de 10 h avec le client ? Le dossier est sur mon bureau, dans la chemise bleue. Le client veut surtout parler des prix et des délais de livraison.\n\nMerci mille fois ! Je t'invite à dîner la semaine prochaine pour te remercier.\n\nMarc",
+  "q": [
+   {
+    "p": "Pourquoi Marc sera-t-il absent ?",
+    "o": [
+     "Il est malade",
+     "Son fils est malade",
+     "Il a un rendez-vous chez le dentiste"
+    ],
+    "a": 1
+   },
+   {
+    "p": "À quelle heure Marc arrivera-t-il au bureau ?",
+    "o": [
+     "9 h 30",
+     "10 h",
+     "13 h"
+    ],
+    "a": 2
+   },
+   {
+    "p": "Que demande Marc à Priya ?",
+    "o": [
+     "D'emmener son fils chez le médecin",
+     "De participer à la réunion à sa place",
+     "D'appeler le client pour annuler"
+    ],
+    "a": 1
+   },
+   {
+    "p": "Où se trouve le dossier ?",
+    "o": [
+     "Dans la chemise bleue sur le bureau de Marc",
+     "Dans l'ordinateur de Priya",
+     "Chez le client"
+    ],
+    "a": 0
+   },
+   {
+    "p": "De quoi le client veut-il parler ?",
+    "o": [
+     "Du personnel",
+     "Des prix et des délais de livraison",
+     "D'un nouveau contrat de travail"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "r3",
+  "title": "A course ad (TEF-style)",
+  "level": "A2",
+  "src": "Exam-style",
+  "text": "CENTRE COMMUNAUTAIRE DU PLATEAU\nCours de français pour nouveaux arrivants\n\nVous venez d'arriver au Québec ? Améliorez votre français tout en rencontrant d'autres immigrants !\n• Niveaux : débutant, intermédiaire, avancé\n• Horaires : mardi et jeudi de 18 h 30 à 21 h, ou samedi de 9 h à 12 h\n• Durée : 11 semaines, début le 13 janvier\n• Prix : gratuit pour les résidents permanents ; 120 $ pour les autres participants\n• Test de classement obligatoire avant l'inscription\n• Halte-garderie gratuite le samedi matin\nInscription en ligne ou sur place, du lundi au vendredi de 10 h à 16 h.",
+  "q": [
+   {
+    "p": "À qui s'adresse ce cours ?",
+    "o": [
+     "Aux touristes",
+     "Aux personnes récemment arrivées",
+     "Aux enfants"
+    ],
+    "a": 1
+   },
+   {
+    "p": "Combien coûte le cours pour un résident permanent ?",
+    "o": [
+     "Rien",
+     "120 $",
+     "Le prix dépend du niveau"
+    ],
+    "a": 0
+   },
+   {
+    "p": "Que faut-il faire avant de s'inscrire ?",
+    "o": [
+     "Payer 120 $",
+     "Passer un test de niveau",
+     "Apporter un passeport"
+    ],
+    "a": 1
+   },
+   {
+    "p": "Vous avez un enfant de 3 ans. Quel horaire est le plus pratique ?",
+    "o": [
+     "Mardi soir",
+     "Jeudi soir",
+     "Samedi matin"
+    ],
+    "a": 2
+   },
+   {
+    "p": "Combien de temps dure la session ?",
+    "o": [
+     "11 semaines",
+     "3 mois et demi",
+     "13 semaines"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "r4",
+  "title": "Email to a landlord",
+  "level": "B1",
+  "src": "Exam-style",
+  "text": "Objet : Problème de chauffage – appartement 204\n\nMadame Tremblay,\n\nJe vous écris au sujet du chauffage de mon appartement. Depuis lundi dernier, les radiateurs de la chambre et du salon ne fonctionnent plus, alors que la température extérieure descend à moins quinze degrés la nuit. J'ai déjà laissé deux messages sur votre répondeur, mais je n'ai reçu aucune réponse.\n\nComme vous le savez, selon mon bail, le chauffage est inclus dans le loyer et doit être assuré par la propriétaire. Je vous demande donc d'envoyer un technicien dans les plus brefs délais. Je suis disponible tous les jours après 17 h, ainsi que toute la journée de samedi.\n\nSi la situation n'est pas réglée d'ici vendredi, je me verrai dans l'obligation de contacter le Tribunal administratif du logement.\n\nDans l'attente d'une réponse rapide, je vous prie d'agréer, Madame, mes salutations distinguées.\n\nHarpreet Singh, locataire",
+  "q": [
+   {
+    "p": "Quel est le but de ce courriel ?",
+    "o": [
+     "Annuler le bail",
+     "Demander une réparation",
+     "Payer le loyer en retard"
+    ],
+    "a": 1
+   },
+   {
+    "p": "Depuis quand y a-t-il un problème ?",
+    "o": [
+     "Depuis lundi dernier",
+     "Depuis vendredi",
+     "Depuis un mois"
+    ],
+    "a": 0
+   },
+   {
+    "p": "Comment Harpreet a-t-il d'abord essayé de contacter la propriétaire ?",
+    "o": [
+     "Par courriel",
+     "En laissant des messages téléphoniques",
+     "En allant la voir"
+    ],
+    "a": 1
+   },
+   {
+    "p": "Selon le bail, qui doit payer le chauffage ?",
+    "o": [
+     "Le locataire",
+     "La propriétaire",
+     "La ville"
+    ],
+    "a": 1
+   },
+   {
+    "p": "Que fera Harpreet si rien ne change avant vendredi ?",
+    "o": [
+     "Il déménagera",
+     "Il contactera un organisme officiel",
+     "Il arrêtera de payer le loyer"
+    ],
+    "a": 1
+   },
+   {
+    "p": "Le ton de ce message est…",
+    "o": [
+     "amical et familier",
+     "poli mais ferme",
+     "agressif et impoli"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "r5",
+  "title": "News: the four-day week",
+  "level": "B1",
+  "src": "Exam-style",
+  "text": "Une entreprise de Sherbrooke teste la semaine de quatre jours\n\nDepuis septembre, les 85 employés de Logiciels Estrie, une PME spécialisée en logiciels, ne travaillent plus le vendredi. Leur salaire, lui, n'a pas changé. « Nous voulions attirer de nouveaux talents dans un marché où il manque de main-d'œuvre », explique la directrice, Sophie Gagnon.\n\nAprès six mois, les résultats sont plutôt positifs : les absences pour maladie ont diminué de 30 % et la production est restée stable. Les employés disent avoir plus de temps pour leur famille et leurs loisirs.\n\nCependant, tout n'est pas parfait. Certains clients se plaignent de ne pas pouvoir joindre l'entreprise le vendredi, et quelques employés trouvent les journées de travail plus intenses. La direction réfléchit donc à un système de rotation pour qu'une petite équipe reste disponible ce jour-là.",
+  "q": [
+   {
+    "p": "Qu'est-ce qui a changé pour les employés ?",
+    "o": [
+     "Ils gagnent moins",
+     "Ils ne travaillent pas le vendredi",
+     "Ils travaillent de la maison"
+    ],
+    "a": 1
+   },
+   {
+    "p": "Pourquoi l'entreprise a-t-elle fait ce changement ?",
+    "o": [
+     "Pour économiser de l'argent",
+     "Pour recruter plus facilement",
+     "Parce que les clients l'ont demandé"
+    ],
+    "a": 1
+   },
+   {
+    "p": "Quel résultat positif est mentionné ?",
+    "o": [
+     "Moins d'absences pour maladie",
+     "Une production deux fois plus grande",
+     "Plus de clients"
+    ],
+    "a": 0
+   },
+   {
+    "p": "Quel problème les clients rencontrent-ils ?",
+    "o": [
+     "Les prix ont augmenté",
+     "Ils ne peuvent pas contacter l'entreprise le vendredi",
+     "Les produits sont livrés en retard"
+    ],
+    "a": 1
+   },
+   {
+    "p": "Quelle solution la direction envisage-t-elle ?",
+    "o": [
+     "Revenir à la semaine de cinq jours",
+     "Une équipe de garde par rotation le vendredi",
+     "Fermer le lundi aussi"
+    ],
+    "a": 1
+   }
+  ]
+ },
+ {
+  "id": "r6",
+  "title": "Opinion: remote work",
+  "level": "B2",
+  "src": "Exam-style",
+  "text": "Le télétravail : liberté ou isolement ?\n\nDepuis la pandémie, le télétravail s'est imposé dans de nombreux secteurs. Ses partisans mettent en avant un gain de temps considérable : fini les embouteillages et les heures perdues dans les transports. Ils soulignent également une meilleure conciliation entre vie professionnelle et vie familiale.\n\nPourtant, plusieurs études récentes nuancent ce tableau enthousiaste. Privés des échanges informels autour de la machine à café, certains salariés éprouvent un sentiment d'isolement qui finit par nuire à leur motivation. Les jeunes employés, en particulier, apprennent moins vite lorsqu'ils ne peuvent pas observer leurs collègues plus expérimentés. Par ailleurs, la frontière entre le bureau et la maison devient floue : nombreux sont ceux qui consultent leurs courriels tard le soir.\n\nLa plupart des spécialistes s'accordent aujourd'hui sur une formule hybride, qui combinerait deux ou trois jours au bureau avec des journées de travail à domicile. Encore faut-il que les entreprises définissent des règles claires, notamment un véritable droit à la déconnexion.",
+  "q": [
+   {
+    "p": "Selon les partisans, le principal avantage du télétravail est…",
+    "o": [
+     "un salaire plus élevé",
+     "le temps gagné",
+     "un meilleur matériel"
+    ],
+    "a": 1
+   },
+   {
+    "p": "Le mot « Pourtant » au début du 2e paragraphe introduit…",
+    "o": [
+     "un exemple",
+     "une opposition",
+     "une conclusion"
+    ],
+    "a": 1
+   },
+   {
+    "p": "Pourquoi les jeunes employés sont-ils désavantagés ?",
+    "o": [
+     "Ils n'ont pas d'ordinateur",
+     "Ils apprennent moins en observant les collègues",
+     "Ils travaillent trop lentement"
+    ],
+    "a": 1
+   },
+   {
+    "p": "« La frontière devient floue » signifie que…",
+    "o": [
+     "on sépare mieux travail et vie privée",
+     "on ne sait plus bien où s'arrête le travail",
+     "les frontières entre pays sont fermées"
+    ],
+    "a": 1
+   },
+   {
+    "p": "Quelle est la position de l'auteur ?",
+    "o": [
+     "Totalement contre le télétravail",
+     "Favorable à un modèle mixte avec des règles",
+     "Favorable au télétravail à 100 %"
+    ],
+    "a": 1
+   },
+   {
+    "p": "Le « droit à la déconnexion », c'est…",
+    "o": [
+     "le droit de ne pas répondre aux messages hors des heures de travail",
+     "le droit d'avoir Internet gratuit",
+     "l'obligation de travailler au bureau"
+    ],
+    "a": 0
+   }
+  ]
+ }
 ]

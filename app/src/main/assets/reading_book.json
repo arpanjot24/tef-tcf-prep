@@ -1,208 +1,197 @@
 [
-{
-"id": "r_book1",
-"title": "Une nouvelle vie (story 1)",
-"level": "A2",
-"src": "Beginner book: French Short Stories, ch.1 (typos fixed)",
-"text": "« Debout, Mathieu ! dit une voix sourde. – Quelle heure est-il ? demandai-je à ma mère qui me réveillait. – Il est huit heures, je te réveille comme tu me l’as demandé hier soir. Dépêche-toi de t’habiller. – D’accord. » Je m’appelle Mathieu, j’ai dix-neuf ans et je viens d’obtenir une bourse pour continuer mes études à l’étranger. Je suis assez grand, je mesure un mètre quatre-vingts, les cheveux un peu ondulés, noirs et les yeux noisette. J’ai quelques taches de rousseurs sur le visage, ce qui me donne un air sauvage comme le dit ma grande sœur, Marie, qui elle aussi est partie étudier à l’étranger il y a deux ans. « Mathieu, dépêche-toi ! – Ok, m’man, j’arrive dans cinq minutes ! » Ma mère s’appelle Zoé et mon père Henri. Ils sont mariés depuis vingt-cinq ans et ont trois enfants dont ma grande sœur Marie, mon petit frère Quentin et moi. Mon avion décolle ce soir à vingt heures. Maman est stressée, comme d’habitude. D’autant plus que j’ai encore des achats à faire avant de fermer définitivement mes bagages. J’ai déjà rangé toutes mes affaires personnelles hier soir mais, avec maman, on n’est jamais sûr de rien. Elle pense toujours à tout et je ne vais pas m’en plaindre. Quand je descends dans la cuisine, papa finit encore son café et Quentin joue avec son lait et quelques biscottes tartinées de Nutella. « Bonjour ! – Bonjour fiston ! – Assieds-toi, il reste du fromage dans le frigo si tu ne veux pas manger sucré. – C’est impressionnant de voir que tu lis dans les pensées maman, merci ! – Je suis ta mère, c’est normal, je te connais comme ma poche*. » Papa se lève et me tapote gentillement la tête. C’est le genre de geste affectif qu’il ne se permet jamais. Il doit être un peu triste de mon départ, mais il a trop de fierté pour me le dire en face. D’autant plus qu’il est timide et réservé, ce geste est déjà un gros effort de sa part. Je termine vite fait mon petit déjeuner. Je n’ai pas très faim ce matin, c’est sûrement l’excitation du voyage qui me coupe l’appétit. Je me prépare pour aller faire quelques emplettes histoire de ne rien oublier. Je vérifie ce qu’il manque dans mes affaires. Je devrais sûrement acheter une nouvelle brosse à dents, ça ne sert à rien d’emmener la vieille brosse que j’ai ici. Il est presque quatorze heures quand je finis de préparer mes bagages. Sans oublier toutes les choses que tante Marguerite m’a demandé d’acheter pour elle, il y en a toute une longue liste. Je m’allonge un moment sur le lit et j’attends. Je vais bientôt partir. Je suis à la fois triste et excité. Triste parce que mes parents et mes frères et sœurs vont me manquer. Et excité parce que je vais bientôt découvrir de nouveaux horizons, vivre de nouvelles choses. Je rêvasse encore un instant avant que papa ne m’appelle du hall pour me dire qu’on part bientôt. J’arrange mes cheveux ébouriffés et je descends les escaliers en trombe avec mon bagage à main. Tout le monde est habillé. C’est un samedi, Quentin n’a donc pas d’école. Papa démarre la voiture, maman à côté de lui et nous deux derrière, comme d’habitude. Il n’y a pas eu trop d’embouteillages, il faisait chaud et je regrette un peu d’avoir porté un manteau. Il est presque seize heures lorsqu’on arrive à l’aéroport. Maman sort mon passeport et le met dans ma poche pour ne pas que je le perde. Je dois me présenter à l’embarquement et papa m’y accompagne. Tout est là. Ils impriment mon billet d’avion et je fais un peu la queue en attendant mon tour. Je rejoins papa le temps qu’ils finissent la paperasse et lui demande où sont maman et Quentin. Il me dit qu’elle est allée acheter à boire et à manger au cas où j’aurais un petit creux car l’avion aura du retard. Justement les voilà qui arrivent. « Tiens, je t’ai acheté des chips si tu as envie de grignoter. – Merci maman ! – Alors ? Prêt ? – Bien sûr ! Ne fais pas cette tête, avec la technologie d’aujourd’hui, on pourra se parler tous les jours. – Je sais, je ne m’en fais pas trop. » On annonce le départ et les passagers se hâtent à l’embarquement. Mon cœur est lourd, je serre mes proches un par un. Quentin a les yeux larmoyants, papa aussi même s’il essaye de le cacher en essuyant de temps en temps ses yeux. Maman me fait un bisou sur chaque joue et me dit bon voyage avant d’essuyer une larme. Je n’ai pas de voix, je me contente de sourire. Encore une fois, je suis à la fois triste et heureux. C’est toujours un peu triste de quitter les gens que l’on aime, même si c’est temporaire. Je me dirige vers la salle d’embarquement et me retourne pour leur faire signe de la main en souriant. Une fois dans l’avion, je prends une profonde inspiration. Il doit être vingt heures quand l’avion décolle enfin. C’est le début d’une nouvelle vie !",
-"q": [
-{
-"p": "Quel âge a Mathieu ?",
-"o": [
-"16 ans",
-"20 ans",
-"30 ans",
-"19 ans"
-],
-"a": 3
-},
-{
-"p": "Quel est le prénom du père de Mathieu ?",
-"o": [
-"Henri",
-"Samuel",
-"Antoine",
-"Stéphane"
-],
-"a": 0
-},
-{
-"p": "Comment s’appelle la mère de Mathieu ?",
-"o": [
-"Solange",
-"Adèle",
-"Zoé",
-"Anastasia"
-],
-"a": 2
-},
-{
-"p": "Combien de frères et sœurs Mathieu a-t-il ?",
-"o": [
-"Deux frères",
-"Deux sœurs",
-"Deux frères et une sœur",
-"Une sœur et un frère"
-],
-"a": 3
-},
-{
-"p": "À quelle heure part l’avion de Mathieu ?",
-"o": [
-"À 20 h",
-"À 14 h",
-"À 8 h du matin",
-"À 9 h"
-],
-"a": 0
-},
-{
-"p": "Pourquoi Quentin n’a-t-il pas d’école ce jour-là ?",
-"o": [
-"Il est malade",
-"C’est un samedi",
-"C’est les vacances",
-"Il va à l’aéroport"
-],
-"a": 1
-},
-{
-"p": "Qu’est-ce que la mère de Mathieu lui achète à l’aéroport ?",
-"o": [
-"Un livre",
-"Des chips",
-"Une brosse à dents",
-"Un café"
-],
-"a": 1
-},
-{
-"p": "Comment Mathieu se sent-il ?",
-"o": [
-"Seulement triste",
-"Seulement content",
-"À la fois triste et excité",
-"En colère"
-],
-"a": 2
-},
-{
-"p": "« Je te connais comme ma poche » veut dire…",
-"o": [
-"Je te connais très bien",
-"Je ne te connais pas",
-"Tu es dans ma poche"
-],
-"a": 0
-}
-]
-},
-{
-"id": "r_book2",
-"title": "Un petit tour (story 2)",
-"level": "A2",
-"src": "Beginner book: French Short Stories, ch.2 (typos fixed)",
-"text": "Cela va faire trois jours que je suis descendu de l’avion qui m’a emmené loin de chez moi et les cours ont commencé aujourd’hui. Je suis impatient de rencontrer tous mes nouveaux professeurs. J’ai choisi la communication parce que j’aime tout simplement ça et je trouve plus facile et agréable d’apprendre quelque chose que l’on aime. Je loge dans une chambre à l’est du campus et mon camarade de chambre s’appelle Zack. Il vient de Marseille. On s’est très bien entendu dès notre première rencontre. Zack est assez costaud , c’est un sportif. Il a les cheveux blonds, des yeux verts et porte souvent des joggings ou des shorts. La journée de cours est terminée alors on en profite un peu pour flemmarder dans notre chambre. Je lis un livre d’Edgar Allan Poe tandis que lui joue avec son ballon sur son lit. Il l’envoie en l’air et le rattrape. Il n’est pas très bavard aujourd’hui et ça m’arrange car quand il s’y met, c’est une véritable radio. Pour le moment, j’ai juste envie de lire et de me reposer. « C’était une longue journée, non ? me dit-il. – Mhhh, pas vraiment, je n’ai pas eu l’impression de m’ennuyer pendant les cours. – Haha, c’est toujours comme ça au début. Après, c’est la routine qui prend le dessus. Mais c’est bien d’être motivé. » Je me lève et cherche de l’argent dans les poches de mon jeans sale. Zack arrête de lancer le ballon en l’air et me regarde. « Tu vas quelque part ? – Oui, j’ai quelques courses à faire. J’ai la dalle. – Tu peux m’acheter un paquet de chewing-gum s’il-te-plaît ? A la menthe. Je te paierai quand tu reviendras. – OK, autre chose ? – Mhhh, non ce sera tout. Merci » J’enfile un sweat bleu. Il fait frais dehors et je n’ai pas envie de tomber malade en plein début des cours. D’autant plus que je ne suis pas encore habitué au décalage horaire et que je suis encore un peu fatigué de mon voyage. Mon emploi du temps est assez libre. Je ne suis pas submergé de cours tous les jours, ce qui me donne l’occasion de faire autre chose en parallèle. Pourquoi pas un petit job ? Ce serait intéressant, mais je dois encore m’adapter au rythme de vie étudiant. Peut-être que d’ici un mois ou deux, j’envisagerai de travailler à côté. Je marche le long des trottoirs et cherche une supérette dans les parages. J’ai dû marcher une bonne quinzaine de minutes avant d’en trouver une. Je m’achète des chips, une cannette de Pepsi et des cigarettes, sans oublier le paquet de chewing-gum que Zack m’a demandé de rapporter. Je parcours les rayons afin de trouver quelques sucreries pour mes révisions du soir. Je passe à la caisse, le monsieur me dit bonjour et prend les sous que je lui tends. « Ce sera tout ? – Oui. – Merci, monsieur. Bonne journée. – Bonne journée ! » En sortant, je me rends compte que c’était très peu de courses pour quand même quinze minutes de marche. Je devrais peut-être acheter autre chose ? Non. De toute façon ce n’est pas grave, je peux revenir de temps en temps, ça me fera un peu de sport. J’ouvre ma canette de Pepsi et je prends une gorgée tout en continuant de marcher jusqu’à ma chambre. Quand j’entre, la porte n’est pas fermée. C’est sûrement moi qui ai oublié de la fermer en sortant vu que Zack dort comme un bébé sur son lit. Quelle marmotte celui-là. Je dépose mes courses sur la table et je sors mes cahiers pour revoir mes cours d’aujourd’hui. Zack a raison, ce n’est pas quelque chose que je fais en plein semestre généralement. C’est sûrement la motivation des premiers jours et de ce nouveau cadre. Qu’importe, j’ouvre mes cahiers et je plonge dans mes bouquins. De toute façon, je n’ai personne à qui parler vu que Zack dort. Ça me fait un peu de calme pour réviser.",
-"q": [
-{
-"p": "L’histoire se passe combien de temps après l’arrivée de Mathieu ?",
-"o": [
-"Une semaine",
-"Deux semaines",
-"Trois jours",
-"Un mois"
-],
-"a": 2
-},
-{
-"p": "Quelle filière Mathieu a-t-il choisie ?",
-"o": [
-"Le droit",
-"La communication",
-"La médecine",
-"La gestion"
-],
-"a": 1
-},
-{
-"p": "Comment s’appelle le camarade de chambre de Mathieu ?",
-"o": [
-"Zack",
-"Jerry",
-"Carter",
-"John"
-],
-"a": 0
-},
-{
-"p": "D’où vient Zack ?",
-"o": [
-"Montréal",
-"Marseille",
-"Paris",
-"Mexique"
-],
-"a": 1
-},
-{
-"p": "Quel sport Zack pratique-t-il ?",
-"o": [
-"Football",
-"Tennis",
-"Basketball",
-"Handball"
-],
-"a": 2,
-"x": "Zack joue avec son ballon et (story 3) va au terrain de basketball."
-},
-{
-"p": "Que demande Zack à Mathieu ?",
-"o": [
-"Un Pepsi",
-"Un paquet de chewing-gum à la menthe",
-"Des cigarettes",
-"Un livre"
-],
-"a": 1
-},
-{
-"p": "De quelle couleur est le sweat de Mathieu ?",
-"o": [
-"Rouge",
-"Bleu",
-"Noir",
-"Vert"
-],
-"a": 1
-},
-{
-"p": "Combien de temps Mathieu marche-t-il avant de trouver une supérette ?",
-"o": [
-"Cinq minutes",
-"Une quinzaine de minutes",
-"Une heure"
-],
-"a": 1
-},
-{
-"p": "Que fait Mathieu une fois dans sa chambre ?",
-"o": [
-"Il dort",
-"Il révise",
-"Il appelle sa mère",
-"Il joue au basket"
-],
-"a": 1
-},
-{
-"p": "« J’ai la dalle » (familier) veut dire…",
-"o": [
-"J’ai faim",
-"Je suis fatigué",
-"J’ai froid"
-],
-"a": 0
-}
-]
-}
+ {
+  "id": "r_book1",
+  "title": "Une nouvelle vie (story 1)",
+  "level": "A2",
+  "src": "Beginner book: French Short Stories, ch.1 (typos fixed)",
+  "text": "« Debout, Mathieu ! dit une voix sourde. – Quelle heure est-il ? demandai-je à ma mère qui me réveillait. – Il est huit heures, je te réveille comme tu me l’as demandé hier soir. Dépêche-toi de t’habiller. – D’accord. » Je m’appelle Mathieu, j’ai dix-neuf ans et je viens d’obtenir une bourse pour continuer mes études à l’étranger. Je suis assez grand, je mesure un mètre quatre-vingts, les cheveux un peu ondulés, noirs et les yeux noisette. J’ai quelques taches de rousseur sur le visage, ce qui me donne un air sauvage comme le dit ma grande sœur, Marie, qui elle aussi est partie étudier à l’étranger il y a deux ans. « Mathieu, dépêche-toi ! – Ok, m’man, j’arrive dans cinq minutes ! » Ma mère s’appelle Zoé et mon père Henri. Ils sont mariés depuis vingt-cinq ans et ont trois enfants dont ma grande sœur Marie, mon petit frère Quentin et moi. Mon avion décolle ce soir à vingt heures. Maman est stressée, comme d’habitude. D’autant plus que j’ai encore des achats à faire avant de fermer définitivement mes bagages. J’ai déjà rangé toutes mes affaires personnelles hier soir mais, avec maman, on n’est jamais sûr de rien. Elle pense toujours à tout et je ne vais pas m’en plaindre. Quand je descends dans la cuisine, papa finit encore son café et Quentin joue avec son lait et quelques biscottes tartinées de Nutella. « Bonjour ! – Bonjour fiston ! – Assieds-toi, il reste du fromage dans le frigo si tu ne veux pas manger sucré. – C’est impressionnant de voir que tu lis dans les pensées maman, merci ! – Je suis ta mère, c’est normal, je te connais comme ma poche. » Papa se lève et me tapote gentillement la tête. C’est le genre de geste affectif qu’il ne se permet jamais. Il doit être un peu triste de mon départ, mais il a trop de fierté pour me le dire en face. D’autant plus qu’il est timide et réservé, ce geste est déjà un gros effort de sa part. Je termine vite fait mon petit déjeuner. Je n’ai pas très faim ce matin, c’est sûrement l’excitation du voyage qui me coupe l’appétit. Je me prépare pour aller faire quelques emplettes histoire de ne rien oublier. Je vérifie ce qu’il manque dans mes affaires. Je devrais sûrement acheter une nouvelle brosse à dents, ça ne sert à rien d’emmener la vieille brosse que j’ai ici. Il est presque quatorze heures quand je finis de préparer mes bagages. Sans oublier toutes les choses que tante Marguerite m’a demandé d’acheter pour elle, il y en a toute une longue liste. Je m’allonge un moment sur le lit et j’attends. Je vais bientôt partir. Je suis à la fois triste et excité. Triste parce que mes parents et mes frères et sœurs vont me manquer. Et excité parce que je vais bientôt découvrir de nouveaux horizons, vivre de nouvelles choses. Je rêvasse encore un instant avant que papa ne m’appelle du hall pour me dire qu’on part bientôt. J’arrange mes cheveux ébouriffés et je descends les escaliers en trombe avec mon bagage à main. Tout le monde est habillé. C’est un samedi, Quentin n’a donc pas d’école. Papa démarre la voiture, maman à côté de lui et nous deux derrière, comme d’habitude. Il n’y a pas eu trop d’embouteillages, il faisait chaud et je regrette un peu d’avoir porté un manteau. Il est presque seize heures lorsqu’on arrive à l’aéroport. Maman sort mon passeport et le met dans ma poche pour que je ne le perde pas. Je dois me présenter à l’embarquement et papa m’y accompagne. Tout est là. Ils impriment mon billet d’avion et je fais un peu la queue en attendant mon tour. Je rejoins papa le temps qu’ils finissent la paperasse et lui demande où sont maman et Quentin. Il me dit qu’elle est allée acheter à boire et à manger au cas où j’aurais un petit creux car l’avion aura du retard. Justement les voilà qui arrivent. « Tiens, je t’ai acheté des chips si tu as envie de grignoter. – Merci maman ! – Alors ? Prêt ? – Bien sûr ! Ne fais pas cette tête, avec la technologie d’aujourd’hui, on pourra se parler tous les jours. – Je sais, je ne m’en fais pas trop. » On annonce le départ et les passagers se hâtent vers l’embarquement. Mon cœur est lourd, je serre mes proches un par un. Quentin a les yeux larmoyants, papa aussi même s’il essaye de le cacher en essuyant de temps en temps ses yeux. Maman me fait un bisou sur chaque joue et me dit bon voyage avant d’essuyer une larme. Je n’ai pas de voix, je me contente de sourire. Encore une fois, je suis à la fois triste et heureux. C’est toujours un peu triste de quitter les gens que l’on aime, même si c’est temporaire. Je me dirige vers la salle d’embarquement et me retourne pour leur faire signe de la main en souriant. Une fois dans l’avion, je prends une profonde inspiration. Il doit être vingt heures quand l’avion décolle enfin. C’est le début d’une nouvelle vie !",
+  "q": [
+   {
+    "p": "Quel âge a Mathieu ?",
+    "o": [
+     "16 ans",
+     "20 ans",
+     "30 ans",
+     "19 ans"
+    ],
+    "a": 3
+   },
+   {
+    "p": "Quel est le prénom du père de Mathieu ?",
+    "o": [
+     "Henri",
+     "Samuel",
+     "Antoine",
+     "Stéphane"
+    ],
+    "a": 0
+   },
+   {
+    "p": "Comment s’appelle la mère de Mathieu ?",
+    "o": [
+     "Solange",
+     "Adèle",
+     "Zoé",
+     "Anastasia"
+    ],
+    "a": 2
+   },
+   {
+    "p": "Combien de frères et sœurs Mathieu a-t-il ?",
+    "o": [
+     "Deux frères",
+     "Deux sœurs",
+     "Deux frères et une sœur",
+     "Une sœur et un frère"
+    ],
+    "a": 3
+   },
+   {
+    "p": "À quelle heure part l’avion de Mathieu ?",
+    "o": [
+     "À 20 h",
+     "À 14 h",
+     "À 8 h du matin",
+     "À 9 h"
+    ],
+    "a": 0
+   },
+   {
+    "p": "Pourquoi Quentin n’a-t-il pas d’école ce jour-là ?",
+    "o": [
+     "Il est malade",
+     "C’est un samedi",
+     "C’est les vacances",
+     "Il va à l’aéroport"
+    ],
+    "a": 1
+   },
+   {
+    "p": "Qu’est-ce que la mère de Mathieu lui achète à l’aéroport ?",
+    "o": [
+     "Un livre",
+     "Des chips",
+     "Une brosse à dents",
+     "Un café"
+    ],
+    "a": 1
+   },
+   {
+    "p": "Comment Mathieu se sent-il ?",
+    "o": [
+     "Seulement triste",
+     "Seulement content",
+     "À la fois triste et excité",
+     "En colère"
+    ],
+    "a": 2
+   },
+   {
+    "p": "« Je te connais comme ma poche » veut dire…",
+    "o": [
+     "Je te connais très bien",
+     "Je ne te connais pas",
+     "Tu es dans ma poche"
+    ],
+    "a": 0
+   }
+  ]
+ },
+ {
+  "id": "r_book2",
+  "title": "Un petit tour (story 2)",
+  "level": "A2",
+  "src": "Beginner book: French Short Stories, ch.2 (typos fixed)",
+  "text": "Cela va faire trois jours que je suis descendu de l’avion qui m’a emmené loin de chez moi et les cours ont commencé aujourd’hui. Je suis impatient de rencontrer tous mes nouveaux professeurs. J’ai choisi la communication parce que j’aime tout simplement ça et je trouve plus facile et agréable d’apprendre quelque chose que l’on aime. Je loge dans une chambre à l’est du campus et mon camarade de chambre s’appelle Zack. Il vient de Marseille. On s’est très bien entendus dès notre première rencontre. Zack est assez costaud, c’est un sportif. Il a les cheveux blonds, des yeux verts et porte souvent des joggings ou des shorts. La journée de cours est terminée alors on en profite un peu pour flemmarder dans notre chambre. Je lis un livre d’Edgar Allan Poe tandis que lui joue avec son ballon sur son lit. Il l’envoie en l’air et le rattrape. Il n’est pas très bavard aujourd’hui et ça m’arrange car quand il s’y met, c’est une véritable radio. Pour le moment, j’ai juste envie de lire et de me reposer. « C’était une longue journée, non ? me dit-il. – Mhhh, pas vraiment, je n’ai pas eu l’impression de m’ennuyer pendant les cours. – Haha, c’est toujours comme ça au début. Après, c’est la routine qui prend le dessus. Mais c’est bien d’être motivé. » Je me lève et cherche de l’argent dans les poches de mon jeans sale. Zack arrête de lancer le ballon en l’air et me regarde. « Tu vas quelque part ? – Oui, j’ai quelques courses à faire. J’ai la dalle. – Tu peux m’acheter un paquet de chewing-gum s’il te plaît ? À la menthe. Je te paierai quand tu reviendras. – OK, autre chose ? – Mhhh, non ce sera tout. Merci » J’enfile un sweat bleu. Il fait frais dehors et je n’ai pas envie de tomber malade en plein début des cours. D’autant plus que je ne suis pas encore habitué au décalage horaire et que je suis encore un peu fatigué de mon voyage. Mon emploi du temps est assez libre. Je ne suis pas submergé de cours tous les jours, ce qui me donne l’occasion de faire autre chose en parallèle. Pourquoi pas un petit job ? Ce serait intéressant, mais je dois encore m’adapter au rythme de vie étudiant. Peut-être que d’ici un mois ou deux, j’envisagerai de travailler à côté. Je marche le long des trottoirs et cherche une supérette dans les parages. J’ai dû marcher une bonne quinzaine de minutes avant d’en trouver une. Je m’achète des chips, une canette de Pepsi et des cigarettes, sans oublier le paquet de chewing-gum que Zack m’a demandé de rapporter. Je parcours les rayons afin de trouver quelques sucreries pour mes révisions du soir. Je passe à la caisse, le monsieur me dit bonjour et prend les sous que je lui tends. « Ce sera tout ? – Oui. – Merci, monsieur. Bonne journée. – Bonne journée ! » En sortant, je me rends compte que c’était très peu de courses pour quand même quinze minutes de marche. Je devrais peut-être acheter autre chose ? Non. De toute façon ce n’est pas grave, je peux revenir de temps en temps, ça me fera un peu de sport. J’ouvre ma canette de Pepsi et je prends une gorgée tout en continuant de marcher jusqu’à ma chambre. Quand j’entre, la porte n’est pas fermée. C’est sûrement moi qui ai oublié de la fermer en sortant vu que Zack dort comme un bébé sur son lit. Quelle marmotte celui-là. Je dépose mes courses sur la table et je sors mes cahiers pour revoir mes cours d’aujourd’hui. Zack a raison, ce n’est pas quelque chose que je fais en plein semestre généralement. C’est sûrement la motivation des premiers jours et de ce nouveau cadre. Qu’importe, j’ouvre mes cahiers et je plonge dans mes bouquins. De toute façon, je n’ai personne à qui parler vu que Zack dort. Ça me fait un peu de calme pour réviser.",
+  "q": [
+   {
+    "p": "L’histoire se passe combien de temps après l’arrivée de Mathieu ?",
+    "o": [
+     "Une semaine",
+     "Deux semaines",
+     "Trois jours",
+     "Un mois"
+    ],
+    "a": 2
+   },
+   {
+    "p": "Quelle filière Mathieu a-t-il choisie ?",
+    "o": [
+     "Le droit",
+     "La communication",
+     "La médecine",
+     "La gestion"
+    ],
+    "a": 1
+   },
+   {
+    "p": "Comment s’appelle le camarade de chambre de Mathieu ?",
+    "o": [
+     "Zack",
+     "Jerry",
+     "Carter",
+     "John"
+    ],
+    "a": 0
+   },
+   {
+    "p": "D’où vient Zack ?",
+    "o": [
+     "Montréal",
+     "Marseille",
+     "Paris",
+     "Mexique"
+    ],
+    "a": 1
+   },
+   {
+    "p": "Que demande Zack à Mathieu ?",
+    "o": [
+     "Un Pepsi",
+     "Un paquet de chewing-gum à la menthe",
+     "Des cigarettes",
+     "Un livre"
+    ],
+    "a": 1
+   },
+   {
+    "p": "De quelle couleur est le sweat de Mathieu ?",
+    "o": [
+     "Rouge",
+     "Bleu",
+     "Noir",
+     "Vert"
+    ],
+    "a": 1
+   },
+   {
+    "p": "Combien de temps Mathieu marche-t-il avant de trouver une supérette ?",
+    "o": [
+     "Cinq minutes",
+     "Une quinzaine de minutes",
+     "Une heure"
+    ],
+    "a": 1
+   },
+   {
+    "p": "Que fait Mathieu une fois dans sa chambre ?",
+    "o": [
+     "Il dort",
+     "Il révise",
+     "Il appelle sa mère",
+     "Il joue au basket"
+    ],
+    "a": 1
+   },
+   {
+    "p": "« J’ai la dalle » (familier) veut dire…",
+    "o": [
+     "J’ai faim",
+     "Je suis fatigué",
+     "J’ai froid"
+    ],
+    "a": 0
+   }
+  ]
+ }
 ]
