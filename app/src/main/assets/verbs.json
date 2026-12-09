@@ -1,0 +1,5924 @@
+[
+{
+"inf": "être",
+"en": "to be",
+"top": true,
+"t": {
+"présent": [
+"suis",
+"es",
+"est",
+"sommes",
+"êtes",
+"sont"
+],
+"passé composé": [
+"ai été",
+"as été",
+"a été",
+"avons été",
+"avez été",
+"ont été"
+],
+"imparfait": [
+"étais",
+"étais",
+"était",
+"étions",
+"étiez",
+"étaient"
+],
+"plus-que-parfait": [
+"avais été",
+"avais été",
+"avait été",
+"avions été",
+"aviez été",
+"avaient été"
+],
+"futur simple": [
+"serai",
+"seras",
+"sera",
+"serons",
+"serez",
+"seront"
+],
+"conditionnel présent": [
+"serais",
+"serais",
+"serait",
+"serions",
+"seriez",
+"seraient"
+],
+"subjonctif présent": [
+"sois",
+"sois",
+"soit",
+"soyons",
+"soyez",
+"soient"
+]
+}
+},
+{
+"inf": "avoir",
+"en": "to have",
+"top": true,
+"t": {
+"présent": [
+"ai",
+"as",
+"a",
+"avons",
+"avez",
+"ont"
+],
+"passé composé": [
+"ai eu",
+"as eu",
+"a eu",
+"avons eu",
+"avez eu",
+"ont eu"
+],
+"imparfait": [
+"avais",
+"avais",
+"avait",
+"avions",
+"aviez",
+"avaient"
+],
+"plus-que-parfait": [
+"avais eu",
+"avais eu",
+"avait eu",
+"avions eu",
+"aviez eu",
+"avaient eu"
+],
+"futur simple": [
+"aurai",
+"auras",
+"aura",
+"aurons",
+"aurez",
+"auront"
+],
+"conditionnel présent": [
+"aurais",
+"aurais",
+"aurait",
+"aurions",
+"auriez",
+"auraient"
+],
+"subjonctif présent": [
+"aie",
+"aies",
+"ait",
+"ayons",
+"ayez",
+"aient"
+]
+}
+},
+{
+"inf": "aller",
+"en": "to go",
+"top": true,
+"t": {
+"présent": [
+"vais",
+"vas",
+"va",
+"allons",
+"allez",
+"vont"
+],
+"passé composé": [
+"suis allé(e)",
+"es allé(e)",
+"est allé(e)",
+"sommes allé(e)s",
+"êtes allé(e)s",
+"sont allé(e)s"
+],
+"imparfait": [
+"allais",
+"allais",
+"allait",
+"allions",
+"alliez",
+"allaient"
+],
+"plus-que-parfait": [
+"étais allé(e)",
+"étais allé(e)",
+"était allé(e)",
+"étions allé(e)s",
+"étiez allé(e)s",
+"étaient allé(e)s"
+],
+"futur simple": [
+"irai",
+"iras",
+"ira",
+"irons",
+"irez",
+"iront"
+],
+"conditionnel présent": [
+"irais",
+"irais",
+"irait",
+"irions",
+"iriez",
+"iraient"
+],
+"subjonctif présent": [
+"aille",
+"ailles",
+"aille",
+"allions",
+"alliez",
+"aillent"
+]
+}
+},
+{
+"inf": "faire",
+"en": "to do / make",
+"top": true,
+"t": {
+"présent": [
+"fais",
+"fais",
+"fait",
+"faisons",
+"faites",
+"font"
+],
+"passé composé": [
+"ai fait",
+"as fait",
+"a fait",
+"avons fait",
+"avez fait",
+"ont fait"
+],
+"imparfait": [
+"faisais",
+"faisais",
+"faisait",
+"faisions",
+"faisiez",
+"faisaient"
+],
+"plus-que-parfait": [
+"avais fait",
+"avais fait",
+"avait fait",
+"avions fait",
+"aviez fait",
+"avaient fait"
+],
+"futur simple": [
+"ferai",
+"feras",
+"fera",
+"ferons",
+"ferez",
+"feront"
+],
+"conditionnel présent": [
+"ferais",
+"ferais",
+"ferait",
+"ferions",
+"feriez",
+"feraient"
+],
+"subjonctif présent": [
+"fasse",
+"fasses",
+"fasse",
+"fassions",
+"fassiez",
+"fassent"
+]
+}
+},
+{
+"inf": "dire",
+"en": "to say",
+"top": true,
+"t": {
+"présent": [
+"dis",
+"dis",
+"dit",
+"disons",
+"dites",
+"disent"
+],
+"passé composé": [
+"ai dit",
+"as dit",
+"a dit",
+"avons dit",
+"avez dit",
+"ont dit"
+],
+"imparfait": [
+"disais",
+"disais",
+"disait",
+"disions",
+"disiez",
+"disaient"
+],
+"plus-que-parfait": [
+"avais dit",
+"avais dit",
+"avait dit",
+"avions dit",
+"aviez dit",
+"avaient dit"
+],
+"futur simple": [
+"dirai",
+"diras",
+"dira",
+"dirons",
+"direz",
+"diront"
+],
+"conditionnel présent": [
+"dirais",
+"dirais",
+"dirait",
+"dirions",
+"diriez",
+"diraient"
+],
+"subjonctif présent": [
+"dise",
+"dises",
+"dise",
+"disions",
+"disiez",
+"disent"
+]
+}
+},
+{
+"inf": "pouvoir",
+"en": "to be able to",
+"top": true,
+"t": {
+"présent": [
+"peux",
+"peux",
+"peut",
+"pouvons",
+"pouvez",
+"peuvent"
+],
+"passé composé": [
+"ai pu",
+"as pu",
+"a pu",
+"avons pu",
+"avez pu",
+"ont pu"
+],
+"imparfait": [
+"pouvais",
+"pouvais",
+"pouvait",
+"pouvions",
+"pouviez",
+"pouvaient"
+],
+"plus-que-parfait": [
+"avais pu",
+"avais pu",
+"avait pu",
+"avions pu",
+"aviez pu",
+"avaient pu"
+],
+"futur simple": [
+"pourrai",
+"pourras",
+"pourra",
+"pourrons",
+"pourrez",
+"pourront"
+],
+"conditionnel présent": [
+"pourrais",
+"pourrais",
+"pourrait",
+"pourrions",
+"pourriez",
+"pourraient"
+],
+"subjonctif présent": [
+"puisse",
+"puisses",
+"puisse",
+"puissions",
+"puissiez",
+"puissent"
+]
+}
+},
+{
+"inf": "vouloir",
+"en": "to want",
+"top": true,
+"t": {
+"présent": [
+"veux",
+"veux",
+"veut",
+"voulons",
+"voulez",
+"veulent"
+],
+"passé composé": [
+"ai voulu",
+"as voulu",
+"a voulu",
+"avons voulu",
+"avez voulu",
+"ont voulu"
+],
+"imparfait": [
+"voulais",
+"voulais",
+"voulait",
+"voulions",
+"vouliez",
+"voulaient"
+],
+"plus-que-parfait": [
+"avais voulu",
+"avais voulu",
+"avait voulu",
+"avions voulu",
+"aviez voulu",
+"avaient voulu"
+],
+"futur simple": [
+"voudrai",
+"voudras",
+"voudra",
+"voudrons",
+"voudrez",
+"voudront"
+],
+"conditionnel présent": [
+"voudrais",
+"voudrais",
+"voudrait",
+"voudrions",
+"voudriez",
+"voudraient"
+],
+"subjonctif présent": [
+"veuille",
+"veuilles",
+"veuille",
+"voulions",
+"vouliez",
+"veuillent"
+]
+}
+},
+{
+"inf": "devoir",
+"en": "to have to / owe",
+"top": true,
+"t": {
+"présent": [
+"dois",
+"dois",
+"doit",
+"devons",
+"devez",
+"doivent"
+],
+"passé composé": [
+"ai dû",
+"as dû",
+"a dû",
+"avons dû",
+"avez dû",
+"ont dû"
+],
+"imparfait": [
+"devais",
+"devais",
+"devait",
+"devions",
+"deviez",
+"devaient"
+],
+"plus-que-parfait": [
+"avais dû",
+"avais dû",
+"avait dû",
+"avions dû",
+"aviez dû",
+"avaient dû"
+],
+"futur simple": [
+"devrai",
+"devras",
+"devra",
+"devrons",
+"devrez",
+"devront"
+],
+"conditionnel présent": [
+"devrais",
+"devrais",
+"devrait",
+"devrions",
+"devriez",
+"devraient"
+],
+"subjonctif présent": [
+"doive",
+"doives",
+"doive",
+"devions",
+"deviez",
+"doivent"
+]
+}
+},
+{
+"inf": "savoir",
+"en": "to know (facts)",
+"top": true,
+"t": {
+"présent": [
+"sais",
+"sais",
+"sait",
+"savons",
+"savez",
+"savent"
+],
+"passé composé": [
+"ai su",
+"as su",
+"a su",
+"avons su",
+"avez su",
+"ont su"
+],
+"imparfait": [
+"savais",
+"savais",
+"savait",
+"savions",
+"saviez",
+"savaient"
+],
+"plus-que-parfait": [
+"avais su",
+"avais su",
+"avait su",
+"avions su",
+"aviez su",
+"avaient su"
+],
+"futur simple": [
+"saurai",
+"sauras",
+"saura",
+"saurons",
+"saurez",
+"sauront"
+],
+"conditionnel présent": [
+"saurais",
+"saurais",
+"saurait",
+"saurions",
+"sauriez",
+"sauraient"
+],
+"subjonctif présent": [
+"sache",
+"saches",
+"sache",
+"sachions",
+"sachiez",
+"sachent"
+]
+}
+},
+{
+"inf": "venir",
+"en": "to come",
+"top": true,
+"t": {
+"présent": [
+"viens",
+"viens",
+"vient",
+"venons",
+"venez",
+"viennent"
+],
+"passé composé": [
+"suis venu(e)",
+"es venu(e)",
+"est venu(e)",
+"sommes venu(e)s",
+"êtes venu(e)s",
+"sont venu(e)s"
+],
+"imparfait": [
+"venais",
+"venais",
+"venait",
+"venions",
+"veniez",
+"venaient"
+],
+"plus-que-parfait": [
+"étais venu(e)",
+"étais venu(e)",
+"était venu(e)",
+"étions venu(e)s",
+"étiez venu(e)s",
+"étaient venu(e)s"
+],
+"futur simple": [
+"viendrai",
+"viendras",
+"viendra",
+"viendrons",
+"viendrez",
+"viendront"
+],
+"conditionnel présent": [
+"viendrais",
+"viendrais",
+"viendrait",
+"viendrions",
+"viendriez",
+"viendraient"
+],
+"subjonctif présent": [
+"vienne",
+"viennes",
+"vienne",
+"venions",
+"veniez",
+"viennent"
+]
+}
+},
+{
+"inf": "devenir",
+"en": "to become",
+"top": false,
+"t": {
+"présent": [
+"deviens",
+"deviens",
+"devient",
+"devenons",
+"devenez",
+"deviennent"
+],
+"passé composé": [
+"suis devenu(e)",
+"es devenu(e)",
+"est devenu(e)",
+"sommes devenu(e)s",
+"êtes devenu(e)s",
+"sont devenu(e)s"
+],
+"imparfait": [
+"devenais",
+"devenais",
+"devenait",
+"devenions",
+"deveniez",
+"devenaient"
+],
+"plus-que-parfait": [
+"étais devenu(e)",
+"étais devenu(e)",
+"était devenu(e)",
+"étions devenu(e)s",
+"étiez devenu(e)s",
+"étaient devenu(e)s"
+],
+"futur simple": [
+"deviendrai",
+"deviendras",
+"deviendra",
+"deviendrons",
+"deviendrez",
+"deviendront"
+],
+"conditionnel présent": [
+"deviendrais",
+"deviendrais",
+"deviendrait",
+"deviendrions",
+"deviendriez",
+"deviendraient"
+],
+"subjonctif présent": [
+"devienne",
+"deviennes",
+"devienne",
+"devenions",
+"deveniez",
+"deviennent"
+]
+}
+},
+{
+"inf": "revenir",
+"en": "to come back",
+"top": false,
+"t": {
+"présent": [
+"reviens",
+"reviens",
+"revient",
+"revenons",
+"revenez",
+"reviennent"
+],
+"passé composé": [
+"suis revenu(e)",
+"es revenu(e)",
+"est revenu(e)",
+"sommes revenu(e)s",
+"êtes revenu(e)s",
+"sont revenu(e)s"
+],
+"imparfait": [
+"revenais",
+"revenais",
+"revenait",
+"revenions",
+"reveniez",
+"revenaient"
+],
+"plus-que-parfait": [
+"étais revenu(e)",
+"étais revenu(e)",
+"était revenu(e)",
+"étions revenu(e)s",
+"étiez revenu(e)s",
+"étaient revenu(e)s"
+],
+"futur simple": [
+"reviendrai",
+"reviendras",
+"reviendra",
+"reviendrons",
+"reviendrez",
+"reviendront"
+],
+"conditionnel présent": [
+"reviendrais",
+"reviendrais",
+"reviendrait",
+"reviendrions",
+"reviendriez",
+"reviendraient"
+],
+"subjonctif présent": [
+"revienne",
+"reviennes",
+"revienne",
+"revenions",
+"reveniez",
+"reviennent"
+]
+}
+},
+{
+"inf": "tenir",
+"en": "to hold",
+"top": false,
+"t": {
+"présent": [
+"tiens",
+"tiens",
+"tient",
+"tenons",
+"tenez",
+"tiennent"
+],
+"passé composé": [
+"ai tenu",
+"as tenu",
+"a tenu",
+"avons tenu",
+"avez tenu",
+"ont tenu"
+],
+"imparfait": [
+"tenais",
+"tenais",
+"tenait",
+"tenions",
+"teniez",
+"tenaient"
+],
+"plus-que-parfait": [
+"avais tenu",
+"avais tenu",
+"avait tenu",
+"avions tenu",
+"aviez tenu",
+"avaient tenu"
+],
+"futur simple": [
+"tiendrai",
+"tiendras",
+"tiendra",
+"tiendrons",
+"tiendrez",
+"tiendront"
+],
+"conditionnel présent": [
+"tiendrais",
+"tiendrais",
+"tiendrait",
+"tiendrions",
+"tiendriez",
+"tiendraient"
+],
+"subjonctif présent": [
+"tienne",
+"tiennes",
+"tienne",
+"tenions",
+"teniez",
+"tiennent"
+]
+}
+},
+{
+"inf": "prendre",
+"en": "to take",
+"top": true,
+"t": {
+"présent": [
+"prends",
+"prends",
+"prend",
+"prenons",
+"prenez",
+"prennent"
+],
+"passé composé": [
+"ai pris",
+"as pris",
+"a pris",
+"avons pris",
+"avez pris",
+"ont pris"
+],
+"imparfait": [
+"prenais",
+"prenais",
+"prenait",
+"prenions",
+"preniez",
+"prenaient"
+],
+"plus-que-parfait": [
+"avais pris",
+"avais pris",
+"avait pris",
+"avions pris",
+"aviez pris",
+"avaient pris"
+],
+"futur simple": [
+"prendrai",
+"prendras",
+"prendra",
+"prendrons",
+"prendrez",
+"prendront"
+],
+"conditionnel présent": [
+"prendrais",
+"prendrais",
+"prendrait",
+"prendrions",
+"prendriez",
+"prendraient"
+],
+"subjonctif présent": [
+"prenne",
+"prennes",
+"prenne",
+"prenions",
+"preniez",
+"prennent"
+]
+}
+},
+{
+"inf": "apprendre",
+"en": "to learn",
+"top": true,
+"t": {
+"présent": [
+"apprends",
+"apprends",
+"apprend",
+"apprenons",
+"apprenez",
+"apprennent"
+],
+"passé composé": [
+"ai appris",
+"as appris",
+"a appris",
+"avons appris",
+"avez appris",
+"ont appris"
+],
+"imparfait": [
+"apprenais",
+"apprenais",
+"apprenait",
+"apprenions",
+"appreniez",
+"apprenaient"
+],
+"plus-que-parfait": [
+"avais appris",
+"avais appris",
+"avait appris",
+"avions appris",
+"aviez appris",
+"avaient appris"
+],
+"futur simple": [
+"apprendrai",
+"apprendras",
+"apprendra",
+"apprendrons",
+"apprendrez",
+"apprendront"
+],
+"conditionnel présent": [
+"apprendrais",
+"apprendrais",
+"apprendrait",
+"apprendrions",
+"apprendriez",
+"apprendraient"
+],
+"subjonctif présent": [
+"apprenne",
+"apprennes",
+"apprenne",
+"apprenions",
+"appreniez",
+"apprennent"
+]
+}
+},
+{
+"inf": "comprendre",
+"en": "to understand",
+"top": true,
+"t": {
+"présent": [
+"comprends",
+"comprends",
+"comprend",
+"comprenons",
+"comprenez",
+"comprennent"
+],
+"passé composé": [
+"ai compris",
+"as compris",
+"a compris",
+"avons compris",
+"avez compris",
+"ont compris"
+],
+"imparfait": [
+"comprenais",
+"comprenais",
+"comprenait",
+"comprenions",
+"compreniez",
+"comprenaient"
+],
+"plus-que-parfait": [
+"avais compris",
+"avais compris",
+"avait compris",
+"avions compris",
+"aviez compris",
+"avaient compris"
+],
+"futur simple": [
+"comprendrai",
+"comprendras",
+"comprendra",
+"comprendrons",
+"comprendrez",
+"comprendront"
+],
+"conditionnel présent": [
+"comprendrais",
+"comprendrais",
+"comprendrait",
+"comprendrions",
+"comprendriez",
+"comprendraient"
+],
+"subjonctif présent": [
+"comprenne",
+"comprennes",
+"comprenne",
+"comprenions",
+"compreniez",
+"comprennent"
+]
+}
+},
+{
+"inf": "mettre",
+"en": "to put",
+"top": true,
+"t": {
+"présent": [
+"mets",
+"mets",
+"met",
+"mettons",
+"mettez",
+"mettent"
+],
+"passé composé": [
+"ai mis",
+"as mis",
+"a mis",
+"avons mis",
+"avez mis",
+"ont mis"
+],
+"imparfait": [
+"mettais",
+"mettais",
+"mettait",
+"mettions",
+"mettiez",
+"mettaient"
+],
+"plus-que-parfait": [
+"avais mis",
+"avais mis",
+"avait mis",
+"avions mis",
+"aviez mis",
+"avaient mis"
+],
+"futur simple": [
+"mettrai",
+"mettras",
+"mettra",
+"mettrons",
+"mettrez",
+"mettront"
+],
+"conditionnel présent": [
+"mettrais",
+"mettrais",
+"mettrait",
+"mettrions",
+"mettriez",
+"mettraient"
+],
+"subjonctif présent": [
+"mette",
+"mettes",
+"mette",
+"mettions",
+"mettiez",
+"mettent"
+]
+}
+},
+{
+"inf": "permettre",
+"en": "to allow",
+"top": false,
+"t": {
+"présent": [
+"permets",
+"permets",
+"permet",
+"permettons",
+"permettez",
+"permettent"
+],
+"passé composé": [
+"ai permis",
+"as permis",
+"a permis",
+"avons permis",
+"avez permis",
+"ont permis"
+],
+"imparfait": [
+"permettais",
+"permettais",
+"permettait",
+"permettions",
+"permettiez",
+"permettaient"
+],
+"plus-que-parfait": [
+"avais permis",
+"avais permis",
+"avait permis",
+"avions permis",
+"aviez permis",
+"avaient permis"
+],
+"futur simple": [
+"permettrai",
+"permettras",
+"permettra",
+"permettrons",
+"permettrez",
+"permettront"
+],
+"conditionnel présent": [
+"permettrais",
+"permettrais",
+"permettrait",
+"permettrions",
+"permettriez",
+"permettraient"
+],
+"subjonctif présent": [
+"permette",
+"permettes",
+"permette",
+"permettions",
+"permettiez",
+"permettent"
+]
+}
+},
+{
+"inf": "voir",
+"en": "to see",
+"top": true,
+"t": {
+"présent": [
+"vois",
+"vois",
+"voit",
+"voyons",
+"voyez",
+"voient"
+],
+"passé composé": [
+"ai vu",
+"as vu",
+"a vu",
+"avons vu",
+"avez vu",
+"ont vu"
+],
+"imparfait": [
+"voyais",
+"voyais",
+"voyait",
+"voyions",
+"voyiez",
+"voyaient"
+],
+"plus-que-parfait": [
+"avais vu",
+"avais vu",
+"avait vu",
+"avions vu",
+"aviez vu",
+"avaient vu"
+],
+"futur simple": [
+"verrai",
+"verras",
+"verra",
+"verrons",
+"verrez",
+"verront"
+],
+"conditionnel présent": [
+"verrais",
+"verrais",
+"verrait",
+"verrions",
+"verriez",
+"verraient"
+],
+"subjonctif présent": [
+"voie",
+"voies",
+"voie",
+"voyions",
+"voyiez",
+"voient"
+]
+}
+},
+{
+"inf": "croire",
+"en": "to believe",
+"top": false,
+"t": {
+"présent": [
+"crois",
+"crois",
+"croit",
+"croyons",
+"croyez",
+"croient"
+],
+"passé composé": [
+"ai cru",
+"as cru",
+"a cru",
+"avons cru",
+"avez cru",
+"ont cru"
+],
+"imparfait": [
+"croyais",
+"croyais",
+"croyait",
+"croyions",
+"croyiez",
+"croyaient"
+],
+"plus-que-parfait": [
+"avais cru",
+"avais cru",
+"avait cru",
+"avions cru",
+"aviez cru",
+"avaient cru"
+],
+"futur simple": [
+"croirai",
+"croiras",
+"croira",
+"croirons",
+"croirez",
+"croiront"
+],
+"conditionnel présent": [
+"croirais",
+"croirais",
+"croirait",
+"croirions",
+"croiriez",
+"croiraient"
+],
+"subjonctif présent": [
+"croie",
+"croies",
+"croie",
+"croyions",
+"croyiez",
+"croient"
+]
+}
+},
+{
+"inf": "boire",
+"en": "to drink",
+"top": false,
+"t": {
+"présent": [
+"bois",
+"bois",
+"boit",
+"buvons",
+"buvez",
+"boivent"
+],
+"passé composé": [
+"ai bu",
+"as bu",
+"a bu",
+"avons bu",
+"avez bu",
+"ont bu"
+],
+"imparfait": [
+"buvais",
+"buvais",
+"buvait",
+"buvions",
+"buviez",
+"buvaient"
+],
+"plus-que-parfait": [
+"avais bu",
+"avais bu",
+"avait bu",
+"avions bu",
+"aviez bu",
+"avaient bu"
+],
+"futur simple": [
+"boirai",
+"boiras",
+"boira",
+"boirons",
+"boirez",
+"boiront"
+],
+"conditionnel présent": [
+"boirais",
+"boirais",
+"boirait",
+"boirions",
+"boiriez",
+"boiraient"
+],
+"subjonctif présent": [
+"boive",
+"boives",
+"boive",
+"buvions",
+"buviez",
+"boivent"
+]
+}
+},
+{
+"inf": "lire",
+"en": "to read",
+"top": true,
+"t": {
+"présent": [
+"lis",
+"lis",
+"lit",
+"lisons",
+"lisez",
+"lisent"
+],
+"passé composé": [
+"ai lu",
+"as lu",
+"a lu",
+"avons lu",
+"avez lu",
+"ont lu"
+],
+"imparfait": [
+"lisais",
+"lisais",
+"lisait",
+"lisions",
+"lisiez",
+"lisaient"
+],
+"plus-que-parfait": [
+"avais lu",
+"avais lu",
+"avait lu",
+"avions lu",
+"aviez lu",
+"avaient lu"
+],
+"futur simple": [
+"lirai",
+"liras",
+"lira",
+"lirons",
+"lirez",
+"liront"
+],
+"conditionnel présent": [
+"lirais",
+"lirais",
+"lirait",
+"lirions",
+"liriez",
+"liraient"
+],
+"subjonctif présent": [
+"lise",
+"lises",
+"lise",
+"lisions",
+"lisiez",
+"lisent"
+]
+}
+},
+{
+"inf": "écrire",
+"en": "to write",
+"top": true,
+"t": {
+"présent": [
+"écris",
+"écris",
+"écrit",
+"écrivons",
+"écrivez",
+"écrivent"
+],
+"passé composé": [
+"ai écrit",
+"as écrit",
+"a écrit",
+"avons écrit",
+"avez écrit",
+"ont écrit"
+],
+"imparfait": [
+"écrivais",
+"écrivais",
+"écrivait",
+"écrivions",
+"écriviez",
+"écrivaient"
+],
+"plus-que-parfait": [
+"avais écrit",
+"avais écrit",
+"avait écrit",
+"avions écrit",
+"aviez écrit",
+"avaient écrit"
+],
+"futur simple": [
+"écrirai",
+"écriras",
+"écrira",
+"écrirons",
+"écrirez",
+"écriront"
+],
+"conditionnel présent": [
+"écrirais",
+"écrirais",
+"écrirait",
+"écririons",
+"écririez",
+"écriraient"
+],
+"subjonctif présent": [
+"écrive",
+"écrives",
+"écrive",
+"écrivions",
+"écriviez",
+"écrivent"
+]
+}
+},
+{
+"inf": "vivre",
+"en": "to live",
+"top": false,
+"t": {
+"présent": [
+"vis",
+"vis",
+"vit",
+"vivons",
+"vivez",
+"vivent"
+],
+"passé composé": [
+"ai vécu",
+"as vécu",
+"a vécu",
+"avons vécu",
+"avez vécu",
+"ont vécu"
+],
+"imparfait": [
+"vivais",
+"vivais",
+"vivait",
+"vivions",
+"viviez",
+"vivaient"
+],
+"plus-que-parfait": [
+"avais vécu",
+"avais vécu",
+"avait vécu",
+"avions vécu",
+"aviez vécu",
+"avaient vécu"
+],
+"futur simple": [
+"vivrai",
+"vivras",
+"vivra",
+"vivrons",
+"vivrez",
+"vivront"
+],
+"conditionnel présent": [
+"vivrais",
+"vivrais",
+"vivrait",
+"vivrions",
+"vivriez",
+"vivraient"
+],
+"subjonctif présent": [
+"vive",
+"vives",
+"vive",
+"vivions",
+"viviez",
+"vivent"
+]
+}
+},
+{
+"inf": "suivre",
+"en": "to follow",
+"top": false,
+"t": {
+"présent": [
+"suis",
+"suis",
+"suit",
+"suivons",
+"suivez",
+"suivent"
+],
+"passé composé": [
+"ai suivi",
+"as suivi",
+"a suivi",
+"avons suivi",
+"avez suivi",
+"ont suivi"
+],
+"imparfait": [
+"suivais",
+"suivais",
+"suivait",
+"suivions",
+"suiviez",
+"suivaient"
+],
+"plus-que-parfait": [
+"avais suivi",
+"avais suivi",
+"avait suivi",
+"avions suivi",
+"aviez suivi",
+"avaient suivi"
+],
+"futur simple": [
+"suivrai",
+"suivras",
+"suivra",
+"suivrons",
+"suivrez",
+"suivront"
+],
+"conditionnel présent": [
+"suivrais",
+"suivrais",
+"suivrait",
+"suivrions",
+"suivriez",
+"suivraient"
+],
+"subjonctif présent": [
+"suive",
+"suives",
+"suive",
+"suivions",
+"suiviez",
+"suivent"
+]
+}
+},
+{
+"inf": "connaître",
+"en": "to know (people, places)",
+"top": true,
+"t": {
+"présent": [
+"connais",
+"connais",
+"connaît",
+"connaissons",
+"connaissez",
+"connaissent"
+],
+"passé composé": [
+"ai connu",
+"as connu",
+"a connu",
+"avons connu",
+"avez connu",
+"ont connu"
+],
+"imparfait": [
+"connaissais",
+"connaissais",
+"connaissait",
+"connaissions",
+"connaissiez",
+"connaissaient"
+],
+"plus-que-parfait": [
+"avais connu",
+"avais connu",
+"avait connu",
+"avions connu",
+"aviez connu",
+"avaient connu"
+],
+"futur simple": [
+"connaîtrai",
+"connaîtras",
+"connaîtra",
+"connaîtrons",
+"connaîtrez",
+"connaîtront"
+],
+"conditionnel présent": [
+"connaîtrais",
+"connaîtrais",
+"connaîtrait",
+"connaîtrions",
+"connaîtriez",
+"connaîtraient"
+],
+"subjonctif présent": [
+"connaisse",
+"connaisses",
+"connaisse",
+"connaissions",
+"connaissiez",
+"connaissent"
+]
+}
+},
+{
+"inf": "naître",
+"en": "to be born",
+"top": false,
+"t": {
+"présent": [
+"nais",
+"nais",
+"naît",
+"naissons",
+"naissez",
+"naissent"
+],
+"passé composé": [
+"suis né(e)",
+"es né(e)",
+"est né(e)",
+"sommes né(e)s",
+"êtes né(e)s",
+"sont né(e)s"
+],
+"imparfait": [
+"naissais",
+"naissais",
+"naissait",
+"naissions",
+"naissiez",
+"naissaient"
+],
+"plus-que-parfait": [
+"étais né(e)",
+"étais né(e)",
+"était né(e)",
+"étions né(e)s",
+"étiez né(e)s",
+"étaient né(e)s"
+],
+"futur simple": [
+"naîtrai",
+"naîtras",
+"naîtra",
+"naîtrons",
+"naîtrez",
+"naîtront"
+],
+"conditionnel présent": [
+"naîtrais",
+"naîtrais",
+"naîtrait",
+"naîtrions",
+"naîtriez",
+"naîtraient"
+],
+"subjonctif présent": [
+"naisse",
+"naisses",
+"naisse",
+"naissions",
+"naissiez",
+"naissent"
+]
+}
+},
+{
+"inf": "mourir",
+"en": "to die",
+"top": false,
+"t": {
+"présent": [
+"meurs",
+"meurs",
+"meurt",
+"mourons",
+"mourez",
+"meurent"
+],
+"passé composé": [
+"suis mort(e)",
+"es mort(e)",
+"est mort(e)",
+"sommes mort(e)s",
+"êtes mort(e)s",
+"sont mort(e)s"
+],
+"imparfait": [
+"mourais",
+"mourais",
+"mourait",
+"mourions",
+"mouriez",
+"mouraient"
+],
+"plus-que-parfait": [
+"étais mort(e)",
+"étais mort(e)",
+"était mort(e)",
+"étions mort(e)s",
+"étiez mort(e)s",
+"étaient mort(e)s"
+],
+"futur simple": [
+"mourrai",
+"mourras",
+"mourra",
+"mourrons",
+"mourrez",
+"mourront"
+],
+"conditionnel présent": [
+"mourrais",
+"mourrais",
+"mourrait",
+"mourrions",
+"mourriez",
+"mourraient"
+],
+"subjonctif présent": [
+"meure",
+"meures",
+"meure",
+"mourions",
+"mouriez",
+"meurent"
+]
+}
+},
+{
+"inf": "partir",
+"en": "to leave",
+"top": true,
+"t": {
+"présent": [
+"pars",
+"pars",
+"part",
+"partons",
+"partez",
+"partent"
+],
+"passé composé": [
+"suis parti(e)",
+"es parti(e)",
+"est parti(e)",
+"sommes parti(e)s",
+"êtes parti(e)s",
+"sont parti(e)s"
+],
+"imparfait": [
+"partais",
+"partais",
+"partait",
+"partions",
+"partiez",
+"partaient"
+],
+"plus-que-parfait": [
+"étais parti(e)",
+"étais parti(e)",
+"était parti(e)",
+"étions parti(e)s",
+"étiez parti(e)s",
+"étaient parti(e)s"
+],
+"futur simple": [
+"partirai",
+"partiras",
+"partira",
+"partirons",
+"partirez",
+"partiront"
+],
+"conditionnel présent": [
+"partirais",
+"partirais",
+"partirait",
+"partirions",
+"partiriez",
+"partiraient"
+],
+"subjonctif présent": [
+"parte",
+"partes",
+"parte",
+"partions",
+"partiez",
+"partent"
+]
+}
+},
+{
+"inf": "sortir",
+"en": "to go out",
+"top": false,
+"t": {
+"présent": [
+"sors",
+"sors",
+"sort",
+"sortons",
+"sortez",
+"sortent"
+],
+"passé composé": [
+"suis sorti(e)",
+"es sorti(e)",
+"est sorti(e)",
+"sommes sorti(e)s",
+"êtes sorti(e)s",
+"sont sorti(e)s"
+],
+"imparfait": [
+"sortais",
+"sortais",
+"sortait",
+"sortions",
+"sortiez",
+"sortaient"
+],
+"plus-que-parfait": [
+"étais sorti(e)",
+"étais sorti(e)",
+"était sorti(e)",
+"étions sorti(e)s",
+"étiez sorti(e)s",
+"étaient sorti(e)s"
+],
+"futur simple": [
+"sortirai",
+"sortiras",
+"sortira",
+"sortirons",
+"sortirez",
+"sortiront"
+],
+"conditionnel présent": [
+"sortirais",
+"sortirais",
+"sortirait",
+"sortirions",
+"sortiriez",
+"sortiraient"
+],
+"subjonctif présent": [
+"sorte",
+"sortes",
+"sorte",
+"sortions",
+"sortiez",
+"sortent"
+]
+}
+},
+{
+"inf": "dormir",
+"en": "to sleep",
+"top": false,
+"t": {
+"présent": [
+"dors",
+"dors",
+"dort",
+"dormons",
+"dormez",
+"dorment"
+],
+"passé composé": [
+"ai dormi",
+"as dormi",
+"a dormi",
+"avons dormi",
+"avez dormi",
+"ont dormi"
+],
+"imparfait": [
+"dormais",
+"dormais",
+"dormait",
+"dormions",
+"dormiez",
+"dormaient"
+],
+"plus-que-parfait": [
+"avais dormi",
+"avais dormi",
+"avait dormi",
+"avions dormi",
+"aviez dormi",
+"avaient dormi"
+],
+"futur simple": [
+"dormirai",
+"dormiras",
+"dormira",
+"dormirons",
+"dormirez",
+"dormiront"
+],
+"conditionnel présent": [
+"dormirais",
+"dormirais",
+"dormirait",
+"dormirions",
+"dormiriez",
+"dormiraient"
+],
+"subjonctif présent": [
+"dorme",
+"dormes",
+"dorme",
+"dormions",
+"dormiez",
+"dorment"
+]
+}
+},
+{
+"inf": "servir",
+"en": "to serve",
+"top": false,
+"t": {
+"présent": [
+"sers",
+"sers",
+"sert",
+"servons",
+"servez",
+"servent"
+],
+"passé composé": [
+"ai servi",
+"as servi",
+"a servi",
+"avons servi",
+"avez servi",
+"ont servi"
+],
+"imparfait": [
+"servais",
+"servais",
+"servait",
+"servions",
+"serviez",
+"servaient"
+],
+"plus-que-parfait": [
+"avais servi",
+"avais servi",
+"avait servi",
+"avions servi",
+"aviez servi",
+"avaient servi"
+],
+"futur simple": [
+"servirai",
+"serviras",
+"servira",
+"servirons",
+"servirez",
+"serviront"
+],
+"conditionnel présent": [
+"servirais",
+"servirais",
+"servirait",
+"servirions",
+"serviriez",
+"serviraient"
+],
+"subjonctif présent": [
+"serve",
+"serves",
+"serve",
+"servions",
+"serviez",
+"servent"
+]
+}
+},
+{
+"inf": "sentir",
+"en": "to feel / smell",
+"top": false,
+"t": {
+"présent": [
+"sens",
+"sens",
+"sent",
+"sentons",
+"sentez",
+"sentent"
+],
+"passé composé": [
+"ai senti",
+"as senti",
+"a senti",
+"avons senti",
+"avez senti",
+"ont senti"
+],
+"imparfait": [
+"sentais",
+"sentais",
+"sentait",
+"sentions",
+"sentiez",
+"sentaient"
+],
+"plus-que-parfait": [
+"avais senti",
+"avais senti",
+"avait senti",
+"avions senti",
+"aviez senti",
+"avaient senti"
+],
+"futur simple": [
+"sentirai",
+"sentiras",
+"sentira",
+"sentirons",
+"sentirez",
+"sentiront"
+],
+"conditionnel présent": [
+"sentirais",
+"sentirais",
+"sentirait",
+"sentirions",
+"sentiriez",
+"sentiraient"
+],
+"subjonctif présent": [
+"sente",
+"sentes",
+"sente",
+"sentions",
+"sentiez",
+"sentent"
+]
+}
+},
+{
+"inf": "ouvrir",
+"en": "to open",
+"top": false,
+"t": {
+"présent": [
+"ouvre",
+"ouvres",
+"ouvre",
+"ouvrons",
+"ouvrez",
+"ouvrent"
+],
+"passé composé": [
+"ai ouvert",
+"as ouvert",
+"a ouvert",
+"avons ouvert",
+"avez ouvert",
+"ont ouvert"
+],
+"imparfait": [
+"ouvrais",
+"ouvrais",
+"ouvrait",
+"ouvrions",
+"ouvriez",
+"ouvraient"
+],
+"plus-que-parfait": [
+"avais ouvert",
+"avais ouvert",
+"avait ouvert",
+"avions ouvert",
+"aviez ouvert",
+"avaient ouvert"
+],
+"futur simple": [
+"ouvrirai",
+"ouvriras",
+"ouvrira",
+"ouvrirons",
+"ouvrirez",
+"ouvriront"
+],
+"conditionnel présent": [
+"ouvrirais",
+"ouvrirais",
+"ouvrirait",
+"ouvririons",
+"ouvririez",
+"ouvriraient"
+],
+"subjonctif présent": [
+"ouvre",
+"ouvres",
+"ouvre",
+"ouvrions",
+"ouvriez",
+"ouvrent"
+]
+}
+},
+{
+"inf": "offrir",
+"en": "to offer",
+"top": false,
+"t": {
+"présent": [
+"offre",
+"offres",
+"offre",
+"offrons",
+"offrez",
+"offrent"
+],
+"passé composé": [
+"ai offert",
+"as offert",
+"a offert",
+"avons offert",
+"avez offert",
+"ont offert"
+],
+"imparfait": [
+"offrais",
+"offrais",
+"offrait",
+"offrions",
+"offriez",
+"offraient"
+],
+"plus-que-parfait": [
+"avais offert",
+"avais offert",
+"avait offert",
+"avions offert",
+"aviez offert",
+"avaient offert"
+],
+"futur simple": [
+"offrirai",
+"offriras",
+"offrira",
+"offrirons",
+"offrirez",
+"offriront"
+],
+"conditionnel présent": [
+"offrirais",
+"offrirais",
+"offrirait",
+"offririons",
+"offririez",
+"offriraient"
+],
+"subjonctif présent": [
+"offre",
+"offres",
+"offre",
+"offrions",
+"offriez",
+"offrent"
+]
+}
+},
+{
+"inf": "découvrir",
+"en": "to discover",
+"top": false,
+"t": {
+"présent": [
+"découvre",
+"découvres",
+"découvre",
+"découvrons",
+"découvrez",
+"découvrent"
+],
+"passé composé": [
+"ai découvert",
+"as découvert",
+"a découvert",
+"avons découvert",
+"avez découvert",
+"ont découvert"
+],
+"imparfait": [
+"découvrais",
+"découvrais",
+"découvrait",
+"découvrions",
+"découvriez",
+"découvraient"
+],
+"plus-que-parfait": [
+"avais découvert",
+"avais découvert",
+"avait découvert",
+"avions découvert",
+"aviez découvert",
+"avaient découvert"
+],
+"futur simple": [
+"découvrirai",
+"découvriras",
+"découvrira",
+"découvrirons",
+"découvrirez",
+"découvriront"
+],
+"conditionnel présent": [
+"découvrirais",
+"découvrirais",
+"découvrirait",
+"découvririons",
+"découvririez",
+"découvriraient"
+],
+"subjonctif présent": [
+"découvre",
+"découvres",
+"découvre",
+"découvrions",
+"découvriez",
+"découvrent"
+]
+}
+},
+{
+"inf": "recevoir",
+"en": "to receive",
+"top": false,
+"t": {
+"présent": [
+"reçois",
+"reçois",
+"reçoit",
+"recevons",
+"recevez",
+"reçoivent"
+],
+"passé composé": [
+"ai reçu",
+"as reçu",
+"a reçu",
+"avons reçu",
+"avez reçu",
+"ont reçu"
+],
+"imparfait": [
+"recevais",
+"recevais",
+"recevait",
+"recevions",
+"receviez",
+"recevaient"
+],
+"plus-que-parfait": [
+"avais reçu",
+"avais reçu",
+"avait reçu",
+"avions reçu",
+"aviez reçu",
+"avaient reçu"
+],
+"futur simple": [
+"recevrai",
+"recevras",
+"recevra",
+"recevrons",
+"recevrez",
+"recevront"
+],
+"conditionnel présent": [
+"recevrais",
+"recevrais",
+"recevrait",
+"recevrions",
+"recevriez",
+"recevraient"
+],
+"subjonctif présent": [
+"reçoive",
+"reçoives",
+"reçoive",
+"recevions",
+"receviez",
+"reçoivent"
+]
+}
+},
+{
+"inf": "conduire",
+"en": "to drive",
+"top": false,
+"t": {
+"présent": [
+"conduis",
+"conduis",
+"conduit",
+"conduisons",
+"conduisez",
+"conduisent"
+],
+"passé composé": [
+"ai conduit",
+"as conduit",
+"a conduit",
+"avons conduit",
+"avez conduit",
+"ont conduit"
+],
+"imparfait": [
+"conduisais",
+"conduisais",
+"conduisait",
+"conduisions",
+"conduisiez",
+"conduisaient"
+],
+"plus-que-parfait": [
+"avais conduit",
+"avais conduit",
+"avait conduit",
+"avions conduit",
+"aviez conduit",
+"avaient conduit"
+],
+"futur simple": [
+"conduirai",
+"conduiras",
+"conduira",
+"conduirons",
+"conduirez",
+"conduiront"
+],
+"conditionnel présent": [
+"conduirais",
+"conduirais",
+"conduirait",
+"conduirions",
+"conduiriez",
+"conduiraient"
+],
+"subjonctif présent": [
+"conduise",
+"conduises",
+"conduise",
+"conduisions",
+"conduisiez",
+"conduisent"
+]
+}
+},
+{
+"inf": "construire",
+"en": "to build",
+"top": false,
+"t": {
+"présent": [
+"construis",
+"construis",
+"construit",
+"construisons",
+"construisez",
+"construisent"
+],
+"passé composé": [
+"ai construit",
+"as construit",
+"a construit",
+"avons construit",
+"avez construit",
+"ont construit"
+],
+"imparfait": [
+"construisais",
+"construisais",
+"construisait",
+"construisions",
+"construisiez",
+"construisaient"
+],
+"plus-que-parfait": [
+"avais construit",
+"avais construit",
+"avait construit",
+"avions construit",
+"aviez construit",
+"avaient construit"
+],
+"futur simple": [
+"construirai",
+"construiras",
+"construira",
+"construirons",
+"construirez",
+"construiront"
+],
+"conditionnel présent": [
+"construirais",
+"construirais",
+"construirait",
+"construirions",
+"construiriez",
+"construiraient"
+],
+"subjonctif présent": [
+"construise",
+"construises",
+"construise",
+"construisions",
+"construisiez",
+"construisent"
+]
+}
+},
+{
+"inf": "courir",
+"en": "to run",
+"top": false,
+"t": {
+"présent": [
+"cours",
+"cours",
+"court",
+"courons",
+"courez",
+"courent"
+],
+"passé composé": [
+"ai couru",
+"as couru",
+"a couru",
+"avons couru",
+"avez couru",
+"ont couru"
+],
+"imparfait": [
+"courais",
+"courais",
+"courait",
+"courions",
+"couriez",
+"couraient"
+],
+"plus-que-parfait": [
+"avais couru",
+"avais couru",
+"avait couru",
+"avions couru",
+"aviez couru",
+"avaient couru"
+],
+"futur simple": [
+"courrai",
+"courras",
+"courra",
+"courrons",
+"courrez",
+"courront"
+],
+"conditionnel présent": [
+"courrais",
+"courrais",
+"courrait",
+"courrions",
+"courriez",
+"courraient"
+],
+"subjonctif présent": [
+"coure",
+"coures",
+"coure",
+"courions",
+"couriez",
+"courent"
+]
+}
+},
+{
+"inf": "manger",
+"en": "to eat",
+"top": true,
+"t": {
+"présent": [
+"mange",
+"manges",
+"mange",
+"mangeons",
+"mangez",
+"mangent"
+],
+"passé composé": [
+"ai mangé",
+"as mangé",
+"a mangé",
+"avons mangé",
+"avez mangé",
+"ont mangé"
+],
+"imparfait": [
+"mangeais",
+"mangeais",
+"mangeait",
+"mangions",
+"mangiez",
+"mangeaient"
+],
+"plus-que-parfait": [
+"avais mangé",
+"avais mangé",
+"avait mangé",
+"avions mangé",
+"aviez mangé",
+"avaient mangé"
+],
+"futur simple": [
+"mangerai",
+"mangeras",
+"mangera",
+"mangerons",
+"mangerez",
+"mangeront"
+],
+"conditionnel présent": [
+"mangerais",
+"mangerais",
+"mangerait",
+"mangerions",
+"mangeriez",
+"mangeraient"
+],
+"subjonctif présent": [
+"mange",
+"manges",
+"mange",
+"mangions",
+"mangiez",
+"mangent"
+]
+}
+},
+{
+"inf": "voyager",
+"en": "to travel",
+"top": false,
+"t": {
+"présent": [
+"voyage",
+"voyages",
+"voyage",
+"voyageons",
+"voyagez",
+"voyagent"
+],
+"passé composé": [
+"ai voyagé",
+"as voyagé",
+"a voyagé",
+"avons voyagé",
+"avez voyagé",
+"ont voyagé"
+],
+"imparfait": [
+"voyageais",
+"voyageais",
+"voyageait",
+"voyagions",
+"voyagiez",
+"voyageaient"
+],
+"plus-que-parfait": [
+"avais voyagé",
+"avais voyagé",
+"avait voyagé",
+"avions voyagé",
+"aviez voyagé",
+"avaient voyagé"
+],
+"futur simple": [
+"voyagerai",
+"voyageras",
+"voyagera",
+"voyagerons",
+"voyagerez",
+"voyageront"
+],
+"conditionnel présent": [
+"voyagerais",
+"voyagerais",
+"voyagerait",
+"voyagerions",
+"voyageriez",
+"voyageraient"
+],
+"subjonctif présent": [
+"voyage",
+"voyages",
+"voyage",
+"voyagions",
+"voyagiez",
+"voyagent"
+]
+}
+},
+{
+"inf": "commencer",
+"en": "to begin",
+"top": true,
+"t": {
+"présent": [
+"commence",
+"commences",
+"commence",
+"commençons",
+"commencez",
+"commencent"
+],
+"passé composé": [
+"ai commencé",
+"as commencé",
+"a commencé",
+"avons commencé",
+"avez commencé",
+"ont commencé"
+],
+"imparfait": [
+"commençais",
+"commençais",
+"commençait",
+"commencions",
+"commenciez",
+"commençaient"
+],
+"plus-que-parfait": [
+"avais commencé",
+"avais commencé",
+"avait commencé",
+"avions commencé",
+"aviez commencé",
+"avaient commencé"
+],
+"futur simple": [
+"commencerai",
+"commenceras",
+"commencera",
+"commencerons",
+"commencerez",
+"commenceront"
+],
+"conditionnel présent": [
+"commencerais",
+"commencerais",
+"commencerait",
+"commencerions",
+"commenceriez",
+"commenceraient"
+],
+"subjonctif présent": [
+"commence",
+"commences",
+"commence",
+"commencions",
+"commenciez",
+"commencent"
+]
+}
+},
+{
+"inf": "acheter",
+"en": "to buy",
+"top": true,
+"t": {
+"présent": [
+"achète",
+"achètes",
+"achète",
+"achetons",
+"achetez",
+"achètent"
+],
+"passé composé": [
+"ai acheté",
+"as acheté",
+"a acheté",
+"avons acheté",
+"avez acheté",
+"ont acheté"
+],
+"imparfait": [
+"achetais",
+"achetais",
+"achetait",
+"achetions",
+"achetiez",
+"achetaient"
+],
+"plus-que-parfait": [
+"avais acheté",
+"avais acheté",
+"avait acheté",
+"avions acheté",
+"aviez acheté",
+"avaient acheté"
+],
+"futur simple": [
+"achèterai",
+"achèteras",
+"achètera",
+"achèterons",
+"achèterez",
+"achèteront"
+],
+"conditionnel présent": [
+"achèterais",
+"achèterais",
+"achèterait",
+"achèterions",
+"achèteriez",
+"achèteraient"
+],
+"subjonctif présent": [
+"achète",
+"achètes",
+"achète",
+"achetions",
+"achetiez",
+"achètent"
+]
+}
+},
+{
+"inf": "préférer",
+"en": "to prefer",
+"top": false,
+"t": {
+"présent": [
+"préfère",
+"préfères",
+"préfère",
+"préférons",
+"préférez",
+"préfèrent"
+],
+"passé composé": [
+"ai préféré",
+"as préféré",
+"a préféré",
+"avons préféré",
+"avez préféré",
+"ont préféré"
+],
+"imparfait": [
+"préférais",
+"préférais",
+"préférait",
+"préférions",
+"préfériez",
+"préféraient"
+],
+"plus-que-parfait": [
+"avais préféré",
+"avais préféré",
+"avait préféré",
+"avions préféré",
+"aviez préféré",
+"avaient préféré"
+],
+"futur simple": [
+"préférerai",
+"préféreras",
+"préférera",
+"préférerons",
+"préférerez",
+"préféreront"
+],
+"conditionnel présent": [
+"préférerais",
+"préférerais",
+"préférerait",
+"préférerions",
+"préféreriez",
+"préféreraient"
+],
+"subjonctif présent": [
+"préfère",
+"préfères",
+"préfère",
+"préférions",
+"préfériez",
+"préfèrent"
+]
+}
+},
+{
+"inf": "appeler",
+"en": "to call",
+"top": false,
+"t": {
+"présent": [
+"appelle",
+"appelles",
+"appelle",
+"appelons",
+"appelez",
+"appellent"
+],
+"passé composé": [
+"ai appelé",
+"as appelé",
+"a appelé",
+"avons appelé",
+"avez appelé",
+"ont appelé"
+],
+"imparfait": [
+"appelais",
+"appelais",
+"appelait",
+"appelions",
+"appeliez",
+"appelaient"
+],
+"plus-que-parfait": [
+"avais appelé",
+"avais appelé",
+"avait appelé",
+"avions appelé",
+"aviez appelé",
+"avaient appelé"
+],
+"futur simple": [
+"appellerai",
+"appelleras",
+"appellera",
+"appellerons",
+"appellerez",
+"appelleront"
+],
+"conditionnel présent": [
+"appellerais",
+"appellerais",
+"appellerait",
+"appellerions",
+"appelleriez",
+"appelleraient"
+],
+"subjonctif présent": [
+"appelle",
+"appelles",
+"appelle",
+"appelions",
+"appeliez",
+"appellent"
+]
+}
+},
+{
+"inf": "envoyer",
+"en": "to send",
+"top": false,
+"t": {
+"présent": [
+"envoie",
+"envoies",
+"envoie",
+"envoyons",
+"envoyez",
+"envoient"
+],
+"passé composé": [
+"ai envoyé",
+"as envoyé",
+"a envoyé",
+"avons envoyé",
+"avez envoyé",
+"ont envoyé"
+],
+"imparfait": [
+"envoyais",
+"envoyais",
+"envoyait",
+"envoyions",
+"envoyiez",
+"envoyaient"
+],
+"plus-que-parfait": [
+"avais envoyé",
+"avais envoyé",
+"avait envoyé",
+"avions envoyé",
+"aviez envoyé",
+"avaient envoyé"
+],
+"futur simple": [
+"enverrai",
+"enverras",
+"enverra",
+"enverrons",
+"enverrez",
+"enverront"
+],
+"conditionnel présent": [
+"enverrais",
+"enverrais",
+"enverrait",
+"enverrions",
+"enverriez",
+"enverraient"
+],
+"subjonctif présent": [
+"envoie",
+"envoies",
+"envoie",
+"envoyions",
+"envoyiez",
+"envoient"
+]
+}
+},
+{
+"inf": "parler",
+"en": "to speak",
+"top": true,
+"t": {
+"présent": [
+"parle",
+"parles",
+"parle",
+"parlons",
+"parlez",
+"parlent"
+],
+"passé composé": [
+"ai parlé",
+"as parlé",
+"a parlé",
+"avons parlé",
+"avez parlé",
+"ont parlé"
+],
+"imparfait": [
+"parlais",
+"parlais",
+"parlait",
+"parlions",
+"parliez",
+"parlaient"
+],
+"plus-que-parfait": [
+"avais parlé",
+"avais parlé",
+"avait parlé",
+"avions parlé",
+"aviez parlé",
+"avaient parlé"
+],
+"futur simple": [
+"parlerai",
+"parleras",
+"parlera",
+"parlerons",
+"parlerez",
+"parleront"
+],
+"conditionnel présent": [
+"parlerais",
+"parlerais",
+"parlerait",
+"parlerions",
+"parleriez",
+"parleraient"
+],
+"subjonctif présent": [
+"parle",
+"parles",
+"parle",
+"parlions",
+"parliez",
+"parlent"
+]
+}
+},
+{
+"inf": "aimer",
+"en": "to like / love",
+"top": true,
+"t": {
+"présent": [
+"aime",
+"aimes",
+"aime",
+"aimons",
+"aimez",
+"aiment"
+],
+"passé composé": [
+"ai aimé",
+"as aimé",
+"a aimé",
+"avons aimé",
+"avez aimé",
+"ont aimé"
+],
+"imparfait": [
+"aimais",
+"aimais",
+"aimait",
+"aimions",
+"aimiez",
+"aimaient"
+],
+"plus-que-parfait": [
+"avais aimé",
+"avais aimé",
+"avait aimé",
+"avions aimé",
+"aviez aimé",
+"avaient aimé"
+],
+"futur simple": [
+"aimerai",
+"aimeras",
+"aimera",
+"aimerons",
+"aimerez",
+"aimeront"
+],
+"conditionnel présent": [
+"aimerais",
+"aimerais",
+"aimerait",
+"aimerions",
+"aimeriez",
+"aimeraient"
+],
+"subjonctif présent": [
+"aime",
+"aimes",
+"aime",
+"aimions",
+"aimiez",
+"aiment"
+]
+}
+},
+{
+"inf": "travailler",
+"en": "to work",
+"top": true,
+"t": {
+"présent": [
+"travaille",
+"travailles",
+"travaille",
+"travaillons",
+"travaillez",
+"travaillent"
+],
+"passé composé": [
+"ai travaillé",
+"as travaillé",
+"a travaillé",
+"avons travaillé",
+"avez travaillé",
+"ont travaillé"
+],
+"imparfait": [
+"travaillais",
+"travaillais",
+"travaillait",
+"travaillions",
+"travailliez",
+"travaillaient"
+],
+"plus-que-parfait": [
+"avais travaillé",
+"avais travaillé",
+"avait travaillé",
+"avions travaillé",
+"aviez travaillé",
+"avaient travaillé"
+],
+"futur simple": [
+"travaillerai",
+"travailleras",
+"travaillera",
+"travaillerons",
+"travaillerez",
+"travailleront"
+],
+"conditionnel présent": [
+"travaillerais",
+"travaillerais",
+"travaillerait",
+"travaillerions",
+"travailleriez",
+"travailleraient"
+],
+"subjonctif présent": [
+"travaille",
+"travailles",
+"travaille",
+"travaillions",
+"travailliez",
+"travaillent"
+]
+}
+},
+{
+"inf": "habiter",
+"en": "to live (somewhere)",
+"top": true,
+"t": {
+"présent": [
+"habite",
+"habites",
+"habite",
+"habitons",
+"habitez",
+"habitent"
+],
+"passé composé": [
+"ai habité",
+"as habité",
+"a habité",
+"avons habité",
+"avez habité",
+"ont habité"
+],
+"imparfait": [
+"habitais",
+"habitais",
+"habitait",
+"habitions",
+"habitiez",
+"habitaient"
+],
+"plus-que-parfait": [
+"avais habité",
+"avais habité",
+"avait habité",
+"avions habité",
+"aviez habité",
+"avaient habité"
+],
+"futur simple": [
+"habiterai",
+"habiteras",
+"habitera",
+"habiterons",
+"habiterez",
+"habiteront"
+],
+"conditionnel présent": [
+"habiterais",
+"habiterais",
+"habiterait",
+"habiterions",
+"habiteriez",
+"habiteraient"
+],
+"subjonctif présent": [
+"habite",
+"habites",
+"habite",
+"habitions",
+"habitiez",
+"habitent"
+]
+}
+},
+{
+"inf": "étudier",
+"en": "to study",
+"top": false,
+"t": {
+"présent": [
+"étudie",
+"étudies",
+"étudie",
+"étudions",
+"étudiez",
+"étudient"
+],
+"passé composé": [
+"ai étudié",
+"as étudié",
+"a étudié",
+"avons étudié",
+"avez étudié",
+"ont étudié"
+],
+"imparfait": [
+"étudiais",
+"étudiais",
+"étudiait",
+"étudiions",
+"étudiiez",
+"étudiaient"
+],
+"plus-que-parfait": [
+"avais étudié",
+"avais étudié",
+"avait étudié",
+"avions étudié",
+"aviez étudié",
+"avaient étudié"
+],
+"futur simple": [
+"étudierai",
+"étudieras",
+"étudiera",
+"étudierons",
+"étudierez",
+"étudieront"
+],
+"conditionnel présent": [
+"étudierais",
+"étudierais",
+"étudierait",
+"étudierions",
+"étudieriez",
+"étudieraient"
+],
+"subjonctif présent": [
+"étudie",
+"étudies",
+"étudie",
+"étudiions",
+"étudiiez",
+"étudient"
+]
+}
+},
+{
+"inf": "regarder",
+"en": "to watch",
+"top": false,
+"t": {
+"présent": [
+"regarde",
+"regardes",
+"regarde",
+"regardons",
+"regardez",
+"regardent"
+],
+"passé composé": [
+"ai regardé",
+"as regardé",
+"a regardé",
+"avons regardé",
+"avez regardé",
+"ont regardé"
+],
+"imparfait": [
+"regardais",
+"regardais",
+"regardait",
+"regardions",
+"regardiez",
+"regardaient"
+],
+"plus-que-parfait": [
+"avais regardé",
+"avais regardé",
+"avait regardé",
+"avions regardé",
+"aviez regardé",
+"avaient regardé"
+],
+"futur simple": [
+"regarderai",
+"regarderas",
+"regardera",
+"regarderons",
+"regarderez",
+"regarderont"
+],
+"conditionnel présent": [
+"regarderais",
+"regarderais",
+"regarderait",
+"regarderions",
+"regarderiez",
+"regarderaient"
+],
+"subjonctif présent": [
+"regarde",
+"regardes",
+"regarde",
+"regardions",
+"regardiez",
+"regardent"
+]
+}
+},
+{
+"inf": "écouter",
+"en": "to listen",
+"top": false,
+"t": {
+"présent": [
+"écoute",
+"écoutes",
+"écoute",
+"écoutons",
+"écoutez",
+"écoutent"
+],
+"passé composé": [
+"ai écouté",
+"as écouté",
+"a écouté",
+"avons écouté",
+"avez écouté",
+"ont écouté"
+],
+"imparfait": [
+"écoutais",
+"écoutais",
+"écoutait",
+"écoutions",
+"écoutiez",
+"écoutaient"
+],
+"plus-que-parfait": [
+"avais écouté",
+"avais écouté",
+"avait écouté",
+"avions écouté",
+"aviez écouté",
+"avaient écouté"
+],
+"futur simple": [
+"écouterai",
+"écouteras",
+"écoutera",
+"écouterons",
+"écouterez",
+"écouteront"
+],
+"conditionnel présent": [
+"écouterais",
+"écouterais",
+"écouterait",
+"écouterions",
+"écouteriez",
+"écouteraient"
+],
+"subjonctif présent": [
+"écoute",
+"écoutes",
+"écoute",
+"écoutions",
+"écoutiez",
+"écoutent"
+]
+}
+},
+{
+"inf": "chercher",
+"en": "to look for",
+"top": false,
+"t": {
+"présent": [
+"cherche",
+"cherches",
+"cherche",
+"cherchons",
+"cherchez",
+"cherchent"
+],
+"passé composé": [
+"ai cherché",
+"as cherché",
+"a cherché",
+"avons cherché",
+"avez cherché",
+"ont cherché"
+],
+"imparfait": [
+"cherchais",
+"cherchais",
+"cherchait",
+"cherchions",
+"cherchiez",
+"cherchaient"
+],
+"plus-que-parfait": [
+"avais cherché",
+"avais cherché",
+"avait cherché",
+"avions cherché",
+"aviez cherché",
+"avaient cherché"
+],
+"futur simple": [
+"chercherai",
+"chercheras",
+"cherchera",
+"chercherons",
+"chercherez",
+"chercheront"
+],
+"conditionnel présent": [
+"chercherais",
+"chercherais",
+"chercherait",
+"chercherions",
+"chercheriez",
+"chercheraient"
+],
+"subjonctif présent": [
+"cherche",
+"cherches",
+"cherche",
+"cherchions",
+"cherchiez",
+"cherchent"
+]
+}
+},
+{
+"inf": "trouver",
+"en": "to find",
+"top": true,
+"t": {
+"présent": [
+"trouve",
+"trouves",
+"trouve",
+"trouvons",
+"trouvez",
+"trouvent"
+],
+"passé composé": [
+"ai trouvé",
+"as trouvé",
+"a trouvé",
+"avons trouvé",
+"avez trouvé",
+"ont trouvé"
+],
+"imparfait": [
+"trouvais",
+"trouvais",
+"trouvait",
+"trouvions",
+"trouviez",
+"trouvaient"
+],
+"plus-que-parfait": [
+"avais trouvé",
+"avais trouvé",
+"avait trouvé",
+"avions trouvé",
+"aviez trouvé",
+"avaient trouvé"
+],
+"futur simple": [
+"trouverai",
+"trouveras",
+"trouvera",
+"trouverons",
+"trouverez",
+"trouveront"
+],
+"conditionnel présent": [
+"trouverais",
+"trouverais",
+"trouverait",
+"trouverions",
+"trouveriez",
+"trouveraient"
+],
+"subjonctif présent": [
+"trouve",
+"trouves",
+"trouve",
+"trouvions",
+"trouviez",
+"trouvent"
+]
+}
+},
+{
+"inf": "donner",
+"en": "to give",
+"top": false,
+"t": {
+"présent": [
+"donne",
+"donnes",
+"donne",
+"donnons",
+"donnez",
+"donnent"
+],
+"passé composé": [
+"ai donné",
+"as donné",
+"a donné",
+"avons donné",
+"avez donné",
+"ont donné"
+],
+"imparfait": [
+"donnais",
+"donnais",
+"donnait",
+"donnions",
+"donniez",
+"donnaient"
+],
+"plus-que-parfait": [
+"avais donné",
+"avais donné",
+"avait donné",
+"avions donné",
+"aviez donné",
+"avaient donné"
+],
+"futur simple": [
+"donnerai",
+"donneras",
+"donnera",
+"donnerons",
+"donnerez",
+"donneront"
+],
+"conditionnel présent": [
+"donnerais",
+"donnerais",
+"donnerait",
+"donnerions",
+"donneriez",
+"donneraient"
+],
+"subjonctif présent": [
+"donne",
+"donnes",
+"donne",
+"donnions",
+"donniez",
+"donnent"
+]
+}
+},
+{
+"inf": "demander",
+"en": "to ask",
+"top": false,
+"t": {
+"présent": [
+"demande",
+"demandes",
+"demande",
+"demandons",
+"demandez",
+"demandent"
+],
+"passé composé": [
+"ai demandé",
+"as demandé",
+"a demandé",
+"avons demandé",
+"avez demandé",
+"ont demandé"
+],
+"imparfait": [
+"demandais",
+"demandais",
+"demandait",
+"demandions",
+"demandiez",
+"demandaient"
+],
+"plus-que-parfait": [
+"avais demandé",
+"avais demandé",
+"avait demandé",
+"avions demandé",
+"aviez demandé",
+"avaient demandé"
+],
+"futur simple": [
+"demanderai",
+"demanderas",
+"demandera",
+"demanderons",
+"demanderez",
+"demanderont"
+],
+"conditionnel présent": [
+"demanderais",
+"demanderais",
+"demanderait",
+"demanderions",
+"demanderiez",
+"demanderaient"
+],
+"subjonctif présent": [
+"demande",
+"demandes",
+"demande",
+"demandions",
+"demandiez",
+"demandent"
+]
+}
+},
+{
+"inf": "penser",
+"en": "to think",
+"top": true,
+"t": {
+"présent": [
+"pense",
+"penses",
+"pense",
+"pensons",
+"pensez",
+"pensent"
+],
+"passé composé": [
+"ai pensé",
+"as pensé",
+"a pensé",
+"avons pensé",
+"avez pensé",
+"ont pensé"
+],
+"imparfait": [
+"pensais",
+"pensais",
+"pensait",
+"pensions",
+"pensiez",
+"pensaient"
+],
+"plus-que-parfait": [
+"avais pensé",
+"avais pensé",
+"avait pensé",
+"avions pensé",
+"aviez pensé",
+"avaient pensé"
+],
+"futur simple": [
+"penserai",
+"penseras",
+"pensera",
+"penserons",
+"penserez",
+"penseront"
+],
+"conditionnel présent": [
+"penserais",
+"penserais",
+"penserait",
+"penserions",
+"penseriez",
+"penseraient"
+],
+"subjonctif présent": [
+"pense",
+"penses",
+"pense",
+"pensions",
+"pensiez",
+"pensent"
+]
+}
+},
+{
+"inf": "jouer",
+"en": "to play",
+"top": false,
+"t": {
+"présent": [
+"joue",
+"joues",
+"joue",
+"jouons",
+"jouez",
+"jouent"
+],
+"passé composé": [
+"ai joué",
+"as joué",
+"a joué",
+"avons joué",
+"avez joué",
+"ont joué"
+],
+"imparfait": [
+"jouais",
+"jouais",
+"jouait",
+"jouions",
+"jouiez",
+"jouaient"
+],
+"plus-que-parfait": [
+"avais joué",
+"avais joué",
+"avait joué",
+"avions joué",
+"aviez joué",
+"avaient joué"
+],
+"futur simple": [
+"jouerai",
+"joueras",
+"jouera",
+"jouerons",
+"jouerez",
+"joueront"
+],
+"conditionnel présent": [
+"jouerais",
+"jouerais",
+"jouerait",
+"jouerions",
+"joueriez",
+"joueraient"
+],
+"subjonctif présent": [
+"joue",
+"joues",
+"joue",
+"jouions",
+"jouiez",
+"jouent"
+]
+}
+},
+{
+"inf": "utiliser",
+"en": "to use",
+"top": false,
+"t": {
+"présent": [
+"utilise",
+"utilises",
+"utilise",
+"utilisons",
+"utilisez",
+"utilisent"
+],
+"passé composé": [
+"ai utilisé",
+"as utilisé",
+"a utilisé",
+"avons utilisé",
+"avez utilisé",
+"ont utilisé"
+],
+"imparfait": [
+"utilisais",
+"utilisais",
+"utilisait",
+"utilisions",
+"utilisiez",
+"utilisaient"
+],
+"plus-que-parfait": [
+"avais utilisé",
+"avais utilisé",
+"avait utilisé",
+"avions utilisé",
+"aviez utilisé",
+"avaient utilisé"
+],
+"futur simple": [
+"utiliserai",
+"utiliseras",
+"utilisera",
+"utiliserons",
+"utiliserez",
+"utiliseront"
+],
+"conditionnel présent": [
+"utiliserais",
+"utiliserais",
+"utiliserait",
+"utiliserions",
+"utiliseriez",
+"utiliseraient"
+],
+"subjonctif présent": [
+"utilise",
+"utilises",
+"utilise",
+"utilisions",
+"utilisiez",
+"utilisent"
+]
+}
+},
+{
+"inf": "expliquer",
+"en": "to explain",
+"top": false,
+"t": {
+"présent": [
+"explique",
+"expliques",
+"explique",
+"expliquons",
+"expliquez",
+"expliquent"
+],
+"passé composé": [
+"ai expliqué",
+"as expliqué",
+"a expliqué",
+"avons expliqué",
+"avez expliqué",
+"ont expliqué"
+],
+"imparfait": [
+"expliquais",
+"expliquais",
+"expliquait",
+"expliquions",
+"expliquiez",
+"expliquaient"
+],
+"plus-que-parfait": [
+"avais expliqué",
+"avais expliqué",
+"avait expliqué",
+"avions expliqué",
+"aviez expliqué",
+"avaient expliqué"
+],
+"futur simple": [
+"expliquerai",
+"expliqueras",
+"expliquera",
+"expliquerons",
+"expliquerez",
+"expliqueront"
+],
+"conditionnel présent": [
+"expliquerais",
+"expliquerais",
+"expliquerait",
+"expliquerions",
+"expliqueriez",
+"expliqueraient"
+],
+"subjonctif présent": [
+"explique",
+"expliques",
+"explique",
+"expliquions",
+"expliquiez",
+"expliquent"
+]
+}
+},
+{
+"inf": "oublier",
+"en": "to forget",
+"top": false,
+"t": {
+"présent": [
+"oublie",
+"oublies",
+"oublie",
+"oublions",
+"oubliez",
+"oublient"
+],
+"passé composé": [
+"ai oublié",
+"as oublié",
+"a oublié",
+"avons oublié",
+"avez oublié",
+"ont oublié"
+],
+"imparfait": [
+"oubliais",
+"oubliais",
+"oubliait",
+"oubliions",
+"oubliiez",
+"oubliaient"
+],
+"plus-que-parfait": [
+"avais oublié",
+"avais oublié",
+"avait oublié",
+"avions oublié",
+"aviez oublié",
+"avaient oublié"
+],
+"futur simple": [
+"oublierai",
+"oublieras",
+"oubliera",
+"oublierons",
+"oublierez",
+"oublieront"
+],
+"conditionnel présent": [
+"oublierais",
+"oublierais",
+"oublierait",
+"oublierions",
+"oublieriez",
+"oublieraient"
+],
+"subjonctif présent": [
+"oublie",
+"oublies",
+"oublie",
+"oubliions",
+"oubliiez",
+"oublient"
+]
+}
+},
+{
+"inf": "montrer",
+"en": "to show",
+"top": false,
+"t": {
+"présent": [
+"montre",
+"montres",
+"montre",
+"montrons",
+"montrez",
+"montrent"
+],
+"passé composé": [
+"ai montré",
+"as montré",
+"a montré",
+"avons montré",
+"avez montré",
+"ont montré"
+],
+"imparfait": [
+"montrais",
+"montrais",
+"montrait",
+"montrions",
+"montriez",
+"montraient"
+],
+"plus-que-parfait": [
+"avais montré",
+"avais montré",
+"avait montré",
+"avions montré",
+"aviez montré",
+"avaient montré"
+],
+"futur simple": [
+"montrerai",
+"montreras",
+"montrera",
+"montrerons",
+"montrerez",
+"montreront"
+],
+"conditionnel présent": [
+"montrerais",
+"montrerais",
+"montrerait",
+"montrerions",
+"montreriez",
+"montreraient"
+],
+"subjonctif présent": [
+"montre",
+"montres",
+"montre",
+"montrions",
+"montriez",
+"montrent"
+]
+}
+},
+{
+"inf": "porter",
+"en": "to wear / carry",
+"top": false,
+"t": {
+"présent": [
+"porte",
+"portes",
+"porte",
+"portons",
+"portez",
+"portent"
+],
+"passé composé": [
+"ai porté",
+"as porté",
+"a porté",
+"avons porté",
+"avez porté",
+"ont porté"
+],
+"imparfait": [
+"portais",
+"portais",
+"portait",
+"portions",
+"portiez",
+"portaient"
+],
+"plus-que-parfait": [
+"avais porté",
+"avais porté",
+"avait porté",
+"avions porté",
+"aviez porté",
+"avaient porté"
+],
+"futur simple": [
+"porterai",
+"porteras",
+"portera",
+"porterons",
+"porterez",
+"porteront"
+],
+"conditionnel présent": [
+"porterais",
+"porterais",
+"porterait",
+"porterions",
+"porteriez",
+"porteraient"
+],
+"subjonctif présent": [
+"porte",
+"portes",
+"porte",
+"portions",
+"portiez",
+"portent"
+]
+}
+},
+{
+"inf": "préparer",
+"en": "to prepare",
+"top": false,
+"t": {
+"présent": [
+"prépare",
+"prépares",
+"prépare",
+"préparons",
+"préparez",
+"préparent"
+],
+"passé composé": [
+"ai préparé",
+"as préparé",
+"a préparé",
+"avons préparé",
+"avez préparé",
+"ont préparé"
+],
+"imparfait": [
+"préparais",
+"préparais",
+"préparait",
+"préparions",
+"prépariez",
+"préparaient"
+],
+"plus-que-parfait": [
+"avais préparé",
+"avais préparé",
+"avait préparé",
+"avions préparé",
+"aviez préparé",
+"avaient préparé"
+],
+"futur simple": [
+"préparerai",
+"prépareras",
+"préparera",
+"préparerons",
+"préparerez",
+"prépareront"
+],
+"conditionnel présent": [
+"préparerais",
+"préparerais",
+"préparerait",
+"préparerions",
+"prépareriez",
+"prépareraient"
+],
+"subjonctif présent": [
+"prépare",
+"prépares",
+"prépare",
+"préparions",
+"prépariez",
+"préparent"
+]
+}
+},
+{
+"inf": "visiter",
+"en": "to visit (a place)",
+"top": false,
+"t": {
+"présent": [
+"visite",
+"visites",
+"visite",
+"visitons",
+"visitez",
+"visitent"
+],
+"passé composé": [
+"ai visité",
+"as visité",
+"a visité",
+"avons visité",
+"avez visité",
+"ont visité"
+],
+"imparfait": [
+"visitais",
+"visitais",
+"visitait",
+"visitions",
+"visitiez",
+"visitaient"
+],
+"plus-que-parfait": [
+"avais visité",
+"avais visité",
+"avait visité",
+"avions visité",
+"aviez visité",
+"avaient visité"
+],
+"futur simple": [
+"visiterai",
+"visiteras",
+"visitera",
+"visiterons",
+"visiterez",
+"visiteront"
+],
+"conditionnel présent": [
+"visiterais",
+"visiterais",
+"visiterait",
+"visiterions",
+"visiteriez",
+"visiteraient"
+],
+"subjonctif présent": [
+"visite",
+"visites",
+"visite",
+"visitions",
+"visitiez",
+"visitent"
+]
+}
+},
+{
+"inf": "louer",
+"en": "to rent",
+"top": false,
+"t": {
+"présent": [
+"loue",
+"loues",
+"loue",
+"louons",
+"louez",
+"louent"
+],
+"passé composé": [
+"ai loué",
+"as loué",
+"a loué",
+"avons loué",
+"avez loué",
+"ont loué"
+],
+"imparfait": [
+"louais",
+"louais",
+"louait",
+"louions",
+"louiez",
+"louaient"
+],
+"plus-que-parfait": [
+"avais loué",
+"avais loué",
+"avait loué",
+"avions loué",
+"aviez loué",
+"avaient loué"
+],
+"futur simple": [
+"louerai",
+"loueras",
+"louera",
+"louerons",
+"louerez",
+"loueront"
+],
+"conditionnel présent": [
+"louerais",
+"louerais",
+"louerait",
+"louerions",
+"loueriez",
+"loueraient"
+],
+"subjonctif présent": [
+"loue",
+"loues",
+"loue",
+"louions",
+"louiez",
+"louent"
+]
+}
+},
+{
+"inf": "décider",
+"en": "to decide",
+"top": false,
+"t": {
+"présent": [
+"décide",
+"décides",
+"décide",
+"décidons",
+"décidez",
+"décident"
+],
+"passé composé": [
+"ai décidé",
+"as décidé",
+"a décidé",
+"avons décidé",
+"avez décidé",
+"ont décidé"
+],
+"imparfait": [
+"décidais",
+"décidais",
+"décidait",
+"décidions",
+"décidiez",
+"décidaient"
+],
+"plus-que-parfait": [
+"avais décidé",
+"avais décidé",
+"avait décidé",
+"avions décidé",
+"aviez décidé",
+"avaient décidé"
+],
+"futur simple": [
+"déciderai",
+"décideras",
+"décidera",
+"déciderons",
+"déciderez",
+"décideront"
+],
+"conditionnel présent": [
+"déciderais",
+"déciderais",
+"déciderait",
+"déciderions",
+"décideriez",
+"décideraient"
+],
+"subjonctif présent": [
+"décide",
+"décides",
+"décide",
+"décidions",
+"décidiez",
+"décident"
+]
+}
+},
+{
+"inf": "continuer",
+"en": "to continue",
+"top": false,
+"t": {
+"présent": [
+"continue",
+"continues",
+"continue",
+"continuons",
+"continuez",
+"continuent"
+],
+"passé composé": [
+"ai continué",
+"as continué",
+"a continué",
+"avons continué",
+"avez continué",
+"ont continué"
+],
+"imparfait": [
+"continuais",
+"continuais",
+"continuait",
+"continuions",
+"continuiez",
+"continuaient"
+],
+"plus-que-parfait": [
+"avais continué",
+"avais continué",
+"avait continué",
+"avions continué",
+"aviez continué",
+"avaient continué"
+],
+"futur simple": [
+"continuerai",
+"continueras",
+"continuera",
+"continuerons",
+"continuerez",
+"continueront"
+],
+"conditionnel présent": [
+"continuerais",
+"continuerais",
+"continuerait",
+"continuerions",
+"continueriez",
+"continueraient"
+],
+"subjonctif présent": [
+"continue",
+"continues",
+"continue",
+"continuions",
+"continuiez",
+"continuent"
+]
+}
+},
+{
+"inf": "aider",
+"en": "to help",
+"top": false,
+"t": {
+"présent": [
+"aide",
+"aides",
+"aide",
+"aidons",
+"aidez",
+"aident"
+],
+"passé composé": [
+"ai aidé",
+"as aidé",
+"a aidé",
+"avons aidé",
+"avez aidé",
+"ont aidé"
+],
+"imparfait": [
+"aidais",
+"aidais",
+"aidait",
+"aidions",
+"aidiez",
+"aidaient"
+],
+"plus-que-parfait": [
+"avais aidé",
+"avais aidé",
+"avait aidé",
+"avions aidé",
+"aviez aidé",
+"avaient aidé"
+],
+"futur simple": [
+"aiderai",
+"aideras",
+"aidera",
+"aiderons",
+"aiderez",
+"aideront"
+],
+"conditionnel présent": [
+"aiderais",
+"aiderais",
+"aiderait",
+"aiderions",
+"aideriez",
+"aideraient"
+],
+"subjonctif présent": [
+"aide",
+"aides",
+"aide",
+"aidions",
+"aidiez",
+"aident"
+]
+}
+},
+{
+"inf": "arriver",
+"en": "to arrive",
+"top": true,
+"t": {
+"présent": [
+"arrive",
+"arrives",
+"arrive",
+"arrivons",
+"arrivez",
+"arrivent"
+],
+"passé composé": [
+"suis arrivé(e)",
+"es arrivé(e)",
+"est arrivé(e)",
+"sommes arrivé(e)s",
+"êtes arrivé(e)s",
+"sont arrivé(e)s"
+],
+"imparfait": [
+"arrivais",
+"arrivais",
+"arrivait",
+"arrivions",
+"arriviez",
+"arrivaient"
+],
+"plus-que-parfait": [
+"étais arrivé(e)",
+"étais arrivé(e)",
+"était arrivé(e)",
+"étions arrivé(e)s",
+"étiez arrivé(e)s",
+"étaient arrivé(e)s"
+],
+"futur simple": [
+"arriverai",
+"arriveras",
+"arrivera",
+"arriverons",
+"arriverez",
+"arriveront"
+],
+"conditionnel présent": [
+"arriverais",
+"arriverais",
+"arriverait",
+"arriverions",
+"arriveriez",
+"arriveraient"
+],
+"subjonctif présent": [
+"arrive",
+"arrives",
+"arrive",
+"arrivions",
+"arriviez",
+"arrivent"
+]
+}
+},
+{
+"inf": "rester",
+"en": "to stay",
+"top": false,
+"t": {
+"présent": [
+"reste",
+"restes",
+"reste",
+"restons",
+"restez",
+"restent"
+],
+"passé composé": [
+"suis resté(e)",
+"es resté(e)",
+"est resté(e)",
+"sommes resté(e)s",
+"êtes resté(e)s",
+"sont resté(e)s"
+],
+"imparfait": [
+"restais",
+"restais",
+"restait",
+"restions",
+"restiez",
+"restaient"
+],
+"plus-que-parfait": [
+"étais resté(e)",
+"étais resté(e)",
+"était resté(e)",
+"étions resté(e)s",
+"étiez resté(e)s",
+"étaient resté(e)s"
+],
+"futur simple": [
+"resterai",
+"resteras",
+"restera",
+"resterons",
+"resterez",
+"resteront"
+],
+"conditionnel présent": [
+"resterais",
+"resterais",
+"resterait",
+"resterions",
+"resteriez",
+"resteraient"
+],
+"subjonctif présent": [
+"reste",
+"restes",
+"reste",
+"restions",
+"restiez",
+"restent"
+]
+}
+},
+{
+"inf": "entrer",
+"en": "to come in",
+"top": false,
+"t": {
+"présent": [
+"entre",
+"entres",
+"entre",
+"entrons",
+"entrez",
+"entrent"
+],
+"passé composé": [
+"suis entré(e)",
+"es entré(e)",
+"est entré(e)",
+"sommes entré(e)s",
+"êtes entré(e)s",
+"sont entré(e)s"
+],
+"imparfait": [
+"entrais",
+"entrais",
+"entrait",
+"entrions",
+"entriez",
+"entraient"
+],
+"plus-que-parfait": [
+"étais entré(e)",
+"étais entré(e)",
+"était entré(e)",
+"étions entré(e)s",
+"étiez entré(e)s",
+"étaient entré(e)s"
+],
+"futur simple": [
+"entrerai",
+"entreras",
+"entrera",
+"entrerons",
+"entrerez",
+"entreront"
+],
+"conditionnel présent": [
+"entrerais",
+"entrerais",
+"entrerait",
+"entrerions",
+"entreriez",
+"entreraient"
+],
+"subjonctif présent": [
+"entre",
+"entres",
+"entre",
+"entrions",
+"entriez",
+"entrent"
+]
+}
+},
+{
+"inf": "tomber",
+"en": "to fall",
+"top": false,
+"t": {
+"présent": [
+"tombe",
+"tombes",
+"tombe",
+"tombons",
+"tombez",
+"tombent"
+],
+"passé composé": [
+"suis tombé(e)",
+"es tombé(e)",
+"est tombé(e)",
+"sommes tombé(e)s",
+"êtes tombé(e)s",
+"sont tombé(e)s"
+],
+"imparfait": [
+"tombais",
+"tombais",
+"tombait",
+"tombions",
+"tombiez",
+"tombaient"
+],
+"plus-que-parfait": [
+"étais tombé(e)",
+"étais tombé(e)",
+"était tombé(e)",
+"étions tombé(e)s",
+"étiez tombé(e)s",
+"étaient tombé(e)s"
+],
+"futur simple": [
+"tomberai",
+"tomberas",
+"tombera",
+"tomberons",
+"tomberez",
+"tomberont"
+],
+"conditionnel présent": [
+"tomberais",
+"tomberais",
+"tomberait",
+"tomberions",
+"tomberiez",
+"tomberaient"
+],
+"subjonctif présent": [
+"tombe",
+"tombes",
+"tombe",
+"tombions",
+"tombiez",
+"tombent"
+]
+}
+},
+{
+"inf": "retourner",
+"en": "to go back",
+"top": false,
+"t": {
+"présent": [
+"retourne",
+"retournes",
+"retourne",
+"retournons",
+"retournez",
+"retournent"
+],
+"passé composé": [
+"suis retourné(e)",
+"es retourné(e)",
+"est retourné(e)",
+"sommes retourné(e)s",
+"êtes retourné(e)s",
+"sont retourné(e)s"
+],
+"imparfait": [
+"retournais",
+"retournais",
+"retournait",
+"retournions",
+"retourniez",
+"retournaient"
+],
+"plus-que-parfait": [
+"étais retourné(e)",
+"étais retourné(e)",
+"était retourné(e)",
+"étions retourné(e)s",
+"étiez retourné(e)s",
+"étaient retourné(e)s"
+],
+"futur simple": [
+"retournerai",
+"retourneras",
+"retournera",
+"retournerons",
+"retournerez",
+"retourneront"
+],
+"conditionnel présent": [
+"retournerais",
+"retournerais",
+"retournerait",
+"retournerions",
+"retourneriez",
+"retourneraient"
+],
+"subjonctif présent": [
+"retourne",
+"retournes",
+"retourne",
+"retournions",
+"retourniez",
+"retournent"
+]
+}
+},
+{
+"inf": "passer",
+"en": "to spend / pass by",
+"top": false,
+"t": {
+"présent": [
+"passe",
+"passes",
+"passe",
+"passons",
+"passez",
+"passent"
+],
+"passé composé": [
+"ai passé",
+"as passé",
+"a passé",
+"avons passé",
+"avez passé",
+"ont passé"
+],
+"imparfait": [
+"passais",
+"passais",
+"passait",
+"passions",
+"passiez",
+"passaient"
+],
+"plus-que-parfait": [
+"avais passé",
+"avais passé",
+"avait passé",
+"avions passé",
+"aviez passé",
+"avaient passé"
+],
+"futur simple": [
+"passerai",
+"passeras",
+"passera",
+"passerons",
+"passerez",
+"passeront"
+],
+"conditionnel présent": [
+"passerais",
+"passerais",
+"passerait",
+"passerions",
+"passeriez",
+"passeraient"
+],
+"subjonctif présent": [
+"passe",
+"passes",
+"passe",
+"passions",
+"passiez",
+"passent"
+]
+}
+},
+{
+"inf": "finir",
+"en": "to finish",
+"top": true,
+"t": {
+"présent": [
+"finis",
+"finis",
+"finit",
+"finissons",
+"finissez",
+"finissent"
+],
+"passé composé": [
+"ai fini",
+"as fini",
+"a fini",
+"avons fini",
+"avez fini",
+"ont fini"
+],
+"imparfait": [
+"finissais",
+"finissais",
+"finissait",
+"finissions",
+"finissiez",
+"finissaient"
+],
+"plus-que-parfait": [
+"avais fini",
+"avais fini",
+"avait fini",
+"avions fini",
+"aviez fini",
+"avaient fini"
+],
+"futur simple": [
+"finirai",
+"finiras",
+"finira",
+"finirons",
+"finirez",
+"finiront"
+],
+"conditionnel présent": [
+"finirais",
+"finirais",
+"finirait",
+"finirions",
+"finiriez",
+"finiraient"
+],
+"subjonctif présent": [
+"finisse",
+"finisses",
+"finisse",
+"finissions",
+"finissiez",
+"finissent"
+]
+}
+},
+{
+"inf": "choisir",
+"en": "to choose",
+"top": true,
+"t": {
+"présent": [
+"choisis",
+"choisis",
+"choisit",
+"choisissons",
+"choisissez",
+"choisissent"
+],
+"passé composé": [
+"ai choisi",
+"as choisi",
+"a choisi",
+"avons choisi",
+"avez choisi",
+"ont choisi"
+],
+"imparfait": [
+"choisissais",
+"choisissais",
+"choisissait",
+"choisissions",
+"choisissiez",
+"choisissaient"
+],
+"plus-que-parfait": [
+"avais choisi",
+"avais choisi",
+"avait choisi",
+"avions choisi",
+"aviez choisi",
+"avaient choisi"
+],
+"futur simple": [
+"choisirai",
+"choisiras",
+"choisira",
+"choisirons",
+"choisirez",
+"choisiront"
+],
+"conditionnel présent": [
+"choisirais",
+"choisirais",
+"choisirait",
+"choisirions",
+"choisiriez",
+"choisiraient"
+],
+"subjonctif présent": [
+"choisisse",
+"choisisses",
+"choisisse",
+"choisissions",
+"choisissiez",
+"choisissent"
+]
+}
+},
+{
+"inf": "réussir",
+"en": "to succeed / pass",
+"top": false,
+"t": {
+"présent": [
+"réussis",
+"réussis",
+"réussit",
+"réussissons",
+"réussissez",
+"réussissent"
+],
+"passé composé": [
+"ai réussi",
+"as réussi",
+"a réussi",
+"avons réussi",
+"avez réussi",
+"ont réussi"
+],
+"imparfait": [
+"réussissais",
+"réussissais",
+"réussissait",
+"réussissions",
+"réussissiez",
+"réussissaient"
+],
+"plus-que-parfait": [
+"avais réussi",
+"avais réussi",
+"avait réussi",
+"avions réussi",
+"aviez réussi",
+"avaient réussi"
+],
+"futur simple": [
+"réussirai",
+"réussiras",
+"réussira",
+"réussirons",
+"réussirez",
+"réussiront"
+],
+"conditionnel présent": [
+"réussirais",
+"réussirais",
+"réussirait",
+"réussirions",
+"réussiriez",
+"réussiraient"
+],
+"subjonctif présent": [
+"réussisse",
+"réussisses",
+"réussisse",
+"réussissions",
+"réussissiez",
+"réussissent"
+]
+}
+},
+{
+"inf": "grandir",
+"en": "to grow up",
+"top": false,
+"t": {
+"présent": [
+"grandis",
+"grandis",
+"grandit",
+"grandissons",
+"grandissez",
+"grandissent"
+],
+"passé composé": [
+"ai grandi",
+"as grandi",
+"a grandi",
+"avons grandi",
+"avez grandi",
+"ont grandi"
+],
+"imparfait": [
+"grandissais",
+"grandissais",
+"grandissait",
+"grandissions",
+"grandissiez",
+"grandissaient"
+],
+"plus-que-parfait": [
+"avais grandi",
+"avais grandi",
+"avait grandi",
+"avions grandi",
+"aviez grandi",
+"avaient grandi"
+],
+"futur simple": [
+"grandirai",
+"grandiras",
+"grandira",
+"grandirons",
+"grandirez",
+"grandiront"
+],
+"conditionnel présent": [
+"grandirais",
+"grandirais",
+"grandirait",
+"grandirions",
+"grandiriez",
+"grandiraient"
+],
+"subjonctif présent": [
+"grandisse",
+"grandisses",
+"grandisse",
+"grandissions",
+"grandissiez",
+"grandissent"
+]
+}
+},
+{
+"inf": "remplir",
+"en": "to fill (in)",
+"top": false,
+"t": {
+"présent": [
+"remplis",
+"remplis",
+"remplit",
+"remplissons",
+"remplissez",
+"remplissent"
+],
+"passé composé": [
+"ai rempli",
+"as rempli",
+"a rempli",
+"avons rempli",
+"avez rempli",
+"ont rempli"
+],
+"imparfait": [
+"remplissais",
+"remplissais",
+"remplissait",
+"remplissions",
+"remplissiez",
+"remplissaient"
+],
+"plus-que-parfait": [
+"avais rempli",
+"avais rempli",
+"avait rempli",
+"avions rempli",
+"aviez rempli",
+"avaient rempli"
+],
+"futur simple": [
+"remplirai",
+"rempliras",
+"remplira",
+"remplirons",
+"remplirez",
+"rempliront"
+],
+"conditionnel présent": [
+"remplirais",
+"remplirais",
+"remplirait",
+"remplirions",
+"rempliriez",
+"rempliraient"
+],
+"subjonctif présent": [
+"remplisse",
+"remplisses",
+"remplisse",
+"remplissions",
+"remplissiez",
+"remplissent"
+]
+}
+},
+{
+"inf": "réfléchir",
+"en": "to think it over",
+"top": false,
+"t": {
+"présent": [
+"réfléchis",
+"réfléchis",
+"réfléchit",
+"réfléchissons",
+"réfléchissez",
+"réfléchissent"
+],
+"passé composé": [
+"ai réfléchi",
+"as réfléchi",
+"a réfléchi",
+"avons réfléchi",
+"avez réfléchi",
+"ont réfléchi"
+],
+"imparfait": [
+"réfléchissais",
+"réfléchissais",
+"réfléchissait",
+"réfléchissions",
+"réfléchissiez",
+"réfléchissaient"
+],
+"plus-que-parfait": [
+"avais réfléchi",
+"avais réfléchi",
+"avait réfléchi",
+"avions réfléchi",
+"aviez réfléchi",
+"avaient réfléchi"
+],
+"futur simple": [
+"réfléchirai",
+"réfléchiras",
+"réfléchira",
+"réfléchirons",
+"réfléchirez",
+"réfléchiront"
+],
+"conditionnel présent": [
+"réfléchirais",
+"réfléchirais",
+"réfléchirait",
+"réfléchirions",
+"réfléchiriez",
+"réfléchiraient"
+],
+"subjonctif présent": [
+"réfléchisse",
+"réfléchisses",
+"réfléchisse",
+"réfléchissions",
+"réfléchissiez",
+"réfléchissent"
+]
+}
+},
+{
+"inf": "vendre",
+"en": "to sell",
+"top": false,
+"t": {
+"présent": [
+"vends",
+"vends",
+"vend",
+"vendons",
+"vendez",
+"vendent"
+],
+"passé composé": [
+"ai vendu",
+"as vendu",
+"a vendu",
+"avons vendu",
+"avez vendu",
+"ont vendu"
+],
+"imparfait": [
+"vendais",
+"vendais",
+"vendait",
+"vendions",
+"vendiez",
+"vendaient"
+],
+"plus-que-parfait": [
+"avais vendu",
+"avais vendu",
+"avait vendu",
+"avions vendu",
+"aviez vendu",
+"avaient vendu"
+],
+"futur simple": [
+"vendrai",
+"vendras",
+"vendra",
+"vendrons",
+"vendrez",
+"vendront"
+],
+"conditionnel présent": [
+"vendrais",
+"vendrais",
+"vendrait",
+"vendrions",
+"vendriez",
+"vendraient"
+],
+"subjonctif présent": [
+"vende",
+"vendes",
+"vende",
+"vendions",
+"vendiez",
+"vendent"
+]
+}
+},
+{
+"inf": "attendre",
+"en": "to wait",
+"top": true,
+"t": {
+"présent": [
+"attends",
+"attends",
+"attend",
+"attendons",
+"attendez",
+"attendent"
+],
+"passé composé": [
+"ai attendu",
+"as attendu",
+"a attendu",
+"avons attendu",
+"avez attendu",
+"ont attendu"
+],
+"imparfait": [
+"attendais",
+"attendais",
+"attendait",
+"attendions",
+"attendiez",
+"attendaient"
+],
+"plus-que-parfait": [
+"avais attendu",
+"avais attendu",
+"avait attendu",
+"avions attendu",
+"aviez attendu",
+"avaient attendu"
+],
+"futur simple": [
+"attendrai",
+"attendras",
+"attendra",
+"attendrons",
+"attendrez",
+"attendront"
+],
+"conditionnel présent": [
+"attendrais",
+"attendrais",
+"attendrait",
+"attendrions",
+"attendriez",
+"attendraient"
+],
+"subjonctif présent": [
+"attende",
+"attendes",
+"attende",
+"attendions",
+"attendiez",
+"attendent"
+]
+}
+},
+{
+"inf": "répondre",
+"en": "to answer",
+"top": false,
+"t": {
+"présent": [
+"réponds",
+"réponds",
+"répond",
+"répondons",
+"répondez",
+"répondent"
+],
+"passé composé": [
+"ai répondu",
+"as répondu",
+"a répondu",
+"avons répondu",
+"avez répondu",
+"ont répondu"
+],
+"imparfait": [
+"répondais",
+"répondais",
+"répondait",
+"répondions",
+"répondiez",
+"répondaient"
+],
+"plus-que-parfait": [
+"avais répondu",
+"avais répondu",
+"avait répondu",
+"avions répondu",
+"aviez répondu",
+"avaient répondu"
+],
+"futur simple": [
+"répondrai",
+"répondras",
+"répondra",
+"répondrons",
+"répondrez",
+"répondront"
+],
+"conditionnel présent": [
+"répondrais",
+"répondrais",
+"répondrait",
+"répondrions",
+"répondriez",
+"répondraient"
+],
+"subjonctif présent": [
+"réponde",
+"répondes",
+"réponde",
+"répondions",
+"répondiez",
+"répondent"
+]
+}
+},
+{
+"inf": "entendre",
+"en": "to hear",
+"top": false,
+"t": {
+"présent": [
+"entends",
+"entends",
+"entend",
+"entendons",
+"entendez",
+"entendent"
+],
+"passé composé": [
+"ai entendu",
+"as entendu",
+"a entendu",
+"avons entendu",
+"avez entendu",
+"ont entendu"
+],
+"imparfait": [
+"entendais",
+"entendais",
+"entendait",
+"entendions",
+"entendiez",
+"entendaient"
+],
+"plus-que-parfait": [
+"avais entendu",
+"avais entendu",
+"avait entendu",
+"avions entendu",
+"aviez entendu",
+"avaient entendu"
+],
+"futur simple": [
+"entendrai",
+"entendras",
+"entendra",
+"entendrons",
+"entendrez",
+"entendront"
+],
+"conditionnel présent": [
+"entendrais",
+"entendrais",
+"entendrait",
+"entendrions",
+"entendriez",
+"entendraient"
+],
+"subjonctif présent": [
+"entende",
+"entendes",
+"entende",
+"entendions",
+"entendiez",
+"entendent"
+]
+}
+},
+{
+"inf": "perdre",
+"en": "to lose",
+"top": false,
+"t": {
+"présent": [
+"perds",
+"perds",
+"perd",
+"perdons",
+"perdez",
+"perdent"
+],
+"passé composé": [
+"ai perdu",
+"as perdu",
+"a perdu",
+"avons perdu",
+"avez perdu",
+"ont perdu"
+],
+"imparfait": [
+"perdais",
+"perdais",
+"perdait",
+"perdions",
+"perdiez",
+"perdaient"
+],
+"plus-que-parfait": [
+"avais perdu",
+"avais perdu",
+"avait perdu",
+"avions perdu",
+"aviez perdu",
+"avaient perdu"
+],
+"futur simple": [
+"perdrai",
+"perdras",
+"perdra",
+"perdrons",
+"perdrez",
+"perdront"
+],
+"conditionnel présent": [
+"perdrais",
+"perdrais",
+"perdrait",
+"perdrions",
+"perdriez",
+"perdraient"
+],
+"subjonctif présent": [
+"perde",
+"perdes",
+"perde",
+"perdions",
+"perdiez",
+"perdent"
+]
+}
+},
+{
+"inf": "descendre",
+"en": "to go down",
+"top": false,
+"t": {
+"présent": [
+"descends",
+"descends",
+"descend",
+"descendons",
+"descendez",
+"descendent"
+],
+"passé composé": [
+"suis descendu(e)",
+"es descendu(e)",
+"est descendu(e)",
+"sommes descendu(e)s",
+"êtes descendu(e)s",
+"sont descendu(e)s"
+],
+"imparfait": [
+"descendais",
+"descendais",
+"descendait",
+"descendions",
+"descendiez",
+"descendaient"
+],
+"plus-que-parfait": [
+"étais descendu(e)",
+"étais descendu(e)",
+"était descendu(e)",
+"étions descendu(e)s",
+"étiez descendu(e)s",
+"étaient descendu(e)s"
+],
+"futur simple": [
+"descendrai",
+"descendras",
+"descendra",
+"descendrons",
+"descendrez",
+"descendront"
+],
+"conditionnel présent": [
+"descendrais",
+"descendrais",
+"descendrait",
+"descendrions",
+"descendriez",
+"descendraient"
+],
+"subjonctif présent": [
+"descende",
+"descendes",
+"descende",
+"descendions",
+"descendiez",
+"descendent"
+]
+}
+},
+{
+"inf": "se lever",
+"en": "to get up",
+"top": true,
+"t": {
+"présent": [
+"me lève",
+"te lèves",
+"se lève",
+"nous levons",
+"vous levez",
+"se lèvent"
+],
+"passé composé": [
+"me suis levé(e)",
+"t'es levé(e)",
+"s'est levé(e)",
+"nous sommes levé(e)s",
+"vous êtes levé(e)s",
+"se sont levé(e)s"
+],
+"imparfait": [
+"me levais",
+"te levais",
+"se levait",
+"nous levions",
+"vous leviez",
+"se levaient"
+],
+"plus-que-parfait": [
+"m'étais levé(e)",
+"t'étais levé(e)",
+"s'était levé(e)",
+"nous étions levé(e)s",
+"vous étiez levé(e)s",
+"s'étaient levé(e)s"
+],
+"futur simple": [
+"me lèverai",
+"te lèveras",
+"se lèvera",
+"nous lèverons",
+"vous lèverez",
+"se lèveront"
+],
+"conditionnel présent": [
+"me lèverais",
+"te lèverais",
+"se lèverait",
+"nous lèverions",
+"vous lèveriez",
+"se lèveraient"
+],
+"subjonctif présent": [
+"me lève",
+"te lèves",
+"se lève",
+"nous levions",
+"vous leviez",
+"se lèvent"
+]
+}
+},
+{
+"inf": "se réveiller",
+"en": "to wake up",
+"top": false,
+"t": {
+"présent": [
+"me réveille",
+"te réveilles",
+"se réveille",
+"nous réveillons",
+"vous réveillez",
+"se réveillent"
+],
+"passé composé": [
+"me suis réveillé(e)",
+"t'es réveillé(e)",
+"s'est réveillé(e)",
+"nous sommes réveillé(e)s",
+"vous êtes réveillé(e)s",
+"se sont réveillé(e)s"
+],
+"imparfait": [
+"me réveillais",
+"te réveillais",
+"se réveillait",
+"nous réveillions",
+"vous réveilliez",
+"se réveillaient"
+],
+"plus-que-parfait": [
+"m'étais réveillé(e)",
+"t'étais réveillé(e)",
+"s'était réveillé(e)",
+"nous étions réveillé(e)s",
+"vous étiez réveillé(e)s",
+"s'étaient réveillé(e)s"
+],
+"futur simple": [
+"me réveillerai",
+"te réveilleras",
+"se réveillera",
+"nous réveillerons",
+"vous réveillerez",
+"se réveilleront"
+],
+"conditionnel présent": [
+"me réveillerais",
+"te réveillerais",
+"se réveillerait",
+"nous réveillerions",
+"vous réveilleriez",
+"se réveilleraient"
+],
+"subjonctif présent": [
+"me réveille",
+"te réveilles",
+"se réveille",
+"nous réveillions",
+"vous réveilliez",
+"se réveillent"
+]
+}
+},
+{
+"inf": "se coucher",
+"en": "to go to bed",
+"top": false,
+"t": {
+"présent": [
+"me couche",
+"te couches",
+"se couche",
+"nous couchons",
+"vous couchez",
+"se couchent"
+],
+"passé composé": [
+"me suis couché(e)",
+"t'es couché(e)",
+"s'est couché(e)",
+"nous sommes couché(e)s",
+"vous êtes couché(e)s",
+"se sont couché(e)s"
+],
+"imparfait": [
+"me couchais",
+"te couchais",
+"se couchait",
+"nous couchions",
+"vous couchiez",
+"se couchaient"
+],
+"plus-que-parfait": [
+"m'étais couché(e)",
+"t'étais couché(e)",
+"s'était couché(e)",
+"nous étions couché(e)s",
+"vous étiez couché(e)s",
+"s'étaient couché(e)s"
+],
+"futur simple": [
+"me coucherai",
+"te coucheras",
+"se couchera",
+"nous coucherons",
+"vous coucherez",
+"se coucheront"
+],
+"conditionnel présent": [
+"me coucherais",
+"te coucherais",
+"se coucherait",
+"nous coucherions",
+"vous coucheriez",
+"se coucheraient"
+],
+"subjonctif présent": [
+"me couche",
+"te couches",
+"se couche",
+"nous couchions",
+"vous couchiez",
+"se couchent"
+]
+}
+},
+{
+"inf": "s'habiller",
+"en": "to get dressed",
+"top": false,
+"t": {
+"présent": [
+"m'habille",
+"t'habilles",
+"s'habille",
+"nous habillons",
+"vous habillez",
+"s'habillent"
+],
+"passé composé": [
+"me suis habillé(e)",
+"t'es habillé(e)",
+"s'est habillé(e)",
+"nous sommes habillé(e)s",
+"vous êtes habillé(e)s",
+"se sont habillé(e)s"
+],
+"imparfait": [
+"m'habillais",
+"t'habillais",
+"s'habillait",
+"nous habillions",
+"vous habilliez",
+"s'habillaient"
+],
+"plus-que-parfait": [
+"m'étais habillé(e)",
+"t'étais habillé(e)",
+"s'était habillé(e)",
+"nous étions habillé(e)s",
+"vous étiez habillé(e)s",
+"s'étaient habillé(e)s"
+],
+"futur simple": [
+"m'habillerai",
+"t'habilleras",
+"s'habillera",
+"nous habillerons",
+"vous habillerez",
+"s'habilleront"
+],
+"conditionnel présent": [
+"m'habillerais",
+"t'habillerais",
+"s'habillerait",
+"nous habillerions",
+"vous habilleriez",
+"s'habilleraient"
+],
+"subjonctif présent": [
+"m'habille",
+"t'habilles",
+"s'habille",
+"nous habillions",
+"vous habilliez",
+"s'habillent"
+]
+}
+},
+{
+"inf": "se souvenir",
+"en": "to remember",
+"top": false,
+"t": {
+"présent": [
+"me souviens",
+"te souviens",
+"se souvient",
+"nous souvenons",
+"vous souvenez",
+"se souviennent"
+],
+"passé composé": [
+"me suis souvenu(e)",
+"t'es souvenu(e)",
+"s'est souvenu(e)",
+"nous sommes souvenu(e)s",
+"vous êtes souvenu(e)s",
+"se sont souvenu(e)s"
+],
+"imparfait": [
+"me souvenais",
+"te souvenais",
+"se souvenait",
+"nous souvenions",
+"vous souveniez",
+"se souvenaient"
+],
+"plus-que-parfait": [
+"m'étais souvenu(e)",
+"t'étais souvenu(e)",
+"s'était souvenu(e)",
+"nous étions souvenu(e)s",
+"vous étiez souvenu(e)s",
+"s'étaient souvenu(e)s"
+],
+"futur simple": [
+"me souviendrai",
+"te souviendras",
+"se souviendra",
+"nous souviendrons",
+"vous souviendrez",
+"se souviendront"
+],
+"conditionnel présent": [
+"me souviendrais",
+"te souviendrais",
+"se souviendrait",
+"nous souviendrions",
+"vous souviendriez",
+"se souviendraient"
+],
+"subjonctif présent": [
+"me souvienne",
+"te souviennes",
+"se souvienne",
+"nous souvenions",
+"vous souveniez",
+"se souviennent"
+]
+}
+}
+]

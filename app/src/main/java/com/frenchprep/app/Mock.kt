@@ -194,6 +194,7 @@ fun ProgressScreen() {
     val sets = app.content.quizzes.map { it.id to it.title } + (app.content.reading + app.content.listening).map { it.id to it.title }
     Page("Progress") { pad ->
         LazyColumn(Modifier.padding(pad).fillMaxSize(), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            item { MockChart(store.mockHistory()) }
             item {
                 Card {
                     Column(Modifier.padding(16.dp).fillMaxWidth()) {

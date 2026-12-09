@@ -166,6 +166,8 @@ fun PlanChecklist(due: Int, newLeft: Int) {
         line(due == 0 && newLeft == 0 || s.todayCount("actCards") >= 50, "Flashcards (${s.todayCount("actCards")} today)", Screen.Review(null))
         line(s.todayCount("actQuiz") >= 1, "One quiz, reading or listening set", Screen.Quizzes)
         line(s.todayCount("actDict") >= 1, "One dictation (10 sentences)", Screen.Dictation)
+        val recall = app.content.lessons.count { s.recallIsDue(it.id) }
+        if (recall > 0) line(false, "Lesson recall: $recall lesson(s) due", Screen.RecallHub)
         line(s.todayCount("actSpeak") >= 1, "Speaking: Repeat after me or shadowing", Screen.Repeat)
         if (daysLeft != null && daysLeft >= 0) {
             val last = s.lastMockDay()

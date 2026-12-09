@@ -45,6 +45,10 @@ sealed interface Screen {
     data object Shadowing : Screen
     data class Shadow(val passage: Passage) : Screen
     data object PhraseBank : Screen
+    data object Verbs : Screen
+    data object Numbers : Screen
+    data object RecallHub : Screen
+    data class Recall(val lesson: Lesson) : Screen
 }
 
 class App(val content: Content, val store: Store, val speech: Speech) {
@@ -101,6 +105,10 @@ class MainActivity : ComponentActivity() {
                             Screen.Shadowing -> ShadowListScreen()
                             is Screen.Shadow -> ShadowScreen(screen.passage)
                             Screen.PhraseBank -> PhraseBankScreen()
+                            Screen.Verbs -> VerbsScreen()
+                            Screen.Numbers -> NumbersScreen()
+                            Screen.RecallHub -> RecallHubScreen()
+                            is Screen.Recall -> RecallScreen(screen.lesson)
                         }
                         UpdatePopup()
                     }
@@ -189,6 +197,13 @@ fun HomeScreen() {
             item { HomeTile("📝 Writing (expression écrite)", "TEF sections A/B, TCF tasks 1–3, with models", Screen.Writing) }
             item { HomeTile("🎤 Speaking (expression orale)", "Record yourself and compare with model answers", Screen.Speaking) }
             item { HomeTile("✍️ Dictation", "Hear a sentence, type it, see every mistake", Screen.Dictation) }
+            item { SectionTitle("Remember it") }
+            item {
+                val due = app.content.lessons.count { app.store.recallIsDue(it.id) }
+                HomeTile("🧠 Lesson recall" + if (due > 0) " ($due due)" else "", "Lessons you read come back as quick checks until they stick", Screen.RecallHub)
+            }
+            item { HomeTile("🔤 Verb conjugation", "94 verbs, 7 tenses; the ones you miss come back", Screen.Verbs) }
+            item { HomeTile("🔢 Numbers by ear", "Prices, times, phone numbers, 70–99", Screen.Numbers) }
             item { SectionTitle("Speak better") }
             item { HomeTile("🗣️ Repeat after me", "Say a sentence; the phone shows which words it understood", Screen.Repeat) }
             item { HomeTile("🎙️ Shadowing", "Repeat dialogues and texts line by line to build fluency", Screen.Shadowing) }

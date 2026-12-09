@@ -9,6 +9,8 @@ data class Lesson(
     val quiz: String?, val body: List<String>,
 )
 
+data class Verb(val inf: String, val en: String, val top: Boolean, val tenses: Map<String, List<String>>)
+
 data class Card(val id: String, val deck: String, val level: String, val fr: String, val en: String)
 
 data class Question(
@@ -50,6 +52,7 @@ class Content(
     val writing: List<Task>,
     val speaking: List<Task>,
     val mocks: List<MockExam>,
+    val verbs: List<Verb> = emptyList(),
 ) {
     val decks: List<String> = cards.map { it.deck }.distinct()
     fun quiz(id: String?) = quizzes.firstOrNull { it.id == id }
@@ -167,6 +170,10 @@ class Content(
                 arr("reading").map { passage(it) }.sortedBy { levelRank(it.level) },
                 arr("listening").map { passage(it) }.sortedBy { levelRank(it.level) },
                 arr("writing").map { task(it) }, arr("speaking").map { task(it) }, mocks,
+                arr("verbs").map { o ->
+                    val t = o.getJSONObject("t")
+                    Verb(o.getString("inf"), o.getString("en"), o.optBoolean("top"), t.keys().asSequence().associateWith { t.getJSONArray(it).strings() })
+                },
             )
         }
 

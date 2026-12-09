@@ -90,6 +90,26 @@ class Store(ctx: Context) {
         get() = p.getInt("cardMode", if (p.getBoolean("cardMcq", false)) 1 else 0)
         set(v) { p.edit().putInt("cardMode", v).apply(); version.intValue++ }
 
+    // ---- verb trainer: forms answered wrong, as "inf|tense|person" ----
+    fun verbMisses(): Set<String> = p.getString("verbMiss", "")!!.split(';').filter { it.isNotBlank() }.toSet()
+    fun setVerbMiss(key: String, missed: Boolean) {
+        val s = verbMisses().toMutableSet(); if (missed) s += key else s -= key
+        p.edit().putString("verbMiss", s.joinToString(";")).apply(); bumpToday("actVerbs")
+    }
+
+    // ---- lesson recall schedule: stage 0..5 and the day it is due ----
+    fun recallState(id: String): Pair<Int, Long>? = p.getString("recall_$id", null)?.split(',')?.let { it[0].toInt() to it[1].toLong() }
+    fun recallIsDue(id: String) = recallState(id)?.let { it.second <= today() } ?: false
+    fun markLessonRead(id: String) {
+        if (recallState(id) == null) { p.edit().putString("recall_$id", "0,${today() + 1}").apply(); version.intValue++ }
+    }
+    fun recallDone(id: String, pct: Int) {
+        val stage = recallState(id)?.first ?: 0
+        val next = if (pct >= 80) (stage + 1).coerceAtMost(5) else stage
+        val days = if (pct >= 80) RECALL_DAYS[next] else 1
+        p.edit().putString("recall_$id", "$next,${today() + days}").apply(); bumpToday("actQuiz"); version.intValue++
+    }
+
     // ---- listening speed ----
     var speechRate: Float
         get() = p.getFloat("rate", 0.9f)
@@ -192,6 +212,7 @@ class Store(ctx: Context) {
     }
 
     companion object {
-        val ACT = listOf("actCards", "actQuiz", "actDict", "actSpeak")
+        val ACT = listOf("actCards", "actQuiz", "actDict", "actSpeak", "actVerbs")
+        val RECALL_DAYS = listOf(1, 3, 7, 21, 60, 120)
     }
 }

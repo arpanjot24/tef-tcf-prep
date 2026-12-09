@@ -35,6 +35,7 @@ fun LessonsScreen() {
 fun LessonScreen(lesson: Lesson) {
     val app = LocalApp.current
     val quiz = app.content.quiz(lesson.quiz)
+    LaunchedEffect(lesson.id) { if (lesson.level != "EXAM") app.store.markLessonRead(lesson.id) }
     Page(lesson.title) { pad ->
         LazyColumn(Modifier.padding(pad).fillMaxSize(), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             item {
@@ -50,6 +51,8 @@ fun LessonScreen(lesson: Lesson) {
                 if (lesson.level != "EXAM") OutlinedButton(onClick = { app.go(Screen.Review("Lesson: ${lesson.title}")) }, modifier = Modifier.fillMaxWidth()) {
                     Text("Memorise this lesson's examples (flashcards)")
                 }
+                if (lesson.level != "EXAM" && lessonBlanks(lesson, emptyList(), 1).isNotEmpty())
+                    OutlinedButton(onClick = { app.go(Screen.Recall(lesson)) }, modifier = Modifier.fillMaxWidth()) { Text("Quick recall check (fill in the blanks)") }
             }
         }
     }

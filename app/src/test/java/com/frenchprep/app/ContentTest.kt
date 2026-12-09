@@ -161,4 +161,45 @@ class ContentTest {
         val oral = c.cards.filter { it.deck.startsWith("Oral: ") }
         assertTrue(oral.size >= 150)
     }
+
+    @Test fun frenchNumbers() {
+        val want = mapOf(0L to "zéro", 21L to "vingt et un", 71L to "soixante et onze", 77L to "soixante-dix-sept", 80L to "quatre-vingts",
+            81L to "quatre-vingt-un", 91L to "quatre-vingt-onze", 99L to "quatre-vingt-dix-neuf", 100L to "cent", 101L to "cent un",
+            200L to "deux cents", 280L to "deux cent quatre-vingts", 1000L to "mille", 1999L to "mille neuf cent quatre-vingt-dix-neuf",
+            2026L to "deux mille vingt-six", 80000L to "quatre-vingt mille", 200000L to "deux cent mille", 1_500_000L to "un million cinq cent mille")
+        want.forEach { (n, w) -> assertEquals(w, frenchNumber(n)) }
+        val rnd = kotlin.random.Random(3)
+        repeat(300) { listOf("Numbers", "Big numbers", "Prices", "Times", "Phone", "Years").forEach { k ->
+            val h = makeHeard(k, rnd)
+            assertTrue("$k ${h.shown}", h.accept(h.shown))
+            assertTrue(h.spoken.isNotBlank())
+        } }
+    }
+
+    @Test fun verbsAndChecking() {
+        assertTrue(c.verbs.size >= 90)
+        c.verbs.forEach { v ->
+            assertEquals(v.inf, TENSES.toSet(), v.tenses.keys)
+            v.tenses.values.forEach { assertEquals(v.inf, 6, it.size) }
+        }
+        val aller = c.verbs.first { it.inf == "aller" }
+        assertEquals(2, conjCheck(aller.tenses.getValue("passé composé")[3], 3, "passé composé", "sommes allés"))
+        assertEquals(2, conjCheck(aller.tenses.getValue("passé composé")[0], 0, "passé composé", "je suis allée"))
+        assertEquals(1, conjCheck(aller.tenses.getValue("passé composé")[0], 0, "passé composé", "suis alle"))
+        assertEquals(0, conjCheck(aller.tenses.getValue("passé composé")[0], 0, "passé composé", "ai allé"))
+        assertEquals(2, conjCheck("habite", 0, "présent", "j'habite"))
+        assertEquals(2, conjCheck("aille", 2, "subjonctif présent", "qu'il aille"))
+        assertEquals("j'ai", withSubject(0, "ai", "présent"))
+    }
+
+    @Test fun lessonRecallBlanks() {
+        val rnd = kotlin.random.Random(5)
+        c.lessons.filter { it.level != "EXAM" }.forEach { l ->
+            lessonBlanks(l, c.lessons, 5, rnd).forEach { b ->
+                assertEquals(l.id, 4, b.choices.map { it.lowercase() }.toSet().size)
+                assertTrue(l.id, b.answer in b.choices)
+            }
+        }
+        assertTrue(c.lessons.count { lessonBlanks(it, c.lessons, 1).isNotEmpty() } >= 30)
+    }
 }
