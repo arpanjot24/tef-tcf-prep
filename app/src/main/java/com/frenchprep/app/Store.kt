@@ -84,6 +84,11 @@ class Store(ctx: Context) {
     fun draft(id: String) = p.getString("draft_$id", "")!!
     fun saveDraft(id: String, text: String) = p.edit().putString("draft_$id", text).apply()
 
+    // ---- flashcards as multiple choice ----
+    var cardMcq: Boolean
+        get() = p.getBoolean("cardMcq", false)
+        set(v) { p.edit().putBoolean("cardMcq", v).apply(); version.intValue++ }
+
     // ---- listening speed ----
     var speechRate: Float
         get() = p.getFloat("rate", 0.9f)

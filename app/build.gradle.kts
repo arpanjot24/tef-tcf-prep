@@ -20,8 +20,8 @@ android {
         applicationId = "com.frenchprep.app"
         minSdk = 24
         targetSdk = 34
-        versionCode = 4
-        versionName = "1.3"
+        versionCode = 5
+        versionName = "1.4"
         buildConfigField("String", "GITHUB_REPO", "\"arpanjot24/tef-tcf-prep\"")
     }
     signingConfigs {

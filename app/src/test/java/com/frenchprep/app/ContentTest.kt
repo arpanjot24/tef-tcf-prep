@@ -118,4 +118,21 @@ class ContentTest {
         assertEquals(14, mockEvery(100)); assertEquals(7, mockEvery(30)); assertEquals(3, mockEvery(10))
         assertTrue(phaseAdvice(-1).contains("passed"))
     }
+
+    @Test fun flashcardChoices() {
+        val rnd = kotlin.random.Random(1)
+        c.cards.shuffled(rnd).take(500).forEach { card ->
+            listOf(false, true).forEach { reverse ->
+                val ch = cardChoices(card, c.cards, reverse, rnd)
+                val right = if (reverse) card.fr else card.en
+                assertEquals(card.id, 4, ch.size)
+                assertTrue(card.id, right in ch)
+                assertEquals(card.id, 4, ch.map { normalize(it) }.toSet().size)
+            }
+        }
+        // Distractors come from the same deck when it is big enough.
+        val deck = c.cards.filter { it.deck == "B1–B2: Health & body" }
+        val ch = cardChoices(deck.first(), c.cards, false, rnd)
+        assertTrue(ch.all { o -> deck.any { it.en == o } })
+    }
 }

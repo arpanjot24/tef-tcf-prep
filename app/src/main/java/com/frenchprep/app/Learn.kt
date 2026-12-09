@@ -1,6 +1,9 @@
 package com.frenchprep.app
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -101,6 +104,13 @@ fun DecksScreen() {
                     TextButton(onClick = { store.newPerDay = (store.newPerDay - 5).coerceAtLeast(5) }) { Text("−5") }
                     TextButton(onClick = { store.newPerDay = (store.newPerDay + 5).coerceAtMost(100) }) { Text("+5") }
                 }
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Column(Modifier.weight(1f)) {
+                        Text("Multiple-choice (MCQ) mode", fontWeight = FontWeight.SemiBold)
+                        Text("Show 4 choices on every card from now on, instead of flipping it", style = MaterialTheme.typography.bodySmall)
+                    }
+                    Switch(checked = store.cardMcq, onCheckedChange = { store.cardMcq = it })
+                }
                 Button(onClick = { app.go(Screen.Review(null)) }, Modifier.fillMaxWidth()) { Text("Review all decks") }
             }
             item { SectionTitle("Vocabulary decks") }
@@ -120,10 +130,28 @@ private fun DeckRow(deck: String, cards: List<Card>) {
         if (due > 0) "$due due" else null) { app.go(Screen.Review(deck)) }
 }
 
+/** Four choices for a card: the right answer + 3 others from the same deck (then the same level if the deck is small). */
+fun cardChoices(card: Card, all: List<Card>, reverse: Boolean, rnd: kotlin.random.Random = kotlin.random.Random.Default): List<String> {
+    fun side(c: Card) = if (reverse) c.fr else c.en
+    val right = side(card)
+    val seen = mutableSetOf(normalize(right))
+    val picks = mutableListOf<String>()
+    val sameDeck = all.filter { it.deck == card.deck }.shuffled(rnd)
+    val sameLevel = all.filter { it.deck != card.deck && it.level == card.level }.shuffled(rnd).take(300)
+    for (c in sameDeck + sameLevel) {
+        if (picks.size == 3) break
+        val s = side(c)
+        if (s.isNotBlank() && seen.add(normalize(s))) picks += s
+    }
+    return (picks + right).shuffled(rnd)
+}
+
 @Composable
 fun ReviewScreen(deck: String?) {
     val app = LocalApp.current
     val store = app.store
+    store.version.intValue
+    val mcq = store.cardMcq
     var reverse by remember { mutableStateOf(false) }
     // Build the queue once: due cards first, then new cards up to today's limit.
     val queue = remember(deck) {
@@ -134,13 +162,32 @@ fun ReviewScreen(deck: String?) {
         mutableStateListOf<Card>().apply { addAll(due); addAll(fresh) }
     }
     var shown by remember { mutableStateOf(false) }
+    var picked by remember { mutableIntStateOf(-1) }
     var done by remember { mutableIntStateOf(0) }
 
+    fun reset() { shown = false; picked = -1 }
+    fun gradeAndNext(card: Card, g: Int) {
+        store.grade(card.id, g)
+        queue.removeAt(0)
+        if (g == 0) queue.add(card) // see it again this session
+        else done++
+        reset()
+    }
+    /** Skip = move the card to the end of today's queue without grading it. */
+    fun skip() { if (queue.size > 1) queue.add(queue.removeAt(0)); reset() }
+
     Page(deck?.removePrefix("Lesson: ") ?: "Today's review", actions = {
-        TextButton(onClick = { reverse = !reverse; shown = false }) { Text(if (reverse) "EN→FR" else "FR→EN") }
+        TextButton(onClick = { store.cardMcq = !mcq; reset() }) { Text(if (mcq) "MCQ ✓" else "MCQ") }
+        TextButton(onClick = { reverse = !reverse; reset() }) { Text(if (reverse) "EN→FR" else "FR→EN") }
     }) { pad ->
-        Column(Modifier.padding(pad).padding(16.dp).fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally) {
-            if (queue.isEmpty()) {
+        val card = queue.firstOrNull()
+        val choices = if (card != null && mcq) remember(card.id, reverse) { cardChoices(card, app.content.cards, reverse) } else emptyList()
+        val rightIdx = card?.let { choices.indexOf(if (reverse) it.fr else it.en) } ?: -1
+        Column(Modifier.padding(pad).padding(16.dp).fillMaxSize()
+            .swipe(onLeft = { onSwipe(card, mcq, picked, rightIdx, ::gradeAndNext, ::skip) },
+                   onRight = { onSwipe(card, mcq, picked, rightIdx, ::gradeAndNext, ::skip) }),
+            horizontalAlignment = Alignment.CenterHorizontally) {
+            if (card == null) {
                 Spacer(Modifier.height(48.dp))
                 Text("🎉", fontSize = 56.sp)
                 Text(if (done > 0) "Done! You reviewed $done card(s)." else "Nothing due here right now.",
@@ -150,42 +197,83 @@ fun ReviewScreen(deck: String?) {
                 Button(onClick = { app.back() }) { Text("Back") }
                 return@Column
             }
-            val card = queue.first()
             val isNew = store.state(card.id) == null
             Text("${queue.size} left · ${card.deck.removePrefix("Lesson: ")}${if (isNew) " · NEW" else ""}",
                 style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            Spacer(Modifier.height(16.dp))
-            ElevatedCard(Modifier.fillMaxWidth().weight(1f).clickable { shown = true; if (reverse) app.speech.say(card.fr) }) {
-                Column(Modifier.fillMaxSize().padding(20.dp), verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
-                    Text(if (reverse) card.en else card.fr, style = MaterialTheme.typography.headlineSmall, textAlign = TextAlign.Center, fontWeight = FontWeight.SemiBold)
-                    if (!reverse) IconButton(onClick = { app.speech.say(card.fr) }) { Icon(Icons.Default.PlayArrow, "Listen") }
-                    if (shown) {
-                        HorizontalDivider(Modifier.padding(vertical = 16.dp))
-                        Text(if (reverse) card.fr else card.en, style = MaterialTheme.typography.titleLarge, textAlign = TextAlign.Center,
-                            color = MaterialTheme.colorScheme.primary)
-                    } else {
-                        Spacer(Modifier.height(24.dp))
-                        Text("Tap to show the answer", color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Text("Swipe left or right to skip", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Spacer(Modifier.height(12.dp))
+            if (!mcq) {
+                ElevatedCard(Modifier.fillMaxWidth().weight(1f).clickable { shown = true; if (reverse) app.speech.say(card.fr) }) {
+                    Column(Modifier.fillMaxSize().padding(20.dp), verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
+                        Text(if (reverse) card.en else card.fr, style = MaterialTheme.typography.headlineSmall, textAlign = TextAlign.Center, fontWeight = FontWeight.SemiBold)
+                        if (!reverse) IconButton(onClick = { app.speech.say(card.fr) }) { Icon(Icons.Default.PlayArrow, "Listen") }
+                        if (shown) {
+                            HorizontalDivider(Modifier.padding(vertical = 16.dp))
+                            Text(if (reverse) card.fr else card.en, style = MaterialTheme.typography.titleLarge, textAlign = TextAlign.Center,
+                                color = MaterialTheme.colorScheme.primary)
+                        } else {
+                            Spacer(Modifier.height(24.dp))
+                            Text("Tap to show the answer", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        }
                     }
                 }
-            }
-            Spacer(Modifier.height(16.dp))
-            if (shown) {
-                Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                    listOf("Again" to 0, "Hard" to 1, "Good" to 2, "Easy" to 3).forEach { (label, g) ->
-                        val colors = if (g == 0) ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.secondary) else ButtonDefaults.buttonColors()
-                        Button(onClick = {
-                            store.grade(card.id, g)
-                            queue.removeAt(0)
-                            if (g == 0) queue.add(card) // see it again this session
-                            else done++
-                            shown = false
-                        }, colors = colors, modifier = Modifier.weight(1f), contentPadding = PaddingValues(4.dp)) { Text(label) }
+                Spacer(Modifier.height(16.dp))
+                if (shown) {
+                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        listOf("Again" to 0, "Hard" to 1, "Good" to 2, "Easy" to 3).forEach { (label, g) ->
+                            val colors = if (g == 0) ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.secondary) else ButtonDefaults.buttonColors()
+                            Button(onClick = { gradeAndNext(card, g) }, colors = colors, modifier = Modifier.weight(1f), contentPadding = PaddingValues(4.dp)) { Text(label) }
+                        }
+                    }
+                } else {
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        OutlinedButton(onClick = { skip() }, Modifier.weight(1f)) { Text("Skip ▶") }
+                        Button(onClick = { shown = true; if (reverse) app.speech.say(card.fr) }, Modifier.weight(2f)) { Text("Show answer") }
                     }
                 }
             } else {
-                Button(onClick = { shown = true; if (reverse) app.speech.say(card.fr) }, Modifier.fillMaxWidth()) { Text("Show answer") }
+                Column(Modifier.fillMaxWidth().weight(1f).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    ElevatedCard(Modifier.fillMaxWidth()) {
+                        Column(Modifier.fillMaxWidth().padding(20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                            Text(if (reverse) card.en else card.fr, style = MaterialTheme.typography.headlineSmall, textAlign = TextAlign.Center, fontWeight = FontWeight.SemiBold)
+                            if (!reverse) IconButton(onClick = { app.speech.say(card.fr) }) { Icon(Icons.Default.PlayArrow, "Listen") }
+                            Text(if (reverse) "Choose the French" else "Choose the meaning", style = MaterialTheme.typography.labelMedium,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        }
+                    }
+                    choices.forEachIndexed { i, opt ->
+                        val border = when {
+                            picked < 0 -> null
+                            i == rightIdx -> BorderStroke(2.dp, Good)
+                            i == picked -> BorderStroke(2.dp, Bad)
+                            else -> null
+                        }
+                        OutlinedButton(onClick = { if (picked < 0) { picked = i; app.speech.say(card.fr) } },
+                            border = border ?: ButtonDefaults.outlinedButtonBorder(true), modifier = Modifier.fillMaxWidth()) {
+                            Text(opt, textAlign = TextAlign.Start, modifier = Modifier.fillMaxWidth())
+                        }
+                    }
+                    if (picked >= 0) Text(if (picked == rightIdx) "Correct!" else "Not quite. The answer is highlighted in green.",
+                        color = if (picked == rightIdx) Good else Bad, fontWeight = FontWeight.SemiBold)
+                }
+                Spacer(Modifier.height(12.dp))
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    when {
+                        picked < 0 -> OutlinedButton(onClick = { skip() }, Modifier.fillMaxWidth()) { Text("Skip ▶") }
+                        picked == rightIdx -> {
+                            OutlinedButton(onClick = { gradeAndNext(card, 3) }, Modifier.weight(1f)) { Text("Too easy") }
+                            Button(onClick = { gradeAndNext(card, 2) }, Modifier.weight(2f)) { Text("Next ▶") }
+                        }
+                        else -> Button(onClick = { gradeAndNext(card, 0) }, Modifier.fillMaxWidth()) { Text("Next ▶ (I'll see it again)") }
+                    }
+                }
             }
         }
     }
+}
+
+/** A swipe skips an unanswered card; on an answered MCQ card it moves on with the grade it earned. */
+private fun onSwipe(card: Card?, mcq: Boolean, picked: Int, right: Int, grade: (Card, Int) -> Unit, skip: () -> Unit) {
+    if (card == null) return
+    if (mcq && picked >= 0) grade(card, if (picked == right) 2 else 0) else skip()
 }

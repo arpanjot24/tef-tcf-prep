@@ -13,6 +13,7 @@ import android.content.pm.PackageManager
 import android.os.Build
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.gestures.detectHorizontalDragGestures
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -24,6 +25,7 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardCapitalization
@@ -34,6 +36,23 @@ import androidx.core.content.ContextCompat
 import java.util.Calendar
 
 val Warn = Color(0xFFD97706)
+
+/** Horizontal swipe: left = next, right = previous. Vertical scrolling still works. */
+@Composable
+fun Modifier.swipe(onLeft: () -> Unit, onRight: () -> Unit): Modifier {
+    val left by rememberUpdatedState(onLeft)
+    val right by rememberUpdatedState(onRight)
+    return this.pointerInput(Unit) {
+        var total = 0f
+        detectHorizontalDragGestures(
+            onDragStart = { total = 0f },
+            onDragEnd = {
+                val limit = 80.dp.toPx()
+                if (total < -limit) left() else if (total > limit) right()
+            },
+        ) { change, dx -> total += dx; change.consume() }
+    }
+}
 
 // ======================= My mistakes =======================
 

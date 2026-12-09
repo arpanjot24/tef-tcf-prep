@@ -8,6 +8,8 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -63,6 +65,14 @@ fun QuizScreen(title: String, id: String, passage: Passage, keys: List<String>? 
     var showText by remember { mutableStateOf(true) }
     val finished = index >= qs.size
 
+    fun goTo(i: Int) {
+        if (i < 0 || finished) return
+        if (i >= qs.size) {
+            index = qs.size
+            app.store.saveScore(id, results.count { it == true } * 100 / qs.size)
+        } else index = i
+    }
+
     Page(title) { pad ->
         Column(Modifier.padding(pad).fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -98,23 +108,34 @@ fun QuizScreen(title: String, id: String, passage: Passage, keys: List<String>? 
             }
 
             if (!finished) {
+                val answered = results.count { it != null }
                 LinearProgressIndicator(progress = { index / qs.size.toFloat() }, modifier = Modifier.fillMaxWidth())
-                Text("Question ${index + 1} of ${qs.size}", style = MaterialTheme.typography.labelLarge)
-                key(index) {
-                    QuestionCard(qs[index]) { ok ->
-                        results[index] = ok
-                        val k = keys?.getOrNull(index) ?: "$id#$index"
-                        app.store.recordAnswer(k, app.content.topicOf(k, qs[index]), ok)
-                    }
-                }
-                if (results[index] != null) {
-                    Button(onClick = {
-                        index++
-                        if (index >= qs.size) {
-                            val pct = results.count { it == true } * 100 / qs.size
-                            app.store.saveScore(id, pct)
+                Text("Question ${index + 1} of ${qs.size} · $answered answered", style = MaterialTheme.typography.labelLarge)
+                Text("Swipe left for the next question, right for the previous one", style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant)
+                // Keeps each question's answer when you come back to it.
+                val holder = rememberSaveableStateHolder()
+                Column(Modifier.fillMaxWidth().swipe(onLeft = { goTo(index + 1) }, onRight = { goTo(index - 1) }),
+                    verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    holder.SaveableStateProvider(index) {
+                        val i = index
+                        QuestionCard(qs[i]) { ok ->
+                            results[i] = ok
+                            val k = keys?.getOrNull(i) ?: "$id#$i"
+                            app.store.recordAnswer(k, app.content.topicOf(k, qs[i]), ok)
                         }
-                    }, Modifier.fillMaxWidth()) { Text(if (index == qs.lastIndex) "See results" else "Next") }
+                    }
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        OutlinedButton(onClick = { goTo(index - 1) }, enabled = index > 0, modifier = Modifier.weight(1f)) { Text("◀ Previous") }
+                        val label = when {
+                            index == qs.lastIndex -> "See results"
+                            results[index] != null -> "Next ▶"
+                            else -> "Skip ▶"
+                        }
+                        if (results[index] != null || index == qs.lastIndex)
+                            Button(onClick = { goTo(index + 1) }, Modifier.weight(1f)) { Text(label) }
+                        else OutlinedButton(onClick = { goTo(index + 1) }, Modifier.weight(1f)) { Text(label) }
+                    }
                 }
             } else {
                 val right = results.count { it == true }
@@ -122,6 +143,8 @@ fun QuizScreen(title: String, id: String, passage: Passage, keys: List<String>? 
                 Text(if (pct >= 80) "🎉" else if (pct >= 50) "👍" else "💪", fontSize = 48.sp, modifier = Modifier.align(Alignment.CenterHorizontally))
                 Text("$right / ${qs.size} correct ($pct%)", style = MaterialTheme.typography.headlineSmall,
                     modifier = Modifier.align(Alignment.CenterHorizontally))
+                val skipped = results.count { it == null }
+                if (skipped > 0) Text("$skipped skipped", modifier = Modifier.align(Alignment.CenterHorizontally))
                 val missed = qs.indices.filter { results[it] != true }
                 if (missed.isNotEmpty()) {
                     SectionTitle("Review your mistakes")
@@ -130,6 +153,7 @@ fun QuizScreen(title: String, id: String, passage: Passage, keys: List<String>? 
                         OutlinedCard(Modifier.fillMaxWidth()) {
                             Column(Modifier.padding(12.dp)) {
                                 Text(q.prompt, fontWeight = FontWeight.SemiBold)
+                                if (results[i] == null) Text("(skipped)", style = MaterialTheme.typography.bodySmall)
                                 Text("✔ " + correctText(q), color = Good)
                                 q.explain?.let { Text(it, style = MaterialTheme.typography.bodySmall) }
                             }
@@ -168,11 +192,11 @@ fun SpeedPicker() {
 /** One question of any type. Calls onResult once the learner has answered. */
 @Composable
 fun QuestionCard(q: Question, onResult: (Boolean) -> Unit) {
-    var picked by remember { mutableIntStateOf(-1) }
-    var typed by remember { mutableStateOf("") }
-    var checked by remember { mutableStateOf<String?>(null) } // feedback text
-    var ok by remember { mutableStateOf<Boolean?>(null) }
-    var revealed by remember { mutableStateOf(false) }
+    var picked by rememberSaveable { mutableIntStateOf(-1) }
+    var typed by rememberSaveable { mutableStateOf("") }
+    var checked by rememberSaveable { mutableStateOf<String?>(null) } // feedback text
+    var ok by rememberSaveable { mutableStateOf<Boolean?>(null) }
+    var revealed by rememberSaveable { mutableStateOf(false) }
 
     ElevatedCard(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
