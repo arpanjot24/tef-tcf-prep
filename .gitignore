@@ -8,3 +8,6 @@ local.properties
 .idea/
 *.iml
 .DS_Store
+
+# Release APKs go to GitHub Releases, not into the repo
+*.apk
