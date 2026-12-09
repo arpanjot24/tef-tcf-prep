@@ -1,0 +1,40 @@
+[
+{"id":"l1","title":"At the bakery","level":"A1","script":["A: Bonjour Madame, qu'est-ce que vous désirez ?","B: Bonjour ! Je voudrais une baguette et deux croissants, s'il vous plaît.","A: Voilà. Autre chose ?","B: Non, merci. C'est combien ?","A: Ça fait quatre dollars cinquante.","B: Voici cinq dollars.","A: Merci, et voici votre monnaie. Bonne journée !"],"q":[
+{"p":"Qu'est-ce que la cliente achète ?","o":["Deux baguettes et un croissant","Une baguette et deux croissants","Une baguette et un café"],"a":1},
+{"p":"Combien ça coûte ?","o":["4,50 $","5 $","5,50 $"],"a":0},
+{"p":"Combien d'argent la cliente donne-t-elle ?","o":["4,50 $","5 $","10 $"],"a":1}
+]},
+{"id":"l2","title":"Voicemail from the dentist","level":"A2","script":["A: Bonjour, ici Julie, de la clinique dentaire Saint-Laurent. Je vous appelle pour confirmer votre rendez-vous de mardi prochain, le quatorze, à quinze heures trente avec le docteur Lavoie. Merci d'arriver dix minutes en avance et d'apporter votre carte d'assurance. Si vous ne pouvez pas venir, appelez-nous au moins vingt-quatre heures à l'avance au cinq-un-quatre, deux-deux-trois, quatre-cinq-six-sept. Sinon, des frais de cinquante dollars s'appliqueront. Merci et bonne journée !"],"q":[
+{"p":"Quel jour est le rendez-vous ?","o":["Lundi 13","Mardi 14","Mercredi 15"],"a":1},
+{"p":"À quelle heure ?","o":["13 h 30","15 h 30","15 h"],"a":1},
+{"p":"Que faut-il apporter ?","o":["Une pièce d'identité","La carte d'assurance","50 dollars"],"a":1},
+{"p":"Que se passe-t-il si vous annulez le jour même ?","o":["Rien","Vous payez 50 $","Vous perdez votre assurance"],"a":1}
+]},
+{"id":"l3","title":"Train station announcement","level":"A2","script":["A: Votre attention, s'il vous plaît. Le train numéro six-quarante-huit à destination de Québec, prévu à dix-sept heures quinze, partira avec un retard d'environ vingt-cinq minutes en raison d'un problème technique. Le départ se fera de la voie numéro trois au lieu de la voie numéro cinq. Nous nous excusons pour ce désagrément. Un service de café gratuit est offert aux passagers dans la salle d'attente."],"q":[
+{"p":"Où va le train ?","o":["À Montréal","À Québec","À Ottawa"],"a":1},
+{"p":"Pourquoi le train est-il en retard ?","o":["À cause de la météo","À cause d'un problème technique","À cause d'une grève"],"a":1},
+{"p":"De quelle voie part le train ?","o":["Voie 3","Voie 5","Voie 15"],"a":0},
+{"p":"Qu'est-ce qu'on offre aux passagers ?","o":["Un billet gratuit","Un café","Un repas"],"a":1}
+]},
+{"id":"l4","title":"Calling about an apartment (TEF section A style)","level":"B1","script":["A: Allô, bonjour ?","B: Bonjour Monsieur. J'appelle au sujet de l'appartement à louer sur la rue Saint-Denis. Est-ce qu'il est toujours disponible ?","A: Oui, tout à fait. Il est libre à partir du premier mars.","B: Parfait. Combien coûte le loyer ?","A: C'est mille trois cents dollars par mois, chauffage et eau chaude inclus. L'électricité est en plus.","B: Est-ce qu'il y a une place de stationnement ?","A: Non, malheureusement, mais il y a une station de métro à deux minutes à pied.","B: D'accord. Et les animaux sont acceptés ? J'ai un petit chat.","A: Les chats, oui, mais pas les chiens.","B: Très bien. Est-ce que je pourrais le visiter cette semaine ?","A: Bien sûr. Jeudi soir à dix-huit heures, ça vous convient ?","B: Oui, c'est parfait. Merci beaucoup !"],"q":[
+{"p":"Quand l'appartement est-il libre ?","o":["Tout de suite","Le 1er mars","Le 1er mai"],"a":1},
+{"p":"Qu'est-ce qui n'est PAS inclus dans le loyer ?","o":["Le chauffage","L'eau chaude","L'électricité"],"a":2},
+{"p":"Que dit le propriétaire sur le stationnement ?","o":["Il y en a un gratuit","Il n'y en a pas, mais le métro est proche","Il coûte 50 $ par mois"],"a":1},
+{"p":"La personne peut-elle avoir son animal ?","o":["Oui, les chats sont acceptés","Non, aucun animal","Seulement les chiens"],"a":0},
+{"p":"Quand aura lieu la visite ?","o":["Jeudi à 18 h","Mardi à 18 h","Jeudi à 8 h"],"a":0}
+]},
+{"id":"l5","title":"Radio: winter tips","level":"B1","script":["A: Bonjour à tous et bienvenue à notre chronique Nouveaux arrivants. Aujourd'hui, notre invité est Karim Benali, arrivé au Canada il y a dix ans. Karim, quels conseils donnez-vous pour le premier hiver ?","B: D'abord, il ne faut pas acheter ses vêtements d'hiver dans son pays d'origine. Ici, on trouve des manteaux et des bottes vraiment adaptés au froid, et souvent moins chers dans les friperies. Ensuite, je conseille de s'habiller en couches : un t-shirt, un chandail, puis le manteau. Et surtout, n'oubliez pas la tuque et les mitaines !","A: Et pour le moral ? Les journées sont courtes...","B: Oui, c'est le plus difficile. Mon conseil, c'est de rester actif. Essayez le patin à glace ou la raquette : beaucoup de villes offrent des activités gratuites. Ça permet aussi de rencontrer des gens et de pratiquer son français."],"q":[
+{"p":"Qui est Karim ?","o":["Un médecin","Un immigrant installé depuis dix ans","Un vendeur de vêtements"],"a":1},
+{"p":"Selon Karim, où faut-il acheter les vêtements d'hiver ?","o":["Dans son pays d'origine","Au Canada","Sur Internet seulement"],"a":1},
+{"p":"Que veut dire « s'habiller en couches » ?","o":["Porter plusieurs vêtements les uns sur les autres","Porter des vêtements épais seulement","Changer de vêtements souvent"],"a":0},
+{"p":"Selon Karim, qu'est-ce qui est le plus difficile ?","o":["Le prix des vêtements","Le moral, à cause des journées courtes","Apprendre à patiner"],"a":1},
+{"p":"Quel avantage supplémentaire ont les activités d'hiver ?","o":["Elles sont toujours payantes","Elles permettent de rencontrer des gens et de pratiquer le français","Elles donnent des points pour l'immigration"],"a":1}
+]},
+{"id":"l6","title":"Debate: cars in the city centre","level":"B2","script":["A: La mairie propose d'interdire les voitures dans le centre-ville le samedi. Madame Côté, vous êtes commerçante. Qu'en pensez-vous ?","B: Franchement, je suis inquiète. La moitié de mes clients viennent de la banlieue en voiture. Si on les empêche de venir, ils iront dans les centres commerciaux, et ce sont les petits commerces qui vont en payer le prix.","A: Monsieur Diallo, vous représentez une association de cyclistes.","C: Je comprends les craintes de madame Côté, mais les expériences menées ailleurs montrent le contraire. À Pontevedra, en Espagne, la fréquentation des commerces a augmenté après la piétonnisation. Les gens restent plus longtemps quand la rue est agréable.","B: Encore faut-il que les transports en commun suivent ! Aujourd'hui, l'autobus passe toutes les vingt minutes le samedi.","C: Là-dessus, nous sommes d'accord : la mesure n'a de sens que si on augmente la fréquence des bus et qu'on crée des stationnements incitatifs à l'entrée de la ville."],"q":[
+{"p":"Que propose la mairie ?","o":["Construire un centre commercial","Interdire les voitures au centre-ville le samedi","Rendre les bus gratuits"],"a":1},
+{"p":"Pourquoi Madame Côté est-elle inquiète ?","o":["Elle n'a pas de voiture","Elle craint de perdre des clients","Elle n'aime pas les cyclistes"],"a":1},
+{"p":"Quel argument utilise Monsieur Diallo ?","o":["Un exemple d'une autre ville","Une étude sur la pollution","Le prix de l'essence"],"a":0},
+{"p":"Sur quel point les deux invités sont-ils d'accord ?","o":["Il faut annuler le projet","Il faut améliorer les transports en commun","Il faut construire plus de pistes cyclables"],"a":1},
+{"p":"« Encore faut-il que les transports suivent » exprime…","o":["une condition","une conséquence","un exemple"],"a":0}
+]}
+]

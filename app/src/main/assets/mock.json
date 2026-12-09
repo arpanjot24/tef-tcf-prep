@@ -1,0 +1,51 @@
+[
+{"id":"mock1","title":"Mock exam 1 (half-length)","note":"About half the length of a real paper, with the same mix of difficulty from A1 to C1. You get an estimated NCLC level at the end.","reading":{"minutes":30,"items":[
+{"text":"FERMETURE EXCEPTIONNELLE\nLe bureau de poste sera fermé le lundi 1er juillet (fête du Canada). Réouverture le mardi 2 juillet à 8 h 30.","q":[
+{"p":"Pourquoi le bureau est-il fermé ?","o":["Pour des travaux","C'est un jour férié","Le personnel est en grève"],"a":1,"l":"A1"},
+{"p":"Quand pouvez-vous y aller ?","o":["Le lundi 1er juillet","Le mardi 2 juillet après 8 h 30","Le dimanche 30 juin"],"a":1,"l":"A1"}]},
+{"text":"Coucou Léa ! Je suis désolée, je ne peux pas venir au cinéma ce soir : ma voiture est au garage. On peut y aller dimanche après-midi ? Je t'appelle demain. Bisous, Inès","q":[
+{"p":"Pourquoi Inès annule-t-elle ?","o":["Elle est malade","Elle n'a pas de voiture ce soir","Elle travaille"],"a":1,"l":"A1"},
+{"p":"Que propose Inès ?","o":["D'aller au cinéma dimanche","D'aller au garage ensemble","D'annuler définitivement"],"a":0,"l":"A2"}]},
+{"text":"OFFRE D'EMPLOI – Préposé(e) à l'entrepôt\nEntreprise de distribution à Laval. Poste permanent, temps plein, de nuit (22 h – 6 h). 24 $/heure + prime de nuit. Expérience avec un chariot élévateur : un atout. Formation offerte. Français fonctionnel exigé. Envoyez votre CV avant le 30 avril à emplois@distrilaval.ca.","q":[
+{"p":"Quels sont les horaires du poste ?","o":["Le jour","La nuit","Les fins de semaine seulement"],"a":1,"l":"A2"},
+{"p":"L'expérience avec un chariot élévateur est…","o":["obligatoire","souhaitable mais pas obligatoire","interdite"],"a":1,"l":"A2"},
+{"p":"Quelle condition est obligatoire ?","o":["Parler français","Avoir un diplôme universitaire","Habiter à Laval"],"a":0,"l":"A2"}]},
+{"text":"Madame Dubois,\nNous avons bien reçu votre demande de remboursement du 12 mars concernant le grille-pain défectueux acheté dans notre magasin. Malheureusement, la garantie de ce produit est d'un an et votre achat date de février de l'année dernière. Nous ne pouvons donc pas vous rembourser. Toutefois, à titre de geste commercial, nous vous offrons un bon d'achat de 20 $, valable trois mois dans tous nos magasins.\nService à la clientèle, ÉlectroPlus","q":[
+{"p":"Qu'a demandé Mme Dubois ?","o":["Un échange","Un remboursement","Une réparation gratuite"],"a":1,"l":"B1"},
+{"p":"Pourquoi le magasin refuse-t-il ?","o":["Le produit a été mal utilisé","La garantie est terminée","Elle n'a pas de facture"],"a":1,"l":"B1"},
+{"p":"Que reçoit-elle finalement ?","o":["Rien","Un bon d'achat","Un nouveau grille-pain"],"a":1,"l":"B1"}]},
+{"text":"Les épiceries zéro déchet gagnent du terrain\nAu Québec, on compte aujourd'hui plus de 80 épiceries où les clients apportent leurs propres contenants. Si ce mode de consommation séduit une clientèle soucieuse de l'environnement, il reste marginal : il représente moins de 1 % des ventes alimentaires. Les prix, souvent plus élevés que ceux des supermarchés, et le manque de temps freinent de nombreux consommateurs. Pour les propriétaires, l'enjeu est désormais de convaincre au-delà du cercle des militants écologistes.","q":[
+{"p":"Quel est le principe de ces épiceries ?","o":["Les produits sont gratuits","Les clients apportent leurs contenants","Tout est livré à domicile"],"a":1,"l":"B1"},
+{"p":"Selon le texte, ce mode de consommation est…","o":["majoritaire","encore très minoritaire","en train de disparaître"],"a":1,"l":"B2"},
+{"p":"Quels obstacles sont cités ?","o":["Les prix et le manque de temps","La mauvaise qualité des produits","L'absence de magasins en ville"],"a":0,"l":"B2"},
+{"p":"« Convaincre au-delà du cercle des militants » signifie…","o":["attirer aussi des clients qui ne sont pas des militants écologistes","convaincre les militants de revenir","fermer les magasins aux militants"],"a":0,"l":"B2"}]},
+{"text":"Si l'intelligence artificielle promet de libérer les travailleurs des tâches répétitives, encore faut-il se demander à qui profiteront les gains de productivité. L'histoire économique invite à la prudence : la mécanisation de l'agriculture, puis l'automatisation des usines, ont certes enrichi les sociétés dans leur ensemble, mais au prix de reconversions douloureuses pour des générations entières de travailleurs. Rien ne garantit que la transition actuelle sera plus douce, à moins que les pouvoirs publics n'anticipent dès maintenant les besoins de formation.","q":[
+{"p":"Quelle est l'attitude de l'auteur envers l'IA ?","o":["Enthousiaste sans réserve","Prudente et nuancée","Totalement hostile"],"a":1,"l":"C1"},
+{"p":"Pourquoi l'auteur évoque-t-il l'histoire de l'agriculture et des usines ?","o":["Pour montrer que le progrès technique a toujours eu des coûts humains","Pour dire que l'IA n'aura aucun effet","Pour critiquer les agriculteurs"],"a":0,"l":"C1"},
+{"p":"Selon l'auteur, la transition pourrait être plus douce si…","o":["on arrête de développer l'IA","l'État prépare la formation des travailleurs","les entreprises augmentent les salaires"],"a":1,"l":"C1"}]}
+]},
+"listening":{"minutes":20,"items":[
+{"script":["A: Excusez-moi, où est la gare, s'il vous plaît ?","B: C'est tout droit, puis la deuxième rue à gauche. C'est à cinq minutes à pied."],"q":[
+{"p":"Où va la personne ?","o":["À la gare","À la banque","À l'hôpital"],"a":0,"l":"A1"},
+{"p":"Comment y aller ?","o":["Tout droit puis à droite","Tout droit puis la 2e à gauche","En autobus"],"a":1,"l":"A1"}]},
+{"script":["A: Bonjour, c'est Sophie. Je t'appelle pour te dire que la réunion de demain est déplacée à jeudi, même heure, neuf heures. Elle aura lieu dans la salle B, au deuxième étage. À jeudi !"],"q":[
+{"p":"Quand est la réunion maintenant ?","o":["Demain à 9 h","Jeudi à 9 h","Jeudi à 10 h"],"a":1,"l":"A2"},
+{"p":"Où est la réunion ?","o":["Salle B, 2e étage","Salle D, 2e étage","Salle B, rez-de-chaussée"],"a":0,"l":"A2"}]},
+{"script":["A: Bienvenue chez Electro-Max. Pour le service à la clientèle, faites le un. Pour suivre une commande, faites le deux. Pour parler à un conseiller au sujet d'une réparation, faites le trois. Nos bureaux sont ouverts du lundi au vendredi, de huit heures à dix-huit heures."],"q":[
+{"p":"Votre télévision est brisée. Vous faites le…","o":["1","2","3"],"a":2,"l":"A2"},
+{"p":"Le service est-il ouvert le samedi ?","o":["Oui","Non","Seulement le matin"],"a":1,"l":"A2"}]},
+{"script":["A: Alors, comment s'est passée ton entrevue ?","B: Plutôt bien, je pense. Ils m'ont posé beaucoup de questions sur mon expérience en Inde. Le seul problème, c'est que le poste demande un permis de conduire canadien, et je n'ai que mon permis indien pour l'instant.","A: Tu peux l'échanger, non ?","B: Pas directement, il faut passer l'examen pratique. J'ai pris rendez-vous pour le mois prochain."],"q":[
+{"p":"Comment s'est passé l'entretien ?","o":["Mal","Assez bien","Il a été annulé"],"a":1,"l":"B1"},
+{"p":"Quel est le problème ?","o":["Il n'a pas assez d'expérience","Il n'a pas encore de permis de conduire canadien","Il ne parle pas assez français"],"a":1,"l":"B1"},
+{"p":"Qu'est-ce qu'il va faire ?","o":["Passer l'examen pratique de conduite","Refuser le poste","Rentrer en Inde"],"a":0,"l":"B1"}]},
+{"script":["A: Selon une enquête publiée ce matin, près d'un Canadien sur trois dit souffrir de solitude au moins une fois par semaine. Le phénomène touche particulièrement les jeunes adultes de dix-huit à vingt-quatre ans, contrairement aux idées reçues qui l'associent surtout aux personnes âgées. Les chercheurs pointent du doigt l'usage intensif des réseaux sociaux, qui remplacerait les rencontres en personne, mais aussi la précarité du logement, qui oblige de nombreux jeunes à déménager souvent."],"q":[
+{"p":"Quelle proportion de Canadiens se sent seule chaque semaine ?","o":["Environ 1 sur 3","Environ 1 sur 10","La moitié"],"a":0,"l":"B2"},
+{"p":"Quel groupe est le plus touché ?","o":["Les personnes âgées","Les 18-24 ans","Les enfants"],"a":1,"l":"B2"},
+{"p":"« Contrairement aux idées reçues » signifie que ce résultat…","o":["confirme ce que tout le monde pensait","va contre ce que beaucoup de gens croient","n'est pas encore prouvé"],"a":1,"l":"B2"},
+{"p":"Quelles causes sont avancées ?","o":["Les réseaux sociaux et l'instabilité du logement","Le froid et la neige","Le chômage et les impôts"],"a":0,"l":"B2"}]},
+{"script":["A: On entend souvent que le français recule au Québec. Qu'en est-il vraiment ?","B: Tout dépend de l'indicateur qu'on retient. Si l'on regarde la langue parlée à la maison, la proportion de francophones diminue légèrement, ce qui s'explique en grande partie par l'immigration. En revanche, la connaissance du français n'a jamais été aussi élevée : la quasi-totalité des enfants d'immigrants scolarisés au Québec maîtrisent le français. Le véritable défi se situe plutôt dans le monde du travail, où l'anglais s'impose de plus en plus, notamment dans les entreprises technologiques."],"q":[
+{"p":"Selon l'invité, le recul du français…","o":["est évident partout","dépend de la façon dont on le mesure","n'existe pas du tout"],"a":1,"l":"C1"},
+{"p":"Quel indicateur est positif ?","o":["La langue parlée à la maison","La connaissance du français","La langue de travail"],"a":1,"l":"C1"},
+{"p":"Où se situe le vrai défi selon lui ?","o":["À l'école","Au travail","Dans les familles"],"a":1,"l":"C1"}]}
+]}}
+]
