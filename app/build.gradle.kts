@@ -20,8 +20,8 @@ android {
         applicationId = "com.frenchprep.app"
         minSdk = 24
         targetSdk = 34
-        versionCode = 8
-        versionName = "1.7"
+        versionCode = 9
+        versionName = "1.8"
         buildConfigField("String", "GITHUB_REPO", "\"arpanjot24/tef-tcf-prep\"")
     }
     signingConfigs {
@@ -48,6 +48,16 @@ android {
     }
     kotlinOptions { jvmTarget = "17" }
     buildFeatures { compose = true; buildConfig = true }
+    testOptions { unitTests.isIncludeAndroidResources = true }
+}
+
+// Screenshots of the screens (Robolectric + Roborazzi): ./gradlew testDebugUnitTest -Pshots --tests '*ScreenshotTest*'
+tasks.withType<Test>().configureEach {
+    if (project.hasProperty("shots")) {
+        systemProperty("shots", "1")
+        systemProperty("roborazzi.test.record", "true")
+    }
+    maxHeapSize = "2g"
 }
 
 dependencies {
@@ -63,4 +73,10 @@ dependencies {
 dependencies {
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.json:json:20240303")
+    testImplementation("org.robolectric:robolectric:4.14.1")
+    testImplementation("io.github.takahirom.roborazzi:roborazzi:1.32.2")
+    testImplementation("io.github.takahirom.roborazzi:roborazzi-compose:1.32.2")
+    testImplementation(platform("androidx.compose:compose-bom:2024.10.01"))
+    testImplementation("androidx.compose.ui:ui-test-junit4")
+    debugImplementation("androidx.compose.ui:ui-test-manifest")
 }

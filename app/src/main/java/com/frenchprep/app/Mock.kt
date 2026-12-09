@@ -11,6 +11,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import org.json.JSONObject
@@ -119,7 +120,7 @@ private fun MockSection(items: List<Passage>, minutes: Int, answers: MutableMap<
         }
         LazyColumn(contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
             itemsIndexed(items) { i, p ->
-                ElevatedCard(Modifier.fillMaxWidth()) {
+                Card(Modifier.fillMaxWidth()) {
                     Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                         Text("Document ${i + 1}", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
                         p.text?.let { Text(it, style = MaterialTheme.typography.bodyLarge) }
@@ -196,11 +197,16 @@ fun ProgressScreen() {
         LazyColumn(Modifier.padding(pad).fillMaxSize(), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             item { MockChart(store.mockHistory()) }
             item {
-                Card {
-                    Column(Modifier.padding(16.dp).fillMaxWidth()) {
-                        Text("🔥 Streak: ${store.streak()} day(s)", style = MaterialTheme.typography.titleMedium)
-                        Text("🧠 Cards started: ${store.learnedCount()} / ${app.content.cards.size}")
-                        Text("🏆 Cards well memorised (3+ weeks): ${store.matureCount()}")
+                Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    listOf(Triple("🔥", "${store.streak()}", "day streak"), Triple("🧠", "${store.learnedCount()}", "cards started"),
+                        Triple("🏆", "${store.matureCount()}", "memorised")).forEach { (e, v, l) ->
+                        Card(Modifier.weight(1f)) {
+                            Column(Modifier.padding(12.dp)) {
+                                Text(e, fontSize = 20.sp)
+                                Text(v, style = MaterialTheme.typography.headlineSmall)
+                                Text(l, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1)
+                            }
+                        }
                     }
                 }
             }

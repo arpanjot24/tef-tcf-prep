@@ -16,6 +16,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
@@ -103,9 +104,10 @@ fun DecksScreen() {
                     style = MaterialTheme.typography.bodyMedium)
                 Spacer(Modifier.height(8.dp))
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text("New cards per day: ${store.newPerDay}", Modifier.weight(1f))
-                    TextButton(onClick = { store.newPerDay = (store.newPerDay - 5).coerceAtLeast(5) }) { Text("−5") }
-                    TextButton(onClick = { store.newPerDay = (store.newPerDay + 5).coerceAtMost(100) }) { Text("+5") }
+                    Text("New cards per day", Modifier.weight(1f), style = MaterialTheme.typography.titleSmall)
+                    FilledTonalIconButton(onClick = { store.newPerDay = (store.newPerDay - 5).coerceAtLeast(5) }) { Text("−", style = MaterialTheme.typography.titleLarge) }
+                    Text("${store.newPerDay}", style = MaterialTheme.typography.titleLarge, textAlign = TextAlign.Center, modifier = Modifier.width(48.dp))
+                    FilledTonalIconButton(onClick = { store.newPerDay = (store.newPerDay + 5).coerceAtMost(100) }) { Text("+", style = MaterialTheme.typography.titleLarge) }
                 }
                 Text("How cards are shown (from now on):", fontWeight = FontWeight.SemiBold)
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -220,44 +222,55 @@ fun ReviewScreen(deck: String?, modeOverride: Int? = null, practiseAll: Boolean 
                 return@Column
             }
             val isNew = store.state(card.id) == null
-            Text("${queue.size} left · ${card.deck.removePrefix("Lesson: ")}${if (isNew) " · NEW" else ""}",
-                style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            Text("Swipe left or right to skip", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                Pill(card.level)
+                if (isNew) Pill("NEW", MaterialTheme.colorScheme.tertiary)
+                Text(card.deck.removePrefix("Lesson: ").removePrefix("Oral: "), style = MaterialTheme.typography.labelLarge,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
+                Text("${queue.size} left", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
             Spacer(Modifier.height(12.dp))
             when (mode) {
             0 -> {
-                ElevatedCard(Modifier.fillMaxWidth().weight(1f).clickable { shown = true; if (reverse) app.speech.say(card.fr) }) {
-                    Column(Modifier.fillMaxSize().padding(20.dp), verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
-                        Text(if (reverse) card.en else card.fr, style = MaterialTheme.typography.headlineSmall, textAlign = TextAlign.Center, fontWeight = FontWeight.SemiBold)
-                        if (!reverse) IconButton(onClick = { app.speech.say(card.fr) }) { Icon(Icons.Default.PlayArrow, "Listen") }
+                Card(Modifier.fillMaxWidth().weight(1f).clickable { shown = true; if (reverse) app.speech.say(card.fr) }, shape = MaterialTheme.shapes.extraLarge) {
+                    Column(Modifier.fillMaxSize().padding(24.dp), verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
+                        Text(if (reverse) "ENGLISH" else "FRANÇAIS", style = eyebrow(), color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        Spacer(Modifier.height(10.dp))
+                        Text(if (reverse) card.en else card.fr, style = MaterialTheme.typography.headlineMedium, textAlign = TextAlign.Center)
+                        if (!reverse) {
+                            Spacer(Modifier.height(12.dp))
+                            FilledTonalIconButton(onClick = { app.speech.say(card.fr) }, Modifier.size(48.dp)) { Icon(Icons.Default.PlayArrow, "Listen") }
+                        }
                         if (shown) {
-                            HorizontalDivider(Modifier.padding(vertical = 16.dp))
+                            HorizontalDivider(Modifier.padding(vertical = 20.dp).fillMaxWidth(0.4f), color = MaterialTheme.colorScheme.outlineVariant)
                             Text(if (reverse) card.fr else card.en, style = MaterialTheme.typography.titleLarge, textAlign = TextAlign.Center,
                                 color = MaterialTheme.colorScheme.primary)
                         } else {
-                            Spacer(Modifier.height(24.dp))
-                            Text("Tap to show the answer", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            Spacer(Modifier.height(28.dp))
+                            Text("Tap the card to see the answer", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
                     }
                 }
                 Spacer(Modifier.height(16.dp))
                 if (shown) {
-                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                        listOf("Again" to 0, "Hard" to 1, "Good" to 2, "Easy" to 3).forEach { (label, g) ->
-                            val colors = if (g == 0) ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.secondary) else ButtonDefaults.buttonColors()
-                            Button(onClick = { gradeAndNext(card, g) }, colors = colors, modifier = Modifier.weight(1f), contentPadding = PaddingValues(4.dp)) { Text(label) }
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        val cs = MaterialTheme.colorScheme
+                        listOf(Triple("Again", 0, Bad), Triple("Hard", 1, Warn), Triple("Good", 2, Good), Triple("Easy", 3, cs.primary)).forEach { (label, g, c) ->
+                            Button(onClick = { gradeAndNext(card, g) }, modifier = Modifier.weight(1f).height(52.dp), contentPadding = PaddingValues(4.dp),
+                                shape = MaterialTheme.shapes.medium,
+                                colors = ButtonDefaults.buttonColors(containerColor = c.copy(alpha = 0.14f), contentColor = c)) { Text(label) }
                         }
                     }
                 } else {
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        OutlinedButton(onClick = { skip() }, Modifier.weight(1f)) { Text("Skip ▶") }
-                        Button(onClick = { shown = true; if (reverse) app.speech.say(card.fr) }, Modifier.weight(2f)) { Text("Show answer") }
+                        OutlinedButton(onClick = { skip() }, Modifier.weight(1f).height(52.dp)) { Text("Skip") }
+                        Button(onClick = { shown = true; if (reverse) app.speech.say(card.fr) }, Modifier.weight(2f).height(52.dp)) { Text("Show answer") }
                     }
                 }
             }
             1 -> {
                 Column(Modifier.fillMaxWidth().weight(1f).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    ElevatedCard(Modifier.fillMaxWidth()) {
+                    Card(Modifier.fillMaxWidth()) {
                         Column(Modifier.fillMaxWidth().padding(20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                             Text(if (reverse) card.en else card.fr, style = MaterialTheme.typography.headlineSmall, textAlign = TextAlign.Center, fontWeight = FontWeight.SemiBold)
                             if (!reverse) IconButton(onClick = { app.speech.say(card.fr) }) { Icon(Icons.Default.PlayArrow, "Listen") }
@@ -266,16 +279,7 @@ fun ReviewScreen(deck: String?, modeOverride: Int? = null, practiseAll: Boolean 
                         }
                     }
                     choices.forEachIndexed { i, opt ->
-                        val border = when {
-                            picked < 0 -> null
-                            i == rightIdx -> BorderStroke(2.dp, Good)
-                            i == picked -> BorderStroke(2.dp, Bad)
-                            else -> null
-                        }
-                        OutlinedButton(onClick = { if (picked < 0) { picked = i; app.speech.say(card.fr) } },
-                            border = border ?: ButtonDefaults.outlinedButtonBorder(true), modifier = Modifier.fillMaxWidth()) {
-                            Text(opt, textAlign = TextAlign.Start, modifier = Modifier.fillMaxWidth())
-                        }
+                        OptionRow(i, opt, optState(i, picked, rightIdx)) { if (picked < 0) { picked = i; app.speech.say(card.fr) } }
                     }
                     if (picked >= 0) Text(if (picked == rightIdx) "Correct!" else "Not quite. The answer is highlighted in green.",
                         color = if (picked == rightIdx) Good else Bad, fontWeight = FontWeight.SemiBold)
@@ -294,7 +298,7 @@ fun ReviewScreen(deck: String?, modeOverride: Int? = null, practiseAll: Boolean 
             }
             else -> {
                 Column(Modifier.fillMaxWidth().weight(1f).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    ElevatedCard(Modifier.fillMaxWidth()) {
+                    Card(Modifier.fillMaxWidth()) {
                         Column(Modifier.fillMaxWidth().padding(20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                             Text(card.en, style = MaterialTheme.typography.headlineSmall, textAlign = TextAlign.Center, fontWeight = FontWeight.SemiBold)
                             Text("Say it in French", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)

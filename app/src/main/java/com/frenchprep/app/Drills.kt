@@ -138,7 +138,7 @@ fun VerbsScreen() {
                         app.speech.say(withSubject(q.person, q.form, q.tense))
                     }
                     Column(Modifier.swipe(onLeft = { index++ }, onRight = { if (index > 0) index-- }), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                        ElevatedCard(Modifier.fillMaxWidth()) {
+                        Card(Modifier.fillMaxWidth()) {
                             Column(Modifier.fillMaxWidth().padding(20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                                 Text(q.verb.inf, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
                                 Text(q.verb.en, color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -255,21 +255,16 @@ fun RecallScreen(lesson: Lesson) {
             LinearProgressIndicator(progress = { index / qs.size.toFloat() }, modifier = Modifier.fillMaxWidth())
             Text("Question ${index + 1} of ${qs.size} · fill in the missing word", style = MaterialTheme.typography.labelLarge)
             Column(Modifier.swipe(onLeft = { index++ }, onRight = { if (index > 0) index-- }), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                ElevatedCard(Modifier.fillMaxWidth()) {
+                Card(Modifier.fillMaxWidth()) {
                     Column(Modifier.padding(20.dp)) {
                         Text(q.before + (if (p == null) "_____" else q.answer) + q.after, style = MaterialTheme.typography.titleLarge)
                         if (q.en.isNotBlank()) Text(q.en, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                 }
                 q.choices.forEachIndexed { i, c ->
-                    val border = when {
-                        p == null -> null
-                        c == q.answer -> BorderStroke(2.dp, Good)
-                        i == p -> BorderStroke(2.dp, Bad)
-                        else -> null
+                    OptionRow(i, c, optState(i, p ?: -1, q.choices.indexOf(q.answer))) {
+                        if (p == null) { picked[index] = i; app.speech.say(q.before + q.answer + q.after) }
                     }
-                    OutlinedButton(onClick = { if (p == null) { picked[index] = i; app.speech.say(q.before + q.answer + q.after) } },
-                        border = border ?: ButtonDefaults.outlinedButtonBorder(true), modifier = Modifier.fillMaxWidth()) { Text(c) }
                 }
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     OutlinedButton(onClick = { index-- }, enabled = index > 0, modifier = Modifier.weight(1f)) { Text("◀ Previous") }

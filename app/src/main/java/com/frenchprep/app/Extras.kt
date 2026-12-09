@@ -13,6 +13,11 @@ import android.content.pm.PackageManager
 import android.os.Build
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.ui.draw.clip
 import androidx.compose.foundation.gestures.detectHorizontalDragGestures
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
@@ -106,7 +111,7 @@ fun MistakesScreen() {
                 }
             }
             items(groups.entries.toList()) { (set, list) ->
-                ElevatedCard(Modifier.fillMaxWidth()) {
+                Card(Modifier.fillMaxWidth()) {
                     Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                         Text(list.first().setTitle, style = MaterialTheme.typography.titleMedium)
                         list.forEach { f ->
@@ -151,29 +156,42 @@ fun PlanChecklist(due: Int, newLeft: Int) {
     s.version.intValue
     val today = s.today()
     val daysLeft = if (s.examDay >= 0) s.examDay - today else null
-    @Composable
-    fun line(done: Boolean, text: String, go: Screen?) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            Text(if (done) "✅" else "⬜", Modifier.padding(end = 8.dp))
-            Text(text, Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium)
-            if (!done && go != null) TextButton(onClick = { app.go(go) }) { Text("Go") }
-        }
+    val items = mutableListOf<Triple<Boolean, String, Screen?>>()
+    fun line(done: Boolean, text: String, go: Screen?) { items += Triple(done, text, go) }
+    line(due == 0 && newLeft == 0 || s.todayCount("actCards") >= 50, "Flashcards (${s.todayCount("actCards")} today)", Screen.Review(null))
+    line(s.todayCount("actQuiz") >= 1, "One quiz, reading or listening set", Screen.Quizzes)
+    line(s.todayCount("actDict") >= 1, "One dictation (10 sentences)", Screen.Dictation)
+    val recall = app.content.lessons.count { s.recallIsDue(it.id) }
+    if (recall > 0) line(false, "Lesson recall: $recall lesson(s) due", Screen.RecallHub)
+    line(s.todayCount("actSpeak") >= 1, "Speaking: Repeat after me or shadowing", Screen.Repeat)
+    if (daysLeft != null && daysLeft >= 0) {
+        val last = s.lastMockDay()
+        val every = mockEvery(daysLeft)
+        line(last != null && today - last < every, "Mock exam (every $every days at this stage)", Screen.Mocks)
     }
+    val cs = MaterialTheme.colorScheme
     Column {
-        if (daysLeft != null && daysLeft >= 0) Text(
-            if (daysLeft == 0L) "📅 Exam day! Bonne chance !" else "📅 Exam in $daysLeft day(s)",
-            fontWeight = FontWeight.Bold)
-        line(due == 0 && newLeft == 0 || s.todayCount("actCards") >= 50, "Flashcards (${s.todayCount("actCards")} today)", Screen.Review(null))
-        line(s.todayCount("actQuiz") >= 1, "One quiz, reading or listening set", Screen.Quizzes)
-        line(s.todayCount("actDict") >= 1, "One dictation (10 sentences)", Screen.Dictation)
-        val recall = app.content.lessons.count { s.recallIsDue(it.id) }
-        if (recall > 0) line(false, "Lesson recall: $recall lesson(s) due", Screen.RecallHub)
-        line(s.todayCount("actSpeak") >= 1, "Speaking: Repeat after me or shadowing", Screen.Repeat)
-        if (daysLeft != null && daysLeft >= 0) {
-            val last = s.lastMockDay()
-            val every = mockEvery(daysLeft)
-            val doneRecently = last != null && today - last < every
-            line(doneRecently, "Mock exam (every $every days at this stage)", Screen.Mocks)
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text("TODAY'S PLAN", style = eyebrow(), color = cs.onSurfaceVariant, modifier = Modifier.weight(1f))
+            Text("${items.count { it.first }} / ${items.size} done", style = MaterialTheme.typography.labelMedium, color = cs.onSurfaceVariant)
+        }
+        Spacer(Modifier.height(8.dp))
+        LinearProgressIndicator(progress = { items.count { it.first } / items.size.toFloat() }, Modifier.fillMaxWidth().height(6.dp),
+            color = Good, trackColor = cs.surfaceVariant, drawStopIndicator = {}, gapSize = 0.dp)
+        Spacer(Modifier.height(4.dp))
+        items.forEach { (done, text, go) ->
+            Row(Modifier.fillMaxWidth().heightIn(min = 44.dp).then(if (!done && go != null) Modifier.clickable { app.go(go) } else Modifier),
+                verticalAlignment = Alignment.CenterVertically) {
+                Box(Modifier.size(22.dp).clip(CircleShape).background(if (done) Good else Color.Transparent)
+                    .border(if (done) 0.dp else 1.5.dp, if (done) Good else cs.outline, CircleShape), contentAlignment = Alignment.Center) {
+                    if (done) Text("✓", color = Color.White, style = MaterialTheme.typography.labelMedium)
+                }
+                Spacer(Modifier.width(12.dp))
+                Text(text, Modifier.weight(1f).padding(end = 8.dp), style = MaterialTheme.typography.bodyMedium,
+                    color = if (done) cs.onSurfaceVariant else cs.onSurface,
+                    textDecoration = if (done) androidx.compose.ui.text.style.TextDecoration.LineThrough else null)
+                if (!done && go != null) Text("Go →", style = MaterialTheme.typography.labelLarge, color = cs.primary)
+            }
         }
     }
 }

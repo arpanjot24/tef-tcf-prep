@@ -201,21 +201,13 @@ fun QuestionCard(q: Question, onResult: (Boolean) -> Unit) {
     var ok by rememberSaveable { mutableStateOf<Boolean?>(null) }
     var revealed by rememberSaveable { mutableStateOf(false) }
 
-    ElevatedCard(Modifier.fillMaxWidth()) {
+    Card(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            Text(q.prompt, style = MaterialTheme.typography.titleMedium)
+            Text(q.prompt, style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(bottom = 4.dp))
             when {
                 q.options != null -> q.options.forEachIndexed { i, opt ->
-                    val border = when {
-                        picked < 0 -> null
-                        i == q.answer -> BorderStroke(2.dp, Good)
-                        i == picked -> BorderStroke(2.dp, Bad)
-                        else -> null
-                    }
-                    OutlinedButton(onClick = {
+                    OptionRow(i, opt, optState(i, picked, q.answer)) {
                         if (picked < 0) { picked = i; ok = i == q.answer; onResult(i == q.answer) }
-                    }, border = border ?: ButtonDefaults.outlinedButtonBorder(true), modifier = Modifier.fillMaxWidth()) {
-                        Text(opt, textAlign = TextAlign.Start, modifier = Modifier.fillMaxWidth())
                     }
                 }
                 q.typed != null -> {

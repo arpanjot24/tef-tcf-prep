@@ -140,7 +140,7 @@ fun RepeatScreen() {
                 Text("Sentence ${index + 1} of ${session.size} · swipe to move", style = MaterialTheme.typography.labelLarge)
                 LaunchedEffect(index) { app.speech.say(s) }
                 Column(Modifier.swipe(onLeft = { goTo(index + 1) }, onRight = { goTo(index - 1) }), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                    ElevatedCard(Modifier.fillMaxWidth()) {
+                    Card(Modifier.fillMaxWidth()) {
                         Text(s, Modifier.padding(20.dp), style = MaterialTheme.typography.titleLarge)
                     }
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -219,7 +219,7 @@ fun ShadowScreen(p: Passage) {
             }
             LaunchedEffect(index) { app.speech.sayLines(listOf(line)) }
             Column(Modifier.swipe(onLeft = { goTo(index + 1) }, onRight = { goTo(index - 1) }), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                ElevatedCard(Modifier.fillMaxWidth().clickable { app.speech.sayLines(listOf(line)) }) {
+                Card(Modifier.fillMaxWidth().clickable { app.speech.sayLines(listOf(line)) }) {
                     Text(if (showText) line else "🔊 Tap to hear the line again", Modifier.padding(20.dp), style = MaterialTheme.typography.titleLarge)
                 }
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
